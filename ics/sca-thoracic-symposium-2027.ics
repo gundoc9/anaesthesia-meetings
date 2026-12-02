@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCA Thoracic Symposium 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sca-thoracic-symposium-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SCA Thoracic Symposium 2027
+LOCATION:Bellagio Las Vegas\, Las Vegas\, United States
+DESCRIPTION:15th Annual Thoracic Anesthesia Symposium and Workshops 2027\nS
+ ociety of Cardiovascular Anesthesiologists (SCA)\nAbstracts close Tue 1 De
+ c 2026.\nEarly rate ends Thu 4 Feb 2027.\nhttps://scahq.org/upcoming-event
+ /thoracic-anesthesia-symposium-and-workshops-2027/\nAnaesthesia Meetings A
+ lmanac: https://ganeshsivasankara.com/anaesthesia-meetings/#sca-thoracic-s
+ ymposium-2027
+URL:https://scahq.org/upcoming-event/thoracic-anesthesia-symposium-and-work
+ shops-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

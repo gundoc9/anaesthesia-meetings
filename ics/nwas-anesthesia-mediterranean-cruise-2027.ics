@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Mediterranean cruise May 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-anesthesia-mediterranean-cruise-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270512
+SUMMARY:NWAS Mediterranean cruise May 2027
+LOCATION:Celebrity Cruises Celebrity Equinox (cruise ship)\, Barcelona (Gre
+ ek Isles and Malta cruise\, ends in Rome)\, Spain
+DESCRIPTION:Anesthesia in the Mediterranean : 10-Night Greek Isles & Malta 
+ Cruise (May 1 - 11\, 2027)\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, 
+ Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.co
+ m/conference/view/AnesthesiaintheMediterranean/V0tiag\nAnaesthesia Meeting
+ s Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-anesth
+ esia-mediterranean-cruise-2027
+URL:https://nwas2.northwestseminars.com/conference/view/AnesthesiaintheMedi
+ terranean/V0tiag
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

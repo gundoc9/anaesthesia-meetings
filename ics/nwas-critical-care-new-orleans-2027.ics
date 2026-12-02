@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care New Orleans 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-new-orleans-2027@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:NWAS Critical Care New Orleans 2027
+LOCATION:The Windsor Court\, New Orleans\, United States
+DESCRIPTION:Critical Care: The Team Approach - New Orleans\, Louisiana - Ma
+ rch 1 - 4\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://online3.northwestseminars.com/confer
+ ence/view/V2FYcQ\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.
+ com/anaesthesia-meetings/#nwas-critical-care-new-orleans-2027
+URL:https://online3.northwestseminars.com/conference/view/V2FYcQ
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASRA Pain Medicine 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:asra-pain-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:ASRA Pain Medicine 2027
+LOCATION:Atlanta Marriott Marquis\, Atlanta\, United States
+DESCRIPTION:26th Annual Pain Medicine Meeting (ASRA Pain Medicine)\nAmerica
+ n Society of Regional Anesthesia and Pain Medicine (ASRA Pain Medicine)\nh
+ ttps://asra.com/events-education/event-item/2027/11/18/events/26th-annual-
+ pain-medicine-meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasan
+ kara.com/anaesthesia-meetings/#asra-pain-2027
+URL:https://asra.com/events-education/event-item/2027/11/18/events/26th-ann
+ ual-pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

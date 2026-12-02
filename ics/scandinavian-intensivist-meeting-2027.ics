@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SIM Copenhagen 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:scandinavian-intensivist-meeting-2027@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:SIM Copenhagen 2027
+LOCATION:Copenhagen University Hospital\, Rigshospitalet\, Auditorium 1\, C
+ openhagen\, Denmark
+DESCRIPTION:6th Scandinavian Intensivist Meeting (SIM 2027)\nScandinavian S
+ ociety of Anaesthesiology and Intensive Care Medicine (SSAI) with a local 
+ organising committee at Rigshospitalet\, Copenhagen\; supported by the ACT
+ A Foundation\nAbstracts close Sat 1 May 2027.\nhttps://scandinavianintensi
+ vistmeeting.nu/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#scandinavian-intensivist-meeting-2027
+URL:https://scandinavianintensivistmeeting.nu/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

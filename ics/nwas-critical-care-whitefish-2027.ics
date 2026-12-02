@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care Whitefish 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-whitefish-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:NWAS Critical Care Whitefish 2027
+LOCATION:The Lodge at Whitefish Lake\, Whitefish (Glacier National Park\, M
+ ontana)\, United States
+DESCRIPTION:Critical Care: The Team Approach - Glacier National Park (White
+ fish)\, Montana - September 6 - 9\, 2027\nNorthwest Anesthesia Seminars (N
+ WAS\, Pasco\, Washington\; independent CME provider)\nhttps://online3.nort
+ hwestseminars.com/conference/view/critical-care-the-team-approach/V2FUag\n
+ Anaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-me
+ etings/#nwas-critical-care-whitefish-2027
+URL:https://online3.northwestseminars.com/conference/view/critical-care-the
+ -team-approach/V2FUag
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care Sedona 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-sedona-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:NWAS Critical Care Sedona 2027
+LOCATION:Hilton Sedona Resort at Bell Rock\, Sedona\, United States
+DESCRIPTION:Critical Care: The Team Approach - Sedona\, Arizona - May 3 - 6
+ \, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; indepe
+ ndent CME provider)\nhttps://online3.northwestseminars.com/conference/view
+ /CriticalCareTheTeamApproach/V2FMbw\nAnaesthesia Meetings Almanac: https:/
+ /ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical-care-sedona-202
+ 7
+URL:https://online3.northwestseminars.com/conference/view/CriticalCareTheTe
+ amApproach/V2FMbw
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

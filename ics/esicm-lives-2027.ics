@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESICM LIVES 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:esicm-lives-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270930
+SUMMARY:ESICM LIVES 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+DESCRIPTION:ESICM LIVES 2027\, 40th Annual Congress of the European Society
+  of Intensive Care Medicine\nEuropean Society of Intensive Care Medicine (
+ ESICM)\; registration and housing by K.I.T. Group GmbH\, Berlin\nhttps://w
+ ww.esicm.org/events/40th-annual-congress-copenhagen/\nAnaesthesia Meetings
+  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#esicm-lives-
+ 2027
+URL:https://www.esicm.org/events/40th-annual-congress-copenhagen/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

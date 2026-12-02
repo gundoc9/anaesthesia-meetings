@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BeSARPP 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:besarpp-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+SUMMARY:BeSARPP 2027
+LOCATION:De Montil\, Affligem\, Belgium
+DESCRIPTION:BeSARPP Annual Meeting 2027\nBelgian Society of Anesthesiology\
+ , Resuscitation\, Perioperative Medicine and Pain Management (BeSARPP)\; r
+ egistration and sponsorship handled by MediCongress Services\nhttps://www.
+ besarpp.be/en/events/congress-2027/\nAnaesthesia Meetings Almanac: https:/
+ /ganeshsivasankara.com/anaesthesia-meetings/#besarpp-annual-meeting-2027
+URL:https://www.besarpp.be/en/events/congress-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ICS SOA 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ics-soa-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:ICS SOA 2027
+LOCATION:ICC Birmingham\, Birmingham\, United Kingdom
+DESCRIPTION:Intensive Care Society State of the Art Congress 2027 (SOA27)\n
+ Intensive Care Society (UK)\nAbstracts close Mon 15 Feb 2027.\nEarly rate 
+ ends Mon 12 Apr 2027.\nhttps://ics.ac.uk/events/soa27.html\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#ics-so
+ a-2027
+URL:https://ics.ac.uk/events/soa27.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

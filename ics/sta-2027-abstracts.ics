@@ -9,12 +9,12 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sta-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
 SUMMARY:STA 2027: abstracts close
 DESCRIPTION:2027 STA Annual Meeting (Society for Technology in Anesthesia)\
- nAbstracts close Sun 15 Nov 2026.\nhttps://www.stahq.org/events/annual-mee
+ nAbstracts close Sun 22 Nov 2026.\nhttps://www.stahq.org/events/annual-mee
  ting\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
  sia-meetings/#sta-2027
 URL:https://www.stahq.org/events/annual-meeting

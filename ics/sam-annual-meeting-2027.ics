@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAM 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sam-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:SAM 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Society for Airway Management (SAM) 2027 Annual Meeting\nSociet
+ y for Airway Management (SAM)\nhttps://samhq.com/2027-sam-meeting/\nAnaest
+ hesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings
+ /#sam-annual-meeting-2027
+URL:https://samhq.com/2027-sam-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

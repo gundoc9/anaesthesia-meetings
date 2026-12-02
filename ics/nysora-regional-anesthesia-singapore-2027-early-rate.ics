@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Singapore 2027: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-singapore-2027-early-rate@anaesthesia-meetin
+ gs.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:NYSORA Singapore 2027: early rate ends
+DESCRIPTION:NYSORA Regional Anesthesia Conference and Techniques Demonstrat
+ ion\, Singapore 2027\nEarly rate ends Mon 8 Mar 2027.\nhttps://nysora.com/
+ event/conferences/regional-anesthesia-conference-singapore-2027/\nAnaesthe
+ sia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#
+ nysora-regional-anesthesia-singapore-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-conference-sin
+ gapore-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYSORA Singapore 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NYSORA Singapore 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSA Annual Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tsa-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:TSA Annual Meeting 2027
+LOCATION:JW Marriott San Antonio Hill Country Resort\, San Antonio\, United
+  States
+DESCRIPTION:Texas Society of Anesthesiologists Annual Meeting 2027\nTexas S
+ ociety of Anesthesiologists (TSA)\nhttps://tsa.org/tsa-future-meeting-date
+ s\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#tsa-annual-meeting-2027
+URL:https://tsa.org/tsa-future-meeting-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

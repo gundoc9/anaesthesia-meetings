@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care Key Largo 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-key-largo-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:NWAS Critical Care Key Largo 2027
+LOCATION:Playa Largo Resort and Spa\, Key Largo (Florida Keys)\, United Sta
+ tes
+DESCRIPTION:Critical Care: The Team Approach - Key Largo\, Florida - Januar
+ y 26 - 29\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://online3.northwestseminars.com/confer
+ ence/view/V2FIcA\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.
+ com/anaesthesia-meetings/#nwas-critical-care-key-largo-2027
+URL:https://online3.northwestseminars.com/conference/view/V2FIcA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESAIC Patient Safety Masterclass 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:esaic-patient-safety-masterclass-porto-2027@anaesthesia-meetings.ganesh
+ sivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:ESAIC Patient Safety Masterclass 2027
+LOCATION:Faculty of Medicine of the University of Porto\, Porto\, Portugal
+DESCRIPTION:Patient Safety and Quality Masterclass 2027\nEuropean Society o
+ f Anaesthesiology and Intensive Care (ESAIC)\nEarly rate ends Fri 12 Feb 2
+ 027.\nhttps://esaic.org/events/patient-safety-and-quality-masterclass-2027
+ /\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#esaic-patient-safety-masterclass-porto-2027
+URL:https://esaic.org/events/patient-safety-and-quality-masterclass-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

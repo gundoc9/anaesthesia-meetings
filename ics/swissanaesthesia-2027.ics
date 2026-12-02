@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SwissAnaesthesia 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:swissanaesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271107
+SUMMARY:SwissAnaesthesia 2027
+LOCATION:Festhalle Bernexpo\, Bern\, Switzerland
+DESCRIPTION:SwissAnaesthesia 2027 - From evidence to excellence\nSwiss Soci
+ ety for Anaesthesiology and Perioperative Medicine (SSAPM)\, together with
+  SIGA-FSIA\nEarly rate ends Mon 18 Oct 2027.\nhttps://bbscongress.ch/en/sw
+ issanaesthesia\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#swissanaesthesia-2027
+URL:https://bbscongress.ch/en/swissanaesthesia
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

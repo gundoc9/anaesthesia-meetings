@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Healthcare Improvement Forum Lisbon 2027: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:healthcare-improvement-forum-lisbon-2027-early-rate@anaesthesia-meeting
+ s.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Healthcare Improvement Forum Lisbon 2027: early rate ends
+DESCRIPTION:Healthcare Improvement Forum (formerly International Forum on Q
+ uality and Safety in Healthcare)\, Lisbon 2027\nEarly rate ends Wed 16 Dec
+  2026.\nhttps://healthcareimprovementforum.bmj.com/lisbon/\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#health
+ care-improvement-forum-lisbon-2027
+URL:https://healthcareimprovementforum.bmj.com/lisbon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Healthcare Improvement Forum Lisbon 2027: early rate ends in a 
+ week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Healthcare Improvement Forum Lisbon 2027: early rate ends tomor
+ row
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

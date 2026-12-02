@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCCM Congress 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sccm-critical-care-congress-2027@anaesthesia-meetings.ganeshsivasankara
+ .com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:SCCM Congress 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+DESCRIPTION:SCCM 2027 Critical Care Congress\nSociety of Critical Care Medi
+ cine (SCCM)\nEarly rate ends Fri 18 Dec 2026.\nhttps://www.sccm.org/congre
+ ss\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesi
+ a-meetings/#sccm-critical-care-congress-2027
+URL:https://www.sccm.org/congress
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

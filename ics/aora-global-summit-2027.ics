@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AORA Global Summit 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aora-global-summit-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:AORA Global Summit 2027
+LOCATION:The Westin Mumbai Powai Lake\, Mumbai\, India
+DESCRIPTION:AORA Global Summit 2027 (17th National Conference of the Academ
+ y of Regional Anaesthesia of India)\nAcademy of Regional Anaesthesia of In
+ dia (AORA)\; organising chair Dr Vrushali Ponde\; conference manager VAMA 
+ Events Pvt. Ltd.\, Mumbai\nhttps://aoraglobal2027mumbai.com/\nAnaesthesia 
+ Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aora
+ -global-summit-2027
+URL:https://aoraglobal2027mumbai.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

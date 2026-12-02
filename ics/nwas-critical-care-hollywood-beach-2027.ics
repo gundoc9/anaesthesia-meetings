@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care Hollywood Beach 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-hollywood-beach-2027@anaesthesia-meetings.ganeshsiva
+ sankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270717
+SUMMARY:NWAS Critical Care Hollywood Beach 2027
+LOCATION:Margaritaville Hollywood Beach Resort\, Hollywood Beach (Florida)\
+ , United States
+DESCRIPTION:Critical Care: The Team Approach - Hollywood Beach\, Florida - 
+ July 13 - 16\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washing
+ ton\; independent CME provider)\nhttps://online3.northwestseminars.com/con
+ ference/view/V3FEag\nAnaesthesia Meetings Almanac: https://ganeshsivasanka
+ ra.com/anaesthesia-meetings/#nwas-critical-care-hollywood-beach-2027
+URL:https://online3.northwestseminars.com/conference/view/V3FEag
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

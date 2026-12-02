@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:asa-nsc-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270926
 SUMMARY:ASA NSC 2027
 LOCATION:Kyoto International Conference Center (ICC Kyoto)\, Kyoto\, Japan
 DESCRIPTION:Australian Society of Anaesthetists National Scientific Congres
  s 2027 (ASA NSC 2027 Kyoto)\nAustralian Society of Anaesthetists (ASA)\nAb
- stracts close Mon 17 May 2027.\nhttps://asansc.com.au/\nAnaesthesia Meetin
- gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#asa-nsc-20
- 27
+ stracts close Mon 17 May 2027.\nEarly rate ends Tue 15 Jun 2027.\nhttps://
+ asansc.com.au/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#asa-nsc-2027
 URL:https://asansc.com.au/
 TRANSP:TRANSPARENT
 END:VEVENT

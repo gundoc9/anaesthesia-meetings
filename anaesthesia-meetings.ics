@@ -5,467 +5,14 @@ PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Anaesthesia meetings
-X-WR-CALDESC:Anaesthesia meetings worldwide\, Sun 1 Nov 2026 to Sun 31 Oct 
+X-WR-CALDESC:Anaesthesia meetings worldwide\, Tue 1 Dec 2026 to Tue 30 Nov 
  2027\, each read from its official page. https://ganeshsivasankara.com/ana
  esthesia-meetings/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:esaic-patient-safety-masterclass-zagreb-2026@anaesthesia-meetings.ganes
- hsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261105
-SUMMARY:ESAIC Patient Safety Masterclass 2026
-LOCATION:University Hospital Centre Sestre Milosrdnice\, Zagreb\, Croatia
-DESCRIPTION:Patient Safety and Quality Masterclass 2026\nEuropean Society o
- f Anaesthesiology and Intensive Care (ESAIC)\nEarly rate ends Mon 12 Oct 2
- 026.\nhttps://esaic.org/events/patient-safety-and-quality-masterclass-2026
- /\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
- -meetings/#esaic-patient-safety-masterclass-zagreb-2026
-URL:https://esaic.org/events/patient-safety-and-quality-masterclass-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nwas-relevant-san-antonio-2026@anaesthesia-meetings.ganeshsivasankara.c
- om
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261106
-SUMMARY:NWAS San Antonio 2026
-LOCATION:Kimpton Santo Hotel\, San Antonio\, United States
-DESCRIPTION:Relevant Topics in Anesthesia - San Antonio\, Texas - November 
- 2 - 5\, 2026\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; i
- ndependent CME provider)\nhttps://nwas2.northwestseminars.com/conference/v
- iew/RelevantTopicsinAnesthesia/V0tMcw\nAnaesthesia Meetings Almanac: https
- ://ganeshsivasankara.com/anaesthesia-meetings/#nwas-relevant-san-antonio-2
- 026
-URL:https://nwas2.northwestseminars.com/conference/view/RelevantTopicsinAne
- sthesia/V0tMcw
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:oaa-3dc-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261105
-SUMMARY:OAA Three Day Course 2026
-LOCATION:Church House\, Westminster\, London\, United Kingdom
-DESCRIPTION:Three Day Course in Obstetric Anaesthesia 2026 (OAA 3DC)\nObste
- tric Anaesthetists' Association (OAA)\nEarly rate ends Mon 21 Sep 2026.\nh
- ttps://www.oaa-anaes.ac.uk/events/three-day-course-in-obstetric-anaesthesi
- a-2026\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaest
- hesia-meetings/#oaa-3dc-2026
-URL:https://www.oaa-anaes.ac.uk/events/three-day-course-in-obstetric-anaest
- hesia-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fmca-congreso-mexicano-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261108
-SUMMARY:FMCA 2026
-LOCATION:Centro Internacional de Congresos de Yucatán\, Mérida\, Mexico
-DESCRIPTION:LVIII Congreso Mexicano de Anestesiología (Mérida 2026)\nFede
- ración Mexicana de Colegios de Anestesiología\, A.C. (FMCAAC)\nAbstracts
-  close Wed 30 Sep 2026.\nEarly rate ends Sat 31 Oct 2026.\nhttps://www.fmc
- a2026.mx/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/ana
- esthesia-meetings/#fmca-congreso-mexicano-2026
-URL:https://www.fmca2026.mx/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:asra-pain-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261108
-SUMMARY:ASRA Pain Medicine 2026
-LOCATION:JW Marriott Tampa Water Street\, Tampa\, United States
-DESCRIPTION:25th Annual Pain Medicine Meeting (ASRA Pain Medicine)\nAmerica
- n Society of Regional Anesthesia and Pain Medicine (ASRA Pain Medicine)\nA
- bstracts close Mon 10 Aug 2026.\nEarly rate ends Thu 17 Sep 2026.\nhttps:/
- /asra.com/events-education/pain-medicine-meeting\nAnaesthesia Meetings Alm
- anac: https://ganeshsivasankara.com/anaesthesia-meetings/#asra-pain-2026
-URL:https://asra.com/events-education/pain-medicine-meeting
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:koreanesthesia-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261108
-SUMMARY:KoreAnesthesia 2026
-LOCATION:Paradise City and Hyatt Regency Incheon Paradise City\, Incheon\, 
- South Korea
-DESCRIPTION:KoreAnesthesia 2026\nKorean Society of Anesthesiologists (KSA)\
- nAbstracts close Mon 31 Aug 2026.\nEarly rate ends Mon 31 Aug 2026.\nhttps
- ://www.koreanesthesia.org/\nAnaesthesia Meetings Almanac: https://ganeshsi
- vasankara.com/anaesthesia-meetings/#koreanesthesia-2026
-URL:https://www.koreanesthesia.org/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:swissanaesthesia-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261108
-SUMMARY:SwissAnaesthesia 2026
-LOCATION:Congress Kursaal Interlaken\, Interlaken\, Switzerland
-DESCRIPTION:SwissAnaesthesia 2026 - Perioperative Medicine 2026: Shaping ou
- r Future\nSwiss Society for Anaesthesiology and Perioperative Medicine (SS
- APM)\, together with SIGA-FSIA\nEarly rate ends Mon 19 Oct 2026.\nhttps://
- bbscongress.ch/en/swissanaesthesia\nAnaesthesia Meetings Almanac: https://
- ganeshsivasankara.com/anaesthesia-meetings/#swissanaesthesia-2026
-URL:https://bbscongress.ch/en/swissanaesthesia
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:esaic-connect-albania-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261108
-SUMMARY:CONNECT.Albania 2026
-LOCATION:Tirana\, Albania
-DESCRIPTION:CONNECT.Albania 2026 (ESAIC autumn meeting)\nEuropean Society o
- f Anaesthesiology and Intensive Care (ESAIC) with the Albanian Society of 
- Anaesthesiologists & Intensivists (ASAI)\nDates provisional: the organiser
-  has not yet confirmed them.\nhttps://connect.esaic.org/\nAnaesthesia Meet
- ings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#esaic-co
- nnect-albania-2026
-URL:https://connect.esaic.org/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:csa-fall-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261114
-SUMMARY:CSA Fall 2026 (Big Island)
-LOCATION:Fairmont Orchid\, Kohala Coast (Big Island\, Hawaii)\, United Stat
- es
-DESCRIPTION:CSA 2026 Fall Anesthesia Conference\nCalifornia Society of Anes
- thesiologists (CSA)\nhttps://csahq.org/events/csa-2026-fall-anesthesia-con
- ference/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
- sthesia-meetings/#csa-fall-2026
-URL:https://csahq.org/events/csa-2026-fall-anesthesia-conference/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:esaic-apsc-amsterdam-nov-2026@anaesthesia-meetings.ganeshsivasankara.co
- m
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261112
-SUMMARY:ESAIC APSC Amsterdam Nov 2026
-LOCATION:Academic Medical Center\, University of Amsterdam\, Amsterdam\, Ne
- therlands
-DESCRIPTION:ESAIC Advanced Patient Safety Course (APSC)\, Amsterdam\, Novem
- ber 2026\nEuropean Society of Anaesthesiology and Intensive Care (ESAIC) c
- ourse\, organised locally by a national society (not named on the ESAIC pa
- ge)\nhttps://esaic.org/professional-growth/educational-courses/apsc/\nAnae
- sthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetin
- gs/#esaic-apsc-amsterdam-nov-2026
-URL:https://esaic.org/professional-growth/educational-courses/apsc/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:das-asm-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261114
-SUMMARY:DAS 2026
-LOCATION:International Convention Centre (ICC) Wales\, Newport\, United Kin
- gdom
-DESCRIPTION:DAS 2026 Annual Scientific Meeting\nDifficult Airway Society\nA
- bstracts close Fri 7 Aug 2026.\nEarly rate ends Wed 9 Sep 2026.\nhttps://w
- ww.das2026.co.uk/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara
- .com/anaesthesia-meetings/#das-asm-2026
-URL:https://www.das2026.co.uk/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:journees-francophones-arp-2026@anaesthesia-meetings.ganeshsivasankara.c
- om
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261114
-SUMMARY:Journées Francophones ARP 2026
-LOCATION:Hôtel Palm Azur\, Djerba\, Djerba\, Tunisia
-DESCRIPTION:Journées Francophones d'Anesthésie Réanimation Pédiatriques
-  (JFAR 2026)\nSociété Tunisienne d'Anesthésie\, d'Analgésie et de Réa
- nimation (STAAR)\, in collaboration with ADARPEF (the French-speaking paed
- iatric anaesthesia and intensive care association)\nAbstracts close Tue 22
-  Sep 2026.\nEarly rate ends Mon 2 Nov 2026.\nhttps://staartunisia.tn/evene
- ments/journees-francophones-d-anesthesie-reanimation-ped\nAnaesthesia Meet
- ings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#journees
- -francophones-arp-2026
-URL:https://staartunisia.tn/evenements/journees-francophones-d-anesthesie-r
- eanimation-ped
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sach-congreso-chileno-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261115
-SUMMARY:SACH 2026
-LOCATION:Hotel Sheraton Santiago & Convention Center\, Santiago\, Chile
-DESCRIPTION:52° Congreso Chileno de Anestesiología 2026 (with the II Cong
- reso Latinoamericano de Anestesia Cardiovascular)\nSociedad de Anestesiolo
- gía de Chile (SACH)\nAbstracts close Mon 31 Aug 2026.\nEarly rate ends We
- d 1 Jul 2026.\nhttps://www.congresochilenodeanestesia.cl/\nAnaesthesia Mee
- tings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#sach-co
- ngreso-chileno-2026
-URL:https://www.congresochilenodeanestesia.cl/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:afsra-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261115
-SUMMARY:AFSRA 2026
-LOCATION:Cairo\, Egypt
-DESCRIPTION:14th Annual Conference of the African Society of Regional Anest
- hesia & Pain Therapy (AFSRA 2026)\nThe African Society for Regional Anesth
- esia and Pain Therapy (AFSRA)\nhttps://afsra.net/afsra-2026/\nAnaesthesia 
- Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#afsr
- a-2026
-URL:https://afsra.net/afsra-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sbi-eeg-bootcamp-madrid-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:SBI EEG Bootcamp Madrid
-LOCATION:Madrid\, Spain
-DESCRIPTION:SBI EEG Bootcamp BASIC\, Madrid\nSafe Brain Initiative (SBI)\; 
- local contact Dr. Alex Barroso\nhttps://safebraininitiative.com/eeg-bootca
- mp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesi
- a-meetings/#sbi-eeg-bootcamp-madrid-2026
-URL:https://safebraininitiative.com/eeg-bootcamp
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nwas-critical-care-kona-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261121
-SUMMARY:NWAS Critical Care Kona 2026
-LOCATION:Mauna Lani\, Auberge Resorts Collection\, Kona (Big Island\, Hawai
- i)\, United States
-DESCRIPTION:Critical Care: The Team Approach - Kona\, Hawaii - November 16 
- - 20\, 2026\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; in
- dependent CME provider)\nhttps://online3.northwestseminars.com/conference/
- view/CriticalCareTheTeamApproach/WDZMdg\nAnaesthesia Meetings Almanac: htt
- ps://ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical-care-kona-2
- 026
-URL:https://online3.northwestseminars.com/conference/view/CriticalCareTheTe
- amApproach/WDZMdg
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:icisa-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261120
-SUMMARY:ICISA 2026
-LOCATION:The David InterContinental Hotel Tel Aviv\, Tel Aviv\, Israel
-DESCRIPTION:International Congress of the Israel Society of Anesthesiologis
- ts (ICISA 2026)\nIsrael Society of Anesthesiologists (ISA)\nAbstracts clos
- e Thu 22 Oct 2026.\nhttps://www.icisa2026.com/\nAnaesthesia Meetings Alman
- ac: https://ganeshsivasankara.com/anaesthesia-meetings/#icisa-2026
-URL:https://www.icisa2026.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aic-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261122
-SUMMARY:AIC 2026
-LOCATION:Kongresszentrum Villach (Congress Center Villach)\, Villach\, Aust
- ria
-DESCRIPTION:AIC 2026 - Jahrestagung der ÖGARI (Austrian International Cong
- ress)\nÖGARI - Österreichische Gesellschaft für Anaesthesiologie\, Rean
- imation und Intensivmedizin\nhttps://www.oegari.at/\nAnaesthesia Meetings 
- Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aic-2026
-URL:https://www.oegari.at/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:anarlf-caen-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261121
-SUMMARY:ANARLF Caen 2026
-LOCATION:Caen\, France
-DESCRIPTION:Congrès ANARLF 2026\nAssociation de Neuro-Anesthésie Réanima
- tion de Langue Française (ANARLF)\nDates provisional: the organiser has n
- ot yet confirmed them.\nhttps://www.anarlf.fr/congr%C3%A8s-caen-2026\nAnae
- sthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetin
- gs/#anarlf-caen-2026
-URL:https://www.anarlf.fr/congr%C3%A8s-caen-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:rcoa-winter-symposium-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261121
-SUMMARY:RCoA Winter Symposium 2026
-LOCATION:London\, United Kingdom
-DESCRIPTION:RCoA Winter Symposium 2026\nRoyal College of Anaesthetists (RCo
- A)\nEarly rate ends Mon 31 Aug 2026.\nhttps://rcoa.ac.uk/events/winter-sym
- posium-2026\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/a
- naesthesia-meetings/#rcoa-winter-symposium-2026
-URL:https://rcoa.ac.uk/events/winter-symposium-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sas-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261122
-SUMMARY:SAS 2026
-LOCATION:Radisson Blu Hotel & Convention Center\, Riyadh Minhal\, Riyadh\, 
- Saudi Arabia
-DESCRIPTION:17th Saudi Anesthesia Conference (SAS 2026)\nSaudi Anesthesia S
- ociety\nAbstracts close Tue 15 Sep 2026.\nhttps://sas-conference.com/\nAna
- esthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeti
- ngs/#sas-2026
-URL:https://sas-conference.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cassa-annual-conference-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261122
-SUMMARY:CASSA 2026
-LOCATION:The Capital on the Park\, Johannesburg (Sandton)\, South Africa
-DESCRIPTION:2026 CASSA Annual Conference - Cardiac Anaesthesia from physiol
- ogy to precision\nCardiothoracic and Vascular Anaesthesia Society of South
- ern Africa (CASSA)\, a special interest group of the South African Society
-  of Anaesthesiologists (SASA)\nhttps://sasaweb.com/sasa_events/2026-cassa-
- annual-conference-cardiac-anaesthesia-from-physiology-to-precision/\nAnaes
- thesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeting
- s/#cassa-annual-conference-2026
-URL:https://sasaweb.com/sasa_events/2026-cassa-annual-conference-cardiac-an
- aesthesia-from-physiology-to-precision/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:isacon-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261130
-SUMMARY:ISACON 2026
-LOCATION:Uday Samudra Leisure Beach Hotel and Hotel KTDC Samudra\, Kovalam\
- , Thiruvananthapuram (Kovalam)\, India
-DESCRIPTION:ISACON National 2026 - 73rd Annual National Conference of the I
- ndian Society of Anaesthesiologists\nIndian Society of Anaesthesiologists 
- (ISA)\nAbstracts close Tue 10 Nov 2026.\nEarly rate ends Tue 2 Jun 2026.\n
- https://isacon2026national.com/\nAnaesthesia Meetings Almanac: https://gan
- eshsivasankara.com/anaesthesia-meetings/#isacon-2026
-URL:https://isacon2026national.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:psa-annual-convention-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261128
-SUMMARY:PSA Annual Convention 2026
-LOCATION:Marriott Grand Ballroom\, Pasay City\, Philippines
-DESCRIPTION:Philippine Society of Anesthesiologists 58th Annual Convention 
- 2026\nPhilippine Society of Anesthesiologists\, Inc. (PSA)\nhttps://www.ps
- a-inc.org/AnnualConvention2026\nAnaesthesia Meetings Almanac: https://gane
- shsivasankara.com/anaesthesia-meetings/#psa-annual-convention-2026
-URL:https://www.psa-inc.org/AnnualConvention2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:rcoa-anaesthesia-research-2026@anaesthesia-meetings.ganeshsivasankara.c
- om
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:Anaesthesia Research 2026 (Southampton)
-LOCATION:Southampton\, United Kingdom
-DESCRIPTION:Anaesthesia Research 2026: Advancing Science\, Transforming Car
- e\nRoyal College of Anaesthetists (RCoA) with partner organising groups (t
- he page says 'many organising groups' without naming them)\nhttps://www.rc
- oa.ac.uk/events/anaesthesia-research-2026-advancing-science-transforming-c
- are\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthes
- ia-meetings/#rcoa-anaesthesia-research-2026
-URL:https://www.rcoa.ac.uk/events/anaesthesia-research-2026-advancing-scien
- ce-transforming-care
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cba-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261130
-SUMMARY:CBA 2026
-LOCATION:Fortaleza\, Brazil
-DESCRIPTION:71º Congresso Brasileiro de Anestesiologia (CBA 2026)\nSocieda
- de Brasileira de Anestesiologia (SBA)\nhttps://www.cba2026.com.br/\nAnaest
- hesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings
- /#cba-2026
-URL:https://www.cba2026.com.br/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:siva-asm-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261128
-SUMMARY:SIVA ASM 2026
-LOCATION:Sandy Park Conference Centre\, Exeter\, United Kingdom
-DESCRIPTION:Annual Scientific Meeting of the Society for Intravenous Anaest
- hesia 2026\nSociety for Intravenous Anaesthesia (SIVA)\nAbstracts close Mo
- n 12 Oct 2026.\nhttps://www.sivameetings.co.uk/\nAnaesthesia Meetings Alma
- nac: https://ganeshsivasankara.com/anaesthesia-meetings/#siva-asm-2026
-URL:https://www.sivameetings.co.uk/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:te-aka-tauwhiro-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261129
-SUMMARY:Te Aka Tauwhiro 2026
-LOCATION:Millennium Hotel Queenstown\, Queenstown\, New Zealand
-DESCRIPTION:Te Aka Tauwhiro: Aotearoa Anaesthesia Trainee Meeting\nNew Zeal
- and Society of Anaesthetists (NZSA) - Ngā Ringa Tauwhiro\nEarly rate ends
-  Mon 2 Nov 2026.\nhttps://www.tauwhiro.anaesthesia.nz/\nAnaesthesia Meetin
- gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#te-aka-tau
- whiro-2026
-URL:https://www.tauwhiro.anaesthesia.nz/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sbi-eeg-bootcamp-poznan-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:SBI EEG Bootcamp Poznań
-LOCATION:Poznań\, Poland
-DESCRIPTION:SBI EEG Bootcamp BASIC\, Poznań\nSafe Brain Initiative (SBI)\;
-  local contact Dr. Bartosz Kozlowski\nhttps://safebraininitiative.com/eeg-
- bootcamp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
- sthesia-meetings/#sbi-eeg-bootcamp-poznan-2026
-URL:https://safebraininitiative.com/eeg-bootcamp
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nwas-topics-aruba-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261205
 SUMMARY:NWAS Aruba 2026
@@ -482,23 +29,55 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:siaarti-acp-florence-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:ACP SIAARTI 2026
-LOCATION:Florence\, Italy
+LOCATION:Florence Learning Center (Sala Auditorium)\, Florence\, Italy
 DESCRIPTION:Congresso ACP SIAARTI 2026 - Area Culturale Pediatrica (with pr
  e-congress workshops)\nSocietà Italiana di Anestesia Analgesia Rianimazio
- ne e Terapia Intensiva (SIAARTI)\, Area Culturale Pediatrica\nhttps://www.
- siaarti.it/events/219034\nAnaesthesia Meetings Almanac: https://ganeshsiva
- sankara.com/anaesthesia-meetings/#siaarti-acp-florence-2026
+ ne e Terapia Intensiva (SIAARTI)\, Area Culturale Pediatrica\nEarly rate e
+ nds Sat 10 Oct 2026.\nhttps://www.siaarti.it/events/219034\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#siaart
+ i-acp-florence-2026
 URL:https://www.siaarti.it/events/219034
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:divi-kongress-2026@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261205
+SUMMARY:DIVI 2026
+LOCATION:CCH\, Congress Center Hamburg\, Hamburg\, Germany
+DESCRIPTION:26. DIVI Kongress 2026 (26th Congress of the German Interdiscip
+ linary Association for Intensive Care and Emergency Medicine)\nDeutsche In
+ terdisziplinäre Vereinigung für Intensiv- und Notfallmedizin e.V. (DIVI)
+ \, Berlin\nhttps://kongress.divi.de/\nAnaesthesia Meetings Almanac: https:
+ //ganeshsivasankara.com/anaesthesia-meetings/#divi-kongress-2026
+URL:https://kongress.divi.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-critical-care-charleston-2026@anaesthesia-meetings.ganeshsivasanka
+ ra.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261207
+SUMMARY:NWAS Critical Care Charleston 2026
+LOCATION:The Francis Marion Hotel\, Charleston\, United States
+DESCRIPTION:Critical Care: The Team Approach - Charleston\, South Carolina 
+ - December 3 - 6\, 2026\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Was
+ hington\; independent CME provider)\nhttps://online3.northwestseminars.com
+ /conference/view/WDZudA\nAnaesthesia Meetings Almanac: https://ganeshsivas
+ ankara.com/anaesthesia-meetings/#nwas-critical-care-charleston-2026
+URL:https://online3.northwestseminars.com/conference/view/WDZudA
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sbu-istanbul-anesthesia-symposium-2026@anaesthesia-meetings.ganeshsivas
  ankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261206
 SUMMARY:SBÜ Istanbul Anesthesia Symposium
@@ -514,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espa-eeg-bootcamp-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Paediatric EEG Bootcamp
@@ -532,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ihi-forum-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261210
 SUMMARY:IHI Forum 2026
@@ -547,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-current-topics-palm-beach-2026@anaesthesia-meetings.ganeshsivasank
  ara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261211
 SUMMARY:NWAS Palm Beach 2026
@@ -563,8 +142,25 @@ URL:https://nwas2.northwestseminars.com/conference/view/CurrentTopicsinAnes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ssa-aoa-joint-winter-meeting-2026@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:SSA Winter Meeting 2026
+LOCATION:The Studio Glasgow\, Glasgow\, United Kingdom
+DESCRIPTION:Joint Winter Meeting of the Scottish Society of Anaesthetists a
+ nd the Association of Anaesthetists 2026\nAssociation of Anaesthetists wit
+ h the Scottish Society of Anaesthetists (SSA)\nEarly rate ends Tue 27 Oct 
+ 2026.\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=105
+ 2\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#ssa-aoa-joint-winter-meeting-2026
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1052
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aea-lyon-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261212
 SUMMARY:AEA Lyon 2026
@@ -578,7 +174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esra-instructor-course-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:ESRA Instructor Course 2026
@@ -592,22 +188,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pga80-2026@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261215
 SUMMARY:PGA80
 LOCATION:New York Marriott Marquis\, New York\, United States
 DESCRIPTION:PGA80 - 80th PostGraduate Assembly in Anesthesiology 2026\nNew 
- York State Society of Anesthesiologists\, Inc. (NYSSA)\nEarly rate ends We
- d 30 Sep 2026.\nhttps://www.pga.nyc/\nAnaesthesia Meetings Almanac: https:
- //ganeshsivasankara.com/anaesthesia-meetings/#pga80-2026
+ York State Society of Anesthesiologists\, Inc. (NYSSA)\nAbstracts close We
+ d 15 Jul 2026.\nEarly rate ends Wed 30 Sep 2026.\nhttps://www.pga.nyc/\nAn
+ aesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meet
+ ings/#pga80-2026
 URL:https://www.pga.nyc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-augsburg-2026@anaesthesia-meetings.ganeshsivasankara.c
  om
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:SBI EEG Bootcamp Augsburg
@@ -622,7 +219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-hong-kong-2026@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:SBI EEG Bootcamp Hong Kong
@@ -635,9 +232,28 @@ URL:https://safebraininitiative.com/eeg-bootcamp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-topics-holiday-cruise-2026@anaesthesia-meetings.ganeshsivasankara.
+ com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270104
+SUMMARY:NWAS holiday cruise 2026-27
+LOCATION:Celebrity Cruises Celebrity Xcel (cruise ship)\, Miami (St. Thomas
+  and Antigua holiday cruise)\, United States
+DESCRIPTION:Topics in Anesthesia : 7-Night St. Thomas & Antigua Holiday Cru
+ ise (December 27\, 2026 - January 3\, 2027)\nNorthwest Anesthesia Seminars
+  (NWAS\, Pasco\, Washington\; independent CME provider)\nhttps://nwas2.nor
+ thwestseminars.com/conference/view/TopicsinAnesthesia/WDZUaQ\nAnaesthesia 
+ Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas
+ -topics-holiday-cruise-2026
+URL:https://nwas2.northwestseminars.com/conference/view/TopicsinAnesthesia/
+ WDZUaQ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:esaic-apsc-amsterdam-jan-2027@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:ESAIC APSC Amsterdam Jan 2027
@@ -645,16 +261,16 @@ LOCATION:Academic Medical Center\, University of Amsterdam\, Amsterdam\, Ne
  therlands
 DESCRIPTION:ESAIC Advanced Patient Safety Course (APSC)\, Amsterdam\, Janua
  ry 2027\nEuropean Society of Anaesthesiology and Intensive Care (ESAIC) co
- urse\, organised locally by a national society (not named on the ESAIC pag
- e)\nhttps://esaic.org/professional-growth/educational-courses/apsc/\nAnaes
- thesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeting
- s/#esaic-apsc-amsterdam-jan-2027
+ urse\, 'Organised by National Societies'\, with the Academic Medical Cente
+ r\, University of Amsterdam\nhttps://esaic.org/professional-growth/educati
+ onal-courses/apsc/\nAnaesthesia Meetings Almanac: https://ganeshsivasankar
+ a.com/anaesthesia-meetings/#esaic-apsc-amsterdam-jan-2027
 URL:https://esaic.org/professional-growth/educational-courses/apsc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-relevant-maui-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270116
 SUMMARY:NWAS Maui Jan 2027
@@ -671,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-topics-sarasota-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270118
 SUMMARY:NWAS Sarasota 2027
@@ -687,13 +303,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sta-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270118
 SUMMARY:STA 2027
 LOCATION:W Scottsdale\, Scottsdale\, United States
 DESCRIPTION:2027 STA Annual Meeting (Society for Technology in Anesthesia)\
- nSociety for Technology in Anesthesia (STA)\nAbstracts close Sun 15 Nov 20
+ nSociety for Technology in Anesthesia (STA)\nAbstracts close Sun 22 Nov 20
  26.\nEarly rate ends Sun 15 Nov 2026.\nhttps://www.stahq.org/events/annual
  -meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
  sthesia-meetings/#sta-2027
@@ -702,7 +318,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aoa-wsm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270116
 SUMMARY:WSM 2027
@@ -718,7 +334,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esra-winter-week-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270123
 SUMMARY:ESRA Winter Week 2027
@@ -734,7 +350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mount-sinai-clinical-update-curacao-2027@anaesthesia-meetings.ganeshsiv
  asankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270123
 SUMMARY:Mount Sinai Clinical Update Curaçao 2027
@@ -752,7 +368,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:winter-pain-symposium-tignes-2027@anaesthesia-meetings.ganeshsivasankar
  a.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270123
 SUMMARY:Winter Pain Symposium 2027
@@ -766,7 +382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:csa-winter-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
 SUMMARY:CSA Winter 2027 (Maui)
@@ -780,8 +396,23 @@ URL:https://csahq.org/events/csa-2027-winter-anesthesia-conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sulat-koulutuspaivat-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270123
+SUMMARY:SULAT 2027
+LOCATION:Original Sokos Hotel Wiklund\, Wauditorio\, Turku\, Finland
+DESCRIPTION:SULAT-koulutuspäivät 2027 (Finnish paediatric anaesthesia tra
+ ining days)\nSULAT\, the paediatric anaesthesia section of the Finnish Soc
+ iety of Anaesthesiologists (Suomen Anestesiologiyhdistys\, SAY)\nhttps://s
+ ay.fi/sulat2027\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#sulat-koulutuspaivat-2027
+URL:https://say.fi/sulat2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asa-advance-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270125
 SUMMARY:ASA ADVANCE 2027
@@ -795,8 +426,41 @@ URL:https://www.asahq.org/advance
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:st-anton-ains-symposium-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270130
+SUMMARY:St. Anton AINS 2027
+LOCATION:St. Anton am Arlberg\, Austria
+DESCRIPTION:46. Internationales AINS Symposium St. Anton am Arlberg 2027\nU
+ niCom AINS gGmbH\, Rostock (scientific leadership Prof. Thea Koch\, Prof. 
+ Kai Zacharowski\, Dr. Karin Becke-Jakob\, Prof. Jan Roesner)\; endorsed by
+  ESAIC\nhttps://st-anton-anaesthesie.de/\nAnaesthesia Meetings Almanac: ht
+ tps://ganeshsivasankara.com/anaesthesia-meetings/#st-anton-ains-symposium-
+ 2027
+URL:https://st-anton-anaesthesie.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-critical-care-key-largo-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270130
+SUMMARY:NWAS Critical Care Key Largo 2027
+LOCATION:Playa Largo Resort and Spa\, Key Largo (Florida Keys)\, United Sta
+ tes
+DESCRIPTION:Critical Care: The Team Approach - Key Largo\, Florida - Januar
+ y 26 - 29\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://online3.northwestseminars.com/confer
+ ence/view/V2FIcA\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.
+ com/anaesthesia-meetings/#nwas-critical-care-key-largo-2027
+URL:https://online3.northwestseminars.com/conference/view/V2FIcA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sfar-strasbourg-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:SFAR Strasbourg 2027
@@ -810,7 +474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aspen-anesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Aspen Anesthesia 2027
@@ -827,21 +491,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:block-and-pain-paris-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Block & Pain 2027
 LOCATION:COMET Bourse (Comet Meetings - Bourse)\, Paris\, France
-DESCRIPTION:Congrès Block & Pain : Anesthésie & Douleur\nBlock & Pain\nEa
- rly rate ends Sun 1 Nov 2026.\nhttps://www.blockandpain.com/\nAnaesthesia 
- Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#bloc
- k-and-pain-paris-2027
+DESCRIPTION:Congrès Block & Pain : Anesthésie & Douleur\nESRA France (Blo
+ ck & Pain)\nEarly rate ends Sun 1 Nov 2026.\nhttps://www.blockandpain.com/
+ \nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-
+ meetings/#block-and-pain-paris-2027
 URL:https://www.blockandpain.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jefferson-anesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270205
 SUMMARY:Jefferson Anesthesia 2027 (Big Sky)
@@ -857,7 +521,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-innsbruck-2027@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SBI EEG Bootcamp Innsbruck
@@ -870,9 +534,23 @@ URL:https://safebraininitiative.com/eeg-bootcamp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sca-echo-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:SCA Echo 2027
+LOCATION:Hilton Nashville Downtown\, Nashville\, United States
+DESCRIPTION:SCA Echo 2027\nSociety of Cardiovascular Anesthesiologists (SCA
+ )\nEarly rate ends Thu 17 Dec 2026.\nhttps://scahq.org/upcoming-event/sca-
+ echo-2027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/an
+ aesthesia-meetings/#sca-echo-2027
+URL:https://scahq.org/upcoming-event/sca-echo-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:caicsl-annual-academic-congress-2027@anaesthesia-meetings.ganeshsivasan
  kara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
 SUMMARY:CAICSL Congress 2027
@@ -888,7 +566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-india-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SBI EEG Bootcamp India
@@ -902,7 +580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:stanley-update-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270212
 SUMMARY:Stanley Update 2027 (Park City)
@@ -918,7 +596,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-munich-basic-feb-2027@anaesthesia-meetings.ganeshsivas
  ankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SBI EEG Bootcamp Munich (BASIC\, Feb)
@@ -932,7 +610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-critical-care-oahu-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
 SUMMARY:NWAS Critical Care Oahu 2027
@@ -951,7 +629,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-anesthesia-update-orlando-2027@anaesthesia-meetings.ganeshsivasank
  ara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270220
 SUMMARY:NWAS Orlando 2027
@@ -967,7 +645,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sci-sedar-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270220
 SUMMARY:SCI-SEDAR 2027
@@ -983,7 +661,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:paf-clinical-conference-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:PAF Clinical Conference 2027
@@ -998,7 +676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crash-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270226
 SUMMARY:CRASH 2027 (Vail)
@@ -1012,16 +690,49 @@ URL:https://medschool.cuanschutz.edu/anesthesiology/education/crash
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-obstetric-park-city-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:NWAS Obstetric Park City 2027
+LOCATION:The Chateaux Deer Valley\, Park City\, United States
+DESCRIPTION:Topics in Obstetric Anesthesia - Park City\, Utah - February 22
+  - 26\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; i
+ ndependent CME provider)\nhttps://nwas2.northwestseminars.com/conference/v
+ iew/TopicsinObstetricAnesthesia/V2FIdQ\nAnaesthesia Meetings Almanac: http
+ s://ganeshsivasankara.com/anaesthesia-meetings/#nwas-obstetric-park-city-2
+ 027
+URL:https://nwas2.northwestseminars.com/conference/view/TopicsinObstetricAn
+ esthesia/V2FIdQ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-core-topics-exeter-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Core Topics Exeter 2027
+LOCATION:Sandy Park Conference Centre\, Exeter\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Exeter 2027 (hybrid)\n
+ Association of Anaesthetists\; local organisers Dr Adam Green and Dr Katri
+ na Henderson\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDat
+ eId=1080\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#aoa-core-topics-exeter-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1080
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:spaqi-perioperative-medicine-summit-2027@anaesthesia-meetings.ganeshsiv
  asankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270228
 SUMMARY:SPAQI Perioperative Medicine Summit 2027
 LOCATION:Grand Hyatt Atlanta\, Atlanta\, United States
 DESCRIPTION:22nd Annual Perioperative Medicine Summit (SPAQI)\nSociety for 
  Perioperative Assessment and Quality Improvement (SPAQI)\nAbstracts close 
- Fri 13 Nov 2026.\nEarly rate ends Sun 24 Jan 2027.\nhttps://www.spaqi.org/
+ Wed 25 Nov 2026.\nEarly rate ends Sun 24 Jan 2027.\nhttps://www.spaqi.org/
  2027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesth
  esia-meetings/#spaqi-perioperative-medicine-summit-2027
 URL:https://www.spaqi.org/2027/
@@ -1029,7 +740,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:whistler-summit-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:Whistler Summit 2027
@@ -1044,7 +755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:psmf-summit-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:PSMF Summit 2027
@@ -1060,7 +771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:maui-anesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270307
 SUMMARY:Maui Anesthesia 2027
@@ -1078,7 +789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-potsdam-2027@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SBI EEG Bootcamp Potsdam
@@ -1091,8 +802,40 @@ URL:https://safebraininitiative.com/eeg-bootcamp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:esaic-patient-safety-masterclass-porto-2027@anaesthesia-meetings.ganesh
+ sivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:ESAIC Patient Safety Masterclass 2027
+LOCATION:Faculty of Medicine of the University of Porto\, Porto\, Portugal
+DESCRIPTION:Patient Safety and Quality Masterclass 2027\nEuropean Society o
+ f Anaesthesiology and Intensive Care (ESAIC)\nEarly rate ends Fri 12 Feb 2
+ 027.\nhttps://esaic.org/events/patient-safety-and-quality-masterclass-2027
+ /\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#esaic-patient-safety-masterclass-porto-2027
+URL:https://esaic.org/events/patient-safety-and-quality-masterclass-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-critical-care-new-orleans-2027@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:NWAS Critical Care New Orleans 2027
+LOCATION:The Windsor Court\, New Orleans\, United States
+DESCRIPTION:Critical Care: The Team Approach - New Orleans\, Louisiana - Ma
+ rch 1 - 4\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://online3.northwestseminars.com/confer
+ ence/view/V2FYcQ\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.
+ com/anaesthesia-meetings/#nwas-critical-care-new-orleans-2027
+URL:https://online3.northwestseminars.com/conference/view/V2FYcQ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ccas-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270305
 SUMMARY:CCAS 2027
@@ -1106,9 +849,39 @@ URL:https://www2.ccasociety.org/meetings/2027annual/guide
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sppm-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:SPPM 2027
+LOCATION:Atlantis Paradise Island\, Nassau\, Bahamas
+DESCRIPTION:SPPM 14th Annual Meeting 2027 (Society for Pediatric Pain Medic
+ ine)\nSociety for Pediatric Pain Medicine (SPPM)\, a subspecialty section 
+ of the Society for Pediatric Anesthesia\nhttps://www2.pedspainmedicine.org
+ /meetings/2027annual/guide\nAnaesthesia Meetings Almanac: https://ganeshsi
+ vasankara.com/anaesthesia-meetings/#sppm-annual-meeting-2027
+URL:https://www2.pedspainmedicine.org/meetings/2027annual/guide
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aoa-core-topics-belfast-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Core Topics Belfast 2027
+LOCATION:Europa Hotel Belfast\, Belfast\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Belfast 2027 (hybrid)\
+ nAssociation of Anaesthetists\; local organisers Leanne Laverty and Dr Chr
+ istina Yap\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateI
+ d=1086\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaest
+ hesia-meetings/#aoa-core-topics-belfast-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1086
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:spa-aap-pediatric-anesthesiology-2027@anaesthesia-meetings.ganeshsivasa
  nkara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:Pediatric Anesthesiology 2027
@@ -1126,7 +899,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hfes-health-care-symposium-2027@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270312
 SUMMARY:HFES Health Care Symposium 2027
@@ -1142,7 +915,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:quality-forum-vancouver-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270312
 SUMMARY:Quality Forum 2027
@@ -1155,7 +928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:wcrapm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270314
 SUMMARY:WCRAPM 2027
@@ -1172,24 +945,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jona-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:JONA 2027
 LOCATION:São Luís\, Brazil
-DESCRIPTION:Jornada Nordeste de Anestesiologia (JONA) 2027\nSociedade Brasi
- leira de Anestesiologia (SBA) regional meeting\, as listed in the SBA agen
- da\nhttps://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jona-2
- 027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
- sia-meetings/#jona-2027
+DESCRIPTION:4ª Jornada Nordeste de Anestesiologia (JONA) 2027\nSociedade B
+ rasileira de Anestesiologia (SBA) regional meeting\, as listed in the SBA 
+ agenda\nhttps://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jo
+ na-2027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#jona-2027
 URL:https://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jona-20
  27/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-topics-caribbean-cruise-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270321
+SUMMARY:NWAS Topics in Anesthesia Caribbean Cruise 2027
+LOCATION:Celebrity Apex (Celebrity Cruises)\, sailing from Port Canaveral\,
+  Orlando (Port Canaveral\, Celebrity Apex cruise)\, United States
+DESCRIPTION:Topics in Anesthesia: 7-Night St. Thomas\, St. Kitts & Puerto P
+ lata Cruise - March 13 - 20\, 2027\nNorthwest Anesthesia Seminars (NWAS\, 
+ Pasco\, Washington\; independent CME provider)\nhttps://nwas2.northwestsem
+ inars.com/conference/view/V0tQdg\nAnaesthesia Meetings Almanac: https://ga
+ neshsivasankara.com/anaesthesia-meetings/#nwas-topics-caribbean-cruise-202
+ 7
+URL:https://nwas2.northwestseminars.com/conference/view/V0tQdg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sccm-critical-care-congress-2027@anaesthesia-meetings.ganeshsivasankara
+ .com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270317
+SUMMARY:SCCM Congress 2027
+LOCATION:San Diego Convention Center\, San Diego\, United States
+DESCRIPTION:SCCM 2027 Critical Care Congress\nSociety of Critical Care Medi
+ cine (SCCM)\nEarly rate ends Fri 18 Dec 2026.\nhttps://www.sccm.org/congre
+ ss\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesi
+ a-meetings/#sccm-critical-care-congress-2027
+URL:https://www.sccm.org/congress
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nwas-fresh-tracks-breckenridge-2027@anaesthesia-meetings.ganeshsivasank
  ara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
 SUMMARY:NWAS Breckenridge 2027
@@ -1205,9 +1011,25 @@ URL:https://nwas2.northwestseminars.com/conference/view/FreshTracksinAnesth
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:uf-perioperative-medicine-summit-vail-2027@anaesthesia-meetings.ganeshs
+ ivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:UF Ski Summit Vail 2027
+LOCATION:Antlers at Vail Conference Center\, Vail\, United States
+DESCRIPTION:PeriOperative Medicine Summit 2027 (UF Spring Anesthesia Ski Su
+ mmit\, Vail)\nUniversity of Florida College of Medicine\, Department of An
+ esthesiology (UF Anesthesiology CME)\nhttps://anest.cme.ufl.edu/\nAnaesthe
+ sia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#
+ uf-perioperative-medicine-summit-vail-2027
+URL:https://anest.cme.ufl.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:esaic-statistics-masterclass-rome-2027@anaesthesia-meetings.ganeshsivas
  ankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:ESAIC Statistics Masterclass Rome 2027
@@ -1223,7 +1045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-topics-tucson-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270320
 SUMMARY:NWAS Tucson 2027
@@ -1239,7 +1061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:esaic-apsc-lisbon-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270319
 SUMMARY:ESAIC APSC Lisbon 2027
@@ -1253,9 +1075,27 @@ URL:https://esaic.org/professional-growth/educational-courses/apsc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aoa-core-topics-midlands-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Core Topics Midlands 2027
+LOCATION:Trent Bridge (Nottinghamshire County Cricket Club)\, Nottingham\, 
+ United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Midlands 2027 (hybrid)
+ \nAssociation of Anaesthetists\; local organisers Dr Umair Ansari\, Dr Mar
+ k Barley\, Dr Rishie Sinha and Dr William Rattenberry\nhttps://anaesthetis
+ ts.org/Events/Event-Details.aspx?eventDateId=1081\nAnaesthesia Meetings Al
+ manac: https://ganeshsivasankara.com/anaesthesia-meetings/#aoa-core-topics
+ -midlands-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1081
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-st-gallen-2027@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SBI EEG Bootcamp St. Gallen
@@ -1273,8 +1113,24 @@ URL:https://www.h-och.ch/ueber-uns/veranstaltungen/1-st-galler-sbi-eeg-boot
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-trauma-monterey-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270327
+SUMMARY:NWAS Trauma Monterey 2027
+LOCATION:Portola Hotel & Spa at Monterey Bay\, Monterey\, United States
+DESCRIPTION:Topics in Trauma Anesthesia - Monterey\, California - March 23 
+ - 26\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; in
+ dependent CME provider)\nhttps://nwas2.northwestseminars.com/conference/vi
+ ew/TopicsinTraumaAnesthesia/V2FMaQ\nAnaesthesia Meetings Almanac: https://
+ ganeshsivasankara.com/anaesthesia-meetings/#nwas-trauma-monterey-2027
+URL:https://nwas2.northwestseminars.com/conference/view/TopicsinTraumaAnest
+ hesia/V2FMaQ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aua-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:AUA 2027
@@ -1289,7 +1145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dace-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:DACE 2027
@@ -1303,23 +1159,74 @@ URL:https://dubaianaesthesia.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:toronto-anesthesia-symposium-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:TAS Toronto 2027
+LOCATION:Chestnut Conference Centre\, Toronto\, Canada
+DESCRIPTION:Toronto Anesthesia Symposium 2027\nContinuing Professional Deve
+ lopment\, Temerty Faculty of Medicine\, University of Toronto\nhttps://www
+ .cpd.utoronto.ca/anesthesia/\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#toronto-anesthesia-symposium-2027
+URL:https://www.cpd.utoronto.ca/anesthesia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-critical-care-orlando-2027@anaesthesia-meetings.ganeshsivasankara.
+ com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270410
+SUMMARY:NWAS Critical Care Orlando 2027
+LOCATION:Hard Rock Hotel at Universal Orlando\, Orlando\, United States
+DESCRIPTION:Critical Care: The Team Approach - Orlando\, Florida - April 6 
+ - 9\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; ind
+ ependent CME provider)\nhttps://online3.northwestseminars.com/conference/v
+ iew/critical-care-the-team-approach/V0tidg\nAnaesthesia Meetings Almanac: 
+ https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical-care-orl
+ ando-2027
+URL:https://online3.northwestseminars.com/conference/view/critical-care-the
+ -team-approach/V0tidg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sca-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 SUMMARY:SCA 2027
 LOCATION:Bellagio Las Vegas\, Las Vegas\, United States
 DESCRIPTION:Society of Cardiovascular Anesthesiologists 49th Annual Meeting
   and Workshops (SCA 2027)\nSociety of Cardiovascular Anesthesiologists (SC
- A)\nAbstracts close Tue 1 Dec 2026.\nhttps://scahq.org/upcoming-event/sca-
- annual-meeting-and-workshops-2027/\nAnaesthesia Meetings Almanac: https://
- ganeshsivasankara.com/anaesthesia-meetings/#sca-2027
+ A)\nAbstracts close Tue 1 Dec 2026.\nEarly rate ends Thu 4 Feb 2027.\nhttp
+ s://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/\nAnaes
+ thesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeting
+ s/#sca-2027
 URL:https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sca-thoracic-symposium-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SCA Thoracic Symposium 2027
+LOCATION:Bellagio Las Vegas\, Las Vegas\, United States
+DESCRIPTION:15th Annual Thoracic Anesthesia Symposium and Workshops 2027\nS
+ ociety of Cardiovascular Anesthesiologists (SCA)\nAbstracts close Tue 1 De
+ c 2026.\nEarly rate ends Thu 4 Feb 2027.\nhttps://scahq.org/upcoming-event
+ /thoracic-anesthesia-symposium-and-workshops-2027/\nAnaesthesia Meetings A
+ lmanac: https://ganeshsivasankara.com/anaesthesia-meetings/#sca-thoracic-s
+ ymposium-2027
+URL:https://scahq.org/upcoming-event/thoracic-anesthesia-symposium-and-work
+ shops-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:csa-annual-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:CSA Annual 2027 (Anaheim)
@@ -1335,7 +1242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pannz-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:PANNZ 2027
@@ -1343,17 +1250,16 @@ LOCATION:Marlborough Events Centre\, Blenheim\, New Zealand
 DESCRIPTION:PANNZ Educational Update Meeting 2027\nPaediatric Anaesthesia N
  etwork New Zealand (PANNZ)\, jointly hosted by the Society for Paediatric 
  Anaesthesia in New Zealand and Australia (SPANZA) and the New Zealand Soci
- ety of Anaesthetists (NZSA)\nDates provisional: the organiser has not yet 
- confirmed them.\nhttps://anaesthesia.nz/events/pannz-educational-update-me
- eting/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaest
- hesia-meetings/#pannz-2027
+ ety of Anaesthetists (NZSA)\nhttps://anaesthesia.nz/events/pannz-education
+ al-update-meeting/\nAnaesthesia Meetings Almanac: https://ganeshsivasankar
+ a.com/anaesthesia-meetings/#pannz-2027
 URL:https://anaesthesia.nz/events/pannz-educational-update-meeting/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-munich-basic-apr-2027@anaesthesia-meetings.ganeshsivas
  ankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:SBI EEG Bootcamp Munich (BASIC\, Apr)
@@ -1368,7 +1274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sea-spring-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:SEA Spring Meeting 2027
@@ -1384,7 +1290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-challenges-kauai-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270424
 SUMMARY:NWAS Kauai Apr 2027
@@ -1402,7 +1308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:healthcare-improvement-forum-lisbon-2027@anaesthesia-meetings.ganeshsiv
  asankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270423
 SUMMARY:Healthcare Improvement Forum Lisbon 2027
@@ -1410,16 +1316,16 @@ LOCATION:CCL - Lisbon Congress Centre (Centro de Congressos de Lisboa)\, Li
  sbon\, Portugal
 DESCRIPTION:Healthcare Improvement Forum (formerly International Forum on Q
  uality and Safety in Healthcare)\, Lisbon 2027\nInstitute for Healthcare I
- mprovement (IHI) and BMJ Group\nAbstracts close Wed 7 Oct 2026.\nhttps://h
- ealthcareimprovementforum.bmj.com/lisbon/\nAnaesthesia Meetings Almanac: h
- ttps://ganeshsivasankara.com/anaesthesia-meetings/#healthcare-improvement-
- forum-lisbon-2027
+ mprovement (IHI) and BMJ Group\nAbstracts close Wed 7 Oct 2026.\nEarly rat
+ e ends Wed 16 Dec 2026.\nhttps://healthcareimprovementforum.bmj.com/lisbon
+ /\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#healthcare-improvement-forum-lisbon-2027
 URL:https://healthcareimprovementforum.bmj.com/lisbon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:copa-saesp-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270425
 SUMMARY:COPA 2027
@@ -1434,7 +1340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-topics-destin-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:NWAS Destin 2027
@@ -1451,20 +1357,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ra-uk-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270424
 SUMMARY:RA-UK 2027
 LOCATION:ICC Belfast\, Belfast\, United Kingdom
 DESCRIPTION:RA-UK Annual Scientific Meeting 2027\nRegional Anaesthesia UK (
- RA-UK)\nhttps://ra-uk.org/asm/ra-uk-2027-belfast\nAnaesthesia Meetings Alm
- anac: https://ganeshsivasankara.com/anaesthesia-meetings/#ra-uk-asm-2027
+ RA-UK)\nEarly rate ends Fri 5 Feb 2027.\nhttps://ra-uk.org/asm/ra-uk-2027-
+ belfast\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaes
+ thesia-meetings/#ra-uk-asm-2027
 URL:https://ra-uk.org/asm/ra-uk-2027-belfast
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaq-congres-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270425
 SUMMARY:AAQ 2027
@@ -1478,9 +1385,24 @@ URL:https://www.anesthesie-quebec.org/fr/congres-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-fribourg-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:SBI EEG Bootcamp Fribourg
+LOCATION:Fribourg\, Switzerland
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Fribourg\nSafe Brain Initiative (SBI)\
+ ; local contact Dr. med. Isabel Marcolino\nhttps://safebraininitiative.com
+ /eeg-bootcamp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com
+ /anaesthesia-meetings/#sbi-eeg-bootcamp-fribourg-2027
+URL:https://safebraininitiative.com/eeg-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-hannover-2027@anaesthesia-meetings.ganeshsivasankara.c
  om
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SBI EEG Bootcamp Hannover
@@ -1493,8 +1415,26 @@ URL:https://safebraininitiative.com/eeg-bootcamp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-critical-care-napa-april-2027@anaesthesia-meetings.ganeshsivasanka
+ ra.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:NWAS Critical Care Napa Apr 2027
+LOCATION:Napa Valley Marriott Hotel & Spa\, Napa\, United States
+DESCRIPTION:Critical Care: The Team Approach - Napa Valley\, California - A
+ pril 26 - 29\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washing
+ ton\; independent CME provider)\nhttps://online3.northwestseminars.com/con
+ ference/view/critical-care-the-team-approach/V2FUbw\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical
+ -care-napa-april-2027
+URL:https://online3.northwestseminars.com/conference/view/critical-care-the
+ -team-approach/V2FUbw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anzca-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270505
 SUMMARY:ANZCA ASM 2027
@@ -1509,7 +1449,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iars-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
 SUMMARY:IARS 2027
@@ -1524,9 +1464,43 @@ URL:https://meetings.iars.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-anesthesia-mediterranean-cruise-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270512
+SUMMARY:NWAS Mediterranean cruise May 2027
+LOCATION:Celebrity Cruises Celebrity Equinox (cruise ship)\, Barcelona (Gre
+ ek Isles and Malta cruise\, ends in Rome)\, Spain
+DESCRIPTION:Anesthesia in the Mediterranean : 10-Night Greek Isles & Malta 
+ Cruise (May 1 - 11\, 2027)\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, 
+ Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.co
+ m/conference/view/AnesthesiaintheMediterranean/V0tiag\nAnaesthesia Meeting
+ s Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-anesth
+ esia-mediterranean-cruise-2027
+URL:https://nwas2.northwestseminars.com/conference/view/AnesthesiaintheMedi
+ terranean/V0tiag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-chicago-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SBI EEG Bootcamp Chicago
+LOCATION:Chicago\, United States
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Chicago\nSafe Brain Initiative (SBI)\;
+  local contact Prof. Vanessa Moll\nhttps://safebraininitiative.com/eeg-boo
+ tcamp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesth
+ esia-meetings/#sbi-eeg-bootcamp-chicago-2027
+URL:https://safebraininitiative.com/eeg-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hms-anesthesiology-update-boston-2027@anaesthesia-meetings.ganeshsivasa
  nkara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270508
 SUMMARY:HMS Anesthesiology Update 2027
@@ -1540,8 +1514,26 @@ URL:https://learn.hms.harvard.edu/anesthesiology
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-critical-care-sedona-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:NWAS Critical Care Sedona 2027
+LOCATION:Hilton Sedona Resort at Bell Rock\, Sedona\, United States
+DESCRIPTION:Critical Care: The Team Approach - Sedona\, Arizona - May 3 - 6
+ \, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; indepe
+ ndent CME provider)\nhttps://online3.northwestseminars.com/conference/view
+ /CriticalCareTheTeamApproach/V2FMbw\nAnaesthesia Meetings Almanac: https:/
+ /ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical-care-sedona-202
+ 7
+URL:https://online3.northwestseminars.com/conference/view/CriticalCareTheTe
+ amApproach/V2FMbw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:clasa-lima-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270509
 SUMMARY:CLASA Lima 2027
@@ -1555,7 +1547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asnacc-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:ASNACC 2027
@@ -1573,7 +1565,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esra-residents-trainees-workshop-2027@anaesthesia-meetings.ganeshsivasa
  nkara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270508
 SUMMARY:ESRA Residents & Trainees Workshop 2027
@@ -1589,7 +1581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:samba-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:SAMBA 2027
@@ -1603,7 +1595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sedar-hemostasia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270508
 SUMMARY:SEDAR Hemostasia 2027
@@ -1611,15 +1603,35 @@ LOCATION:Hotel Chamartín The One\, Madrid\, Spain
 DESCRIPTION:XI Reunión de la Sección de Hemostasia\, Medicina Transfusion
  al y Fluidoterapia de la SEDAR\nSociedad Española de Anestesiología y Re
  animación (SEDAR)\, Sección de Hemostasia\, Medicina Transfusional y Flu
- idoterapia (technical secretariat: Sanicongress)\nEarly rate ends Mon 1 Fe
- b 2027.\nhttps://sedarhemostasia2027.com/\nAnaesthesia Meetings Almanac: h
- ttps://ganeshsivasankara.com/anaesthesia-meetings/#sedar-hemostasia-2027
+ idoterapia (technical secretariat: Sanicongress)\nAbstracts close Sun 21 M
+ ar 2027.\nEarly rate ends Mon 1 Feb 2027.\nhttps://sedarhemostasia2027.com
+ /\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#sedar-hemostasia-2027
 URL:https://sedarhemostasia2027.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nysora-regional-anesthesia-singapore-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:NYSORA Singapore 2027
+LOCATION:Raffles City Convention Centre\, Fairmont Singapore\, Singapore\, 
+ Singapore
+DESCRIPTION:NYSORA Regional Anesthesia Conference and Techniques Demonstrat
+ ion\, Singapore 2027\nNYSORA\, Inc. (New York School of Regional Anesthesi
+ a\; commercial education provider)\nEarly rate ends Mon 8 Mar 2027.\nhttps
+ ://nysora.com/event/conferences/regional-anesthesia-conference-singapore-2
+ 027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
+ sia-meetings/#nysora-regional-anesthesia-singapore-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-conference-sin
+ gapore-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:rcoa-anaesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270515
 SUMMARY:Anaesthesia 2027 (RCoA)
@@ -1634,22 +1646,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asra-ra-acute-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 SUMMARY:ASRA Spring 2027
 LOCATION:Marriott Marquis Houston\, Houston\, United States
 DESCRIPTION:52nd Annual Regional Anesthesiology and Acute Pain Medicine Mee
  ting (ASRA Pain Medicine)\nAmerican Society of Regional Anesthesia and Pai
- n Medicine (ASRA Pain Medicine)\nhttps://asra.com/events-education/ra-acut
- e-meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/ana
- esthesia-meetings/#asra-ra-acute-2027
+ n Medicine (ASRA Pain Medicine)\nAbstracts close Wed 3 Feb 2027.\nhttps://
+ asra.com/events-education/ra-acute-meeting\nAnaesthesia Meetings Almanac: 
+ https://ganeshsivasankara.com/anaesthesia-meetings/#asra-ra-acute-2027
 URL:https://asra.com/events-education/ra-acute-meeting
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:naccs-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270519
 SUMMARY:NACCS ASM 2027
@@ -1663,7 +1675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-critical-care-maui-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270522
 SUMMARY:NWAS Critical Care Maui 2027
@@ -1680,7 +1692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soap-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:SOAP 2027
@@ -1696,7 +1708,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cai-annual-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:CAI Annual Congress 2027
@@ -1711,7 +1723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nva-anesthesiologendagen-2027@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270529
 SUMMARY:NVA Anesthesiologendagen 2027
@@ -1725,7 +1737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:euroanaesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270601
 SUMMARY:Euroanaesthesia 2027
@@ -1740,7 +1752,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eras-world-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270605
 SUMMARY:ERAS Berlin 2027
@@ -1756,7 +1768,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jsa-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270606
 SUMMARY:JSA 2027
@@ -1771,9 +1783,26 @@ URL:https://anesth-74thmeeting.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aoa-core-topics-edinburgh-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Core Topics Edinburgh 2027
+LOCATION:The Place Hotel\, Edinburgh\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Edinburgh 2027 (hybrid
+ )\nAssociation of Anaesthetists\, Scottish Standing Committee\; organisers
+  Dr Craig Urquhart\, Dr Brian Lafferty\, Dr Andrew Grant and Dr Nikole Run
+ ciman\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=108
+ 5\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#aoa-core-topics-edinburgh-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1085
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nwas-challenges-in-anesthesia-2027@anaesthesia-meetings.ganeshsivasanka
  ra.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:NWAS Oahu Jun 2027
@@ -1789,8 +1818,24 @@ URL:https://nwas2.northwestseminars.com/conference/view/topics-in-anesthesi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aora-global-summit-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:AORA Global Summit 2027
+LOCATION:The Westin Mumbai Powai Lake\, Mumbai\, India
+DESCRIPTION:AORA Global Summit 2027 (17th National Conference of the Academ
+ y of Regional Anaesthesia of India)\nAcademy of Regional Anaesthesia of In
+ dia (AORA)\; organising chair Dr Vrushali Ponde\; conference manager VAMA 
+ Events Pvt. Ltd.\, Mumbai\nhttps://aoraglobal2027mumbai.com/\nAnaesthesia 
+ Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aora
+ -global-summit-2027
+URL:https://aoraglobal2027mumbai.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mapar-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270612
 SUMMARY:MAPAR 2027
@@ -1804,7 +1849,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cas-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 SUMMARY:CAS 2027
@@ -1817,7 +1862,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espa-epas-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270613
 SUMMARY:EPAS 2027
@@ -1833,7 +1878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spam-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270625
 SUMMARY:SPAM 2027
@@ -1850,7 +1895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:apa-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270626
 SUMMARY:APA 2027 (Oxford)
@@ -1867,9 +1912,24 @@ URL:https://www.apagbi.org.uk/joint-apagbi-and-cpas-meeting-2027/overview-1
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ics-soa-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:ICS SOA 2027
+LOCATION:ICC Birmingham\, Birmingham\, United Kingdom
+DESCRIPTION:Intensive Care Society State of the Art Congress 2027 (SOA27)\n
+ Intensive Care Society (UK)\nAbstracts close Mon 15 Feb 2027.\nEarly rate 
+ ends Mon 12 Apr 2027.\nhttps://ics.ac.uk/events/soa27.html\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#ics-so
+ a-2027
+URL:https://ics.ac.uk/events/soa27.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sbi-eeg-bootcamp-munich-advanced-2027@anaesthesia-meetings.ganeshsivasa
  nkara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:SBI EEG Bootcamp Munich (ADVANCED)
@@ -1882,8 +1942,20 @@ URL:https://safebraininitiative.com/eeg-bootcamp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ebpom-world-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:EBPOM World Congress 2027
+DESCRIPTION:EBPOM World Congress 2027\nEvidence Based Perioperative Medicin
+ e (EBPOM)\nhttps://www.ebpom.org/\nAnaesthesia Meetings Almanac: https://g
+ aneshsivasankara.com/anaesthesia-meetings/#ebpom-world-congress-2027
+URL:https://www.ebpom.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:csa-summer-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
 SUMMARY:CSA Summer 2027 (Oahu)
@@ -1898,9 +1970,26 @@ URL:https://csahq.org/events/csa-2027-summer-anesthesia-conference/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-critical-care-hollywood-beach-2027@anaesthesia-meetings.ganeshsiva
+ sankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270717
+SUMMARY:NWAS Critical Care Hollywood Beach 2027
+LOCATION:Margaritaville Hollywood Beach Resort\, Hollywood Beach (Florida)\
+ , United States
+DESCRIPTION:Critical Care: The Team Approach - Hollywood Beach\, Florida - 
+ July 13 - 16\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washing
+ ton\; independent CME provider)\nhttps://online3.northwestseminars.com/con
+ ference/view/V3FEag\nAnaesthesia Meetings Almanac: https://ganeshsivasanka
+ ra.com/anaesthesia-meetings/#nwas-critical-care-hollywood-beach-2027
+URL:https://online3.northwestseminars.com/conference/view/V3FEag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nwas-clinical-topics-banff-2027@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270724
 SUMMARY:NWAS Banff 2027
@@ -1918,7 +2007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-relevant-coeur-dalene-2027@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270730
 SUMMARY:NWAS Coeur d'Alene 2027
@@ -1935,7 +2024,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jassbra-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270801
 SUMMARY:JASSBRA 2027
@@ -1952,7 +2041,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-critical-care-hilton-head-2027@anaesthesia-meetings.ganeshsivasank
  ara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270814
 SUMMARY:NWAS Hilton Head 2027
@@ -1970,7 +2059,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aqua-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270822
 SUMMARY:AQUA 2027
@@ -1985,7 +2074,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-alaska-cruise-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270829
 SUMMARY:NWAS Alaska cruise 2027
@@ -2001,8 +2090,60 @@ URL:https://nwas2.northwestseminars.com/conference/view/TopicsinAnesthesia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-anesthesia-updates-oceanside-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270828
+SUMMARY:NWAS Anesthesia Updates Oceanside 2027
+LOCATION:Mission Pacific Beach Resort\, Oceanside (San Diego County\, Calif
+ ornia)\, United States
+DESCRIPTION:Anesthesia Updates - Oceanside (San Diego)\, California - Augus
+ t 24 - 27\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://nwas2.northwestseminars.com/conferen
+ ce/view/V2FudQ\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#nwas-anesthesia-updates-oceanside-2027
+URL:https://nwas2.northwestseminars.com/conference/view/V2FudQ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scandinavian-intensivist-meeting-2027@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:SIM Copenhagen 2027
+LOCATION:Copenhagen University Hospital\, Rigshospitalet\, Auditorium 1\, C
+ openhagen\, Denmark
+DESCRIPTION:6th Scandinavian Intensivist Meeting (SIM 2027)\nScandinavian S
+ ociety of Anaesthesiology and Intensive Care Medicine (SSAI) with a local 
+ organising committee at Rigshospitalet\, Copenhagen\; supported by the ACT
+ A Foundation\nAbstracts close Sat 1 May 2027.\nhttps://scandinavianintensi
+ vistmeeting.nu/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#scandinavian-intensivist-meeting-2027
+URL:https://scandinavianintensivistmeeting.nu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scare-congreso-colombiano-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270829
+SUMMARY:Congreso S.C.A.R.E. 2027
+LOCATION:Centro de Eventos Valle del Pacífico\, Cali\, Colombia
+DESCRIPTION:XXXVII Congreso Colombiano de Anestesiología y Reanimación (C
+ ongreso S.C.A.R.E. 2027)\nSociedad Colombiana de Anestesiología y Reanima
+ ción (S.C.A.R.E.)\nAbstracts close Mon 1 Feb 2027.\nEarly rate ends Mon 1
+  Feb 2027.\nhttps://congresoscare.com.co/\nAnaesthesia Meetings Almanac: h
+ ttps://ganeshsivasankara.com/anaesthesia-meetings/#scare-congreso-colombia
+ no-2027
+URL:https://congresoscare.com.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:esra-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270905
 SUMMARY:ESRA Congress 2027
@@ -2015,8 +2156,27 @@ URL:https://esraeurope.org/meetings/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-critical-care-whitefish-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:NWAS Critical Care Whitefish 2027
+LOCATION:The Lodge at Whitefish Lake\, Whitefish (Glacier National Park\, M
+ ontana)\, United States
+DESCRIPTION:Critical Care: The Team Approach - Glacier National Park (White
+ fish)\, Montana - September 6 - 9\, 2027\nNorthwest Anesthesia Seminars (N
+ WAS\, Pasco\, Washington\; independent CME provider)\nhttps://online3.nort
+ hwestseminars.com/conference/view/critical-care-the-team-approach/V2FUag\n
+ Anaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-me
+ etings/#nwas-critical-care-whitefish-2027
+URL:https://online3.northwestseminars.com/conference/view/critical-care-the
+ -team-approach/V2FUag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:apsf-stoelting-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270910
 SUMMARY:APSF Stoelting 2027
@@ -2031,7 +2191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:snacc-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270912
 SUMMARY:SNACC 2027
@@ -2044,8 +2204,23 @@ URL:https://snacc.org/meetings/future-meetings/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tsa-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:TSA Annual Meeting 2027
+LOCATION:JW Marriott San Antonio Hill Country Resort\, San Antonio\, United
+  States
+DESCRIPTION:Texas Society of Anesthesiologists Annual Meeting 2027\nTexas S
+ ociety of Anesthesiologists (TSA)\nhttps://tsa.org/tsa-future-meeting-date
+ s\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#tsa-annual-meeting-2027
+URL:https://tsa.org/tsa-future-meeting-dates
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aaac-dar-es-salaam-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270917
 SUMMARY:AAAC 2027
@@ -2053,7 +2228,7 @@ LOCATION:Julius Nyerere International Convention Centre (JNICC)\, Dar es Sa
  laam\, Tanzania
 DESCRIPTION:10th All Africa Anaesthesia Congress 2027\nSociety of Anaesthes
  iologists of Tanzania (SATA)\, with the WFSA Africa regional section\nEarl
- y rate ends Sun 31 Jan 2027.\nhttps://aaac2027.com/\nAnaesthesia Meetings 
+ y rate ends Mon 31 May 2027.\nhttps://aaac2027.com/\nAnaesthesia Meetings 
  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aaac-dar-es-s
  alaam-2027
 URL:https://aaac2027.com/
@@ -2061,7 +2236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spanza-apagbi-asm-perth-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270919
 SUMMARY:SPANZA ASM 2027
@@ -2077,8 +2252,22 @@ URL:https://spanza.org.au/Web/iCore/Events/Event_display.aspx?EventKey=27AS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sam-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270920
+SUMMARY:SAM 2027
+LOCATION:Toronto\, Canada
+DESCRIPTION:Society for Airway Management (SAM) 2027 Annual Meeting\nSociet
+ y for Airway Management (SAM)\nhttps://samhq.com/2027-sam-meeting/\nAnaest
+ hesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings
+ /#sam-annual-meeting-2027
+URL:https://samhq.com/2027-sam-meeting/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eactaic-iaca-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:EACTAIC 2027
@@ -2093,8 +2282,27 @@ URL:https://www.eactaic.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-mediterranean-updates-cruise-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270929
+SUMMARY:NWAS Mediterranean cruise Sep 2027
+LOCATION:Celebrity Cruises Celebrity Equinox (cruise ship)\, Barcelona (Spa
+ in\, Portugal and Morocco cruise\, ends in Rome)\, Spain
+DESCRIPTION:Mediterranean Updates in Anesthesia : 10-Night Spain\, Portugal
+  & Morocco Cruise (September 18 - 28\, 2027)\nNorthwest Anesthesia Seminar
+ s (NWAS\, Pasco\, Washington\; independent CME provider)\nhttps://nwas2.no
+ rthwestseminars.com/conference/view/mediterranean-updates-in-anesthesia/V0
+ tucg\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
+ sia-meetings/#nwas-mediterranean-updates-cruise-2027
+URL:https://nwas2.northwestseminars.com/conference/view/mediterranean-updat
+ es-in-anesthesia/V0tucg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:isqua-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270923
 SUMMARY:ISQua 2027
@@ -2108,37 +2316,54 @@ URL:https://isqua.org/conference/vancouver-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nwas-anesthesia-down-under-sydney-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:NWAS Anesthesia Down Under Sydney 2027
+LOCATION:Sheraton Grand Sydney Hyde Park\, Sydney\, Australia
+DESCRIPTION:Anesthesia Down Under - Sydney\, Australia - September 20 - 24\
+ , 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; indepen
+ dent CME provider)\nhttps://nwas2.northwestseminars.com/conference/view/V2
+ Fiag\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
+ sia-meetings/#nwas-anesthesia-down-under-sydney-2027
+URL:https://nwas2.northwestseminars.com/conference/view/V2Fiag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:asa-nsc-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270926
 SUMMARY:ASA NSC 2027
 LOCATION:Kyoto International Conference Center (ICC Kyoto)\, Kyoto\, Japan
 DESCRIPTION:Australian Society of Anaesthetists National Scientific Congres
  s 2027 (ASA NSC 2027 Kyoto)\nAustralian Society of Anaesthetists (ASA)\nAb
- stracts close Mon 17 May 2027.\nhttps://asansc.com.au/\nAnaesthesia Meetin
- gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#asa-nsc-20
- 27
+ stracts close Mon 17 May 2027.\nEarly rate ends Tue 15 Jun 2027.\nhttps://
+ asansc.com.au/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#asa-nsc-2027
 URL:https://asansc.com.au/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dgai-jahreskongress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:DGAI Jahreskongress 2027
 LOCATION:Kongress Palais Kassel\, Kassel\, Germany
 DESCRIPTION:DGAI-Jahreskongress 2027 (DGAI 2027 - Der Jahreskongress)\nDeut
- sche Gesellschaft für Anästhesiologie und Intensivmedizin (DGAI)\nhttps:
- //www.dgai-jahreskongress.de/\nAnaesthesia Meetings Almanac: https://ganes
- hsivasankara.com/anaesthesia-meetings/#dgai-jahreskongress-2027
+ sche Gesellschaft für Anästhesiologie und Intensivmedizin (DGAI)\nAbstra
+ cts close Mon 3 May 2027.\nhttps://www.dgai-jahreskongress.de/\nAnaesthesi
+ a Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#dg
+ ai-jahreskongress-2027
 URL:https://www.dgai-jahreskongress.de/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aoa-gasfest-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270925
 SUMMARY:GasFest 2027
@@ -2152,7 +2377,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ptaiit-zjazd-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270926
 SUMMARY:XXII Zjazd PTAiIT 2027
@@ -2169,9 +2394,25 @@ URL:https://zjazdanestezjologow2027.pl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:esicm-lives-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270930
+SUMMARY:ESICM LIVES 2027
+LOCATION:Bella Center Copenhagen\, Copenhagen\, Denmark
+DESCRIPTION:ESICM LIVES 2027\, 40th Annual Congress of the European Society
+  of Intensive Care Medicine\nEuropean Society of Intensive Care Medicine (
+ ESICM)\; registration and housing by K.I.T. Group GmbH\, Berlin\nhttps://w
+ ww.esicm.org/events/40th-annual-congress-copenhagen/\nAnaesthesia Meetings
+  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#esicm-lives-
+ 2027
+URL:https://www.esicm.org/events/40th-annual-congress-copenhagen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nwas-current-practice-sedona-2027@anaesthesia-meetings.ganeshsivasankar
  a.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20271001
 SUMMARY:NWAS Sedona 2027
@@ -2187,23 +2428,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:espa-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271003
 SUMMARY:ESPA 2027
+LOCATION:Riga\, Latvia
 DESCRIPTION:ESPA 2027\, 17th Congress of the European Society for Paediatri
  c Anaesthesiology\nEuropean Society for Paediatric Anaesthesiology (ESPA)\
- nDates provisional: the organiser has not yet confirmed them.\nAbstracts c
- lose Wed 30 Jun 2027.\nEarly rate ends Mon 12 Jul 2027.\nhttps://www.espac
- ongress.com/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/
- anaesthesia-meetings/#espa-congress-2027
+ nAbstracts close Wed 30 Jun 2027.\nEarly rate ends Mon 12 Jul 2027.\nhttps
+ ://www.espacongress.com/\nAnaesthesia Meetings Almanac: https://ganeshsiva
+ sankara.com/anaesthesia-meetings/#espa-congress-2027
 URL:https://www.espacongress.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nwas-critical-care-kauai-2027@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271009
 SUMMARY:NWAS Critical Care Kauai 2027
@@ -2221,7 +2462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ebpom-ireland-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271008
 SUMMARY:EBPOM Ireland 2027
@@ -2235,7 +2476,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-anesthesia-spectrum-gatlinburg-2027@anaesthesia-meetings.ganeshsiv
  asankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271011
 SUMMARY:NWAS Gatlinburg 2027
@@ -2253,7 +2494,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nwas-current-perspectives-anesthesia-toronto-2027@anaesthesia-meetings.
  ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271015
 SUMMARY:NWAS Current Perspectives in Anesthesia Toronto 2027
@@ -2269,7 +2510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asa-anesthesiology-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271020
 SUMMARY:ANESTHESIOLOGY 2027
@@ -2285,7 +2526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:spa-annual-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:SPA 2027
@@ -2296,6 +2537,179 @@ DESCRIPTION:Society for Pediatric Anesthesia 41st Annual Meeting (2027)\nSo
  s/upcoming-meetings/\nAnaesthesia Meetings Almanac: https://ganeshsivasank
  ara.com/anaesthesia-meetings/#spa-annual-2027
 URL:https://pedsanesthesia.org/education-and-meetings/upcoming-meetings/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:healthcare-improvement-forum-sydney-2027@anaesthesia-meetings.ganeshsiv
+ asankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271030
+SUMMARY:Healthcare Improvement Forum Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Healthcare Improvement Forum Sydney 2027 (formerly the Internat
+ ional Forum on Quality and Safety in Healthcare\, Asia-Pacific edition)\nI
+ nstitute for Healthcare Improvement (IHI) and BMJ Group\nhttps://healthcar
+ eimprovementforum.bmj.com/sydney/\nAnaesthesia Meetings Almanac: https://g
+ aneshsivasankara.com/anaesthesia-meetings/#healthcare-improvement-forum-sy
+ dney-2027
+URL:https://healthcareimprovementforum.bmj.com/sydney/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:csa-fall-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:CSA Fall 2027 (Kauai)
+LOCATION:Grand Hyatt Kauai\, Kauai (Hawaii)\, United States
+DESCRIPTION:CSA 2027 Fall Anesthesia Conference\nCalifornia Society of Anes
+ thesiologists (CSA)\nhttps://csahq.org/events/csa-2027-fall-anesthesia-con
+ ference/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#csa-fall-2027
+URL:https://csahq.org/events/csa-2027-fall-anesthesia-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-anesthesia-updates-grand-cayman-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:NWAS Grand Cayman 2027
+LOCATION:The Westin Grand Cayman Seven Mile Beach Resort & Spa\, Seven Mile
+  Beach (Grand Cayman)\, Cayman Islands
+DESCRIPTION:Anesthesia Updates in the Caribbean - Grand Cayman\, Cayman Isl
+ ands - November 1 - 5\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\
+ , Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.
+ com/conference/view/AnesthesiaUpdatesintheCaribbean/V2FIbw\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-a
+ nesthesia-updates-grand-cayman-2027
+URL:https://nwas2.northwestseminars.com/conference/view/AnesthesiaUpdatesin
+ theCaribbean/V2FIbw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:das-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271106
+SUMMARY:DAS 2027
+LOCATION:The Convention Centre Dublin (The CCD)\, Dublin\, Ireland
+DESCRIPTION:DAS 2027 Annual Scientific Meeting\nDifficult Airway Society\nh
+ ttps://www.das2027.co.uk/\nAnaesthesia Meetings Almanac: https://ganeshsiv
+ asankara.com/anaesthesia-meetings/#das-asm-2027
+URL:https://www.das2027.co.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swissanaesthesia-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271107
+SUMMARY:SwissAnaesthesia 2027
+LOCATION:Festhalle Bernexpo\, Bern\, Switzerland
+DESCRIPTION:SwissAnaesthesia 2027 - From evidence to excellence\nSwiss Soci
+ ety for Anaesthesiology and Perioperative Medicine (SSAPM)\, together with
+  SIGA-FSIA\nEarly rate ends Mon 18 Oct 2027.\nhttps://bbscongress.ch/en/sw
+ issanaesthesia\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#swissanaesthesia-2027
+URL:https://bbscongress.ch/en/swissanaesthesia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:saaapm-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271107
+SUMMARY:SAAAPM 2027
+LOCATION:Swissotel Chicago\, Chicago\, United States
+DESCRIPTION:SAAAPM 2027 Annual Meeting\nSociety of Academic Associations of
+  Anesthesiology and Perioperative Medicine (SAAAPM)\nhttps://www.saaapm.or
+ g/events/2027-annual-meeting\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#saaapm-annual-meeting-2027
+URL:https://www.saaapm.org/events/2027-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-current-topics-maui-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:NWAS Maui Nov 2027
+LOCATION:Hyatt Regency Maui Resort & Spa\, Lahaina (Maui\, Hawaii)\, United
+  States
+DESCRIPTION:Current Topics in Anesthesia - Maui\, Hawaii - November 15 - 19
+ \, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; indepe
+ ndent CME provider)\nhttps://nwas2.northwestseminars.com/conference/view/C
+ urrentTopicsinAnesthesia/V2FIdA\nAnaesthesia Meetings Almanac: https://gan
+ eshsivasankara.com/anaesthesia-meetings/#nwas-current-topics-maui-2027
+URL:https://nwas2.northwestseminars.com/conference/view/CurrentTopicsinAnes
+ thesia/V2FIdA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aic-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:AIC 2027
+LOCATION:Tagungszentrum Schönbrunn (Schloss Schönbrunn)\, Vienna\, Austri
+ a
+DESCRIPTION:AIC 2027 - Jahrestagung der ÖGARI (Austrian International Cong
+ ress)\nÖGARI - Österreichische Gesellschaft für Anaesthesiologie\, Rean
+ imation und Intensivmedizin\nhttps://www.oegari.at/\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aic-2027
+URL:https://www.oegari.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asra-pain-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:ASRA Pain Medicine 2027
+LOCATION:Atlanta Marriott Marquis\, Atlanta\, United States
+DESCRIPTION:26th Annual Pain Medicine Meeting (ASRA Pain Medicine)\nAmerica
+ n Society of Regional Anesthesia and Pain Medicine (ASRA Pain Medicine)\nh
+ ttps://asra.com/events-education/event-item/2027/11/18/events/26th-annual-
+ pain-medicine-meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasan
+ kara.com/anaesthesia-meetings/#asra-pain-2027
+URL:https://asra.com/events-education/event-item/2027/11/18/events/26th-ann
+ ual-pain-medicine-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:besarpp-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+SUMMARY:BeSARPP 2027
+LOCATION:De Montil\, Affligem\, Belgium
+DESCRIPTION:BeSARPP Annual Meeting 2027\nBelgian Society of Anesthesiology\
+ , Resuscitation\, Perioperative Medicine and Pain Management (BeSARPP)\; r
+ egistration and sponsorship handled by MediCongress Services\nhttps://www.
+ besarpp.be/en/events/congress-2027/\nAnaesthesia Meetings Almanac: https:/
+ /ganeshsivasankara.com/anaesthesia-meetings/#besarpp-annual-meeting-2027
+URL:https://www.besarpp.be/en/events/congress-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwas-relevant-napa-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271203
+SUMMARY:NWAS Napa Valley 2027
+LOCATION:Napa Valley Marriott Hotel & Spa\, Napa\, United States
+DESCRIPTION:Relevant Topics in Anesthesia - Napa Valley\, California - Nove
+ mber 29 - December 2\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\,
+  Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.c
+ om/conference/view/relevant-topics-in-anesthesia/V2FUdA\nAnaesthesia Meeti
+ ngs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-rele
+ vant-napa-2027
+URL:https://nwas2.northwestseminars.com/conference/view/relevant-topics-in-
+ anesthesia/V2FUdA
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SULAT 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sulat-koulutuspaivat-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270123
+SUMMARY:SULAT 2027
+LOCATION:Original Sokos Hotel Wiklund\, Wauditorio\, Turku\, Finland
+DESCRIPTION:SULAT-koulutuspäivät 2027 (Finnish paediatric anaesthesia tra
+ ining days)\nSULAT\, the paediatric anaesthesia section of the Finnish Soc
+ iety of Anaesthesiologists (Suomen Anestesiologiyhdistys\, SAY)\nhttps://s
+ ay.fi/sulat2027\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#sulat-koulutuspaivat-2027
+URL:https://say.fi/sulat2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

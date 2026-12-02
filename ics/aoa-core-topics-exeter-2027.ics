@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Core Topics Exeter 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-core-topics-exeter-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Core Topics Exeter 2027
+LOCATION:Sandy Park Conference Centre\, Exeter\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Exeter 2027 (hybrid)\n
+ Association of Anaesthetists\; local organisers Dr Adam Green and Dr Katri
+ na Henderson\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDat
+ eId=1080\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#aoa-core-topics-exeter-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1080
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

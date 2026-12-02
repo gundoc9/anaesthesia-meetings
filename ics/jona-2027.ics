@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:jona-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:JONA 2027
 LOCATION:São Luís\, Brazil
-DESCRIPTION:Jornada Nordeste de Anestesiologia (JONA) 2027\nSociedade Brasi
- leira de Anestesiologia (SBA) regional meeting\, as listed in the SBA agen
- da\nhttps://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jona-2
- 027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
- sia-meetings/#jona-2027
+DESCRIPTION:4ª Jornada Nordeste de Anestesiologia (JONA) 2027\nSociedade B
+ rasileira de Anestesiologia (SBA) regional meeting\, as listed in the SBA 
+ agenda\nhttps://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jo
+ na-2027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#jona-2027
 URL:https://www.sbahq.org/agenda/jornada-nordeste-de-anestesiologia-jona-20
  27/
 TRANSP:TRANSPARENT

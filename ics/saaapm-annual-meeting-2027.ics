@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAAAPM 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:saaapm-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271107
+SUMMARY:SAAAPM 2027
+LOCATION:Swissotel Chicago\, Chicago\, United States
+DESCRIPTION:SAAAPM 2027 Annual Meeting\nSociety of Academic Associations of
+  Anesthesiology and Perioperative Medicine (SAAAPM)\nhttps://www.saaapm.or
+ g/events/2027-annual-meeting\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#saaapm-annual-meeting-2027
+URL:https://www.saaapm.org/events/2027-annual-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

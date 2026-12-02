@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Core Topics Edinburgh 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-core-topics-edinburgh-2027@anaesthesia-meetings.ganeshsivasankara.c
+ om
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Core Topics Edinburgh 2027
+LOCATION:The Place Hotel\, Edinburgh\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Edinburgh 2027 (hybrid
+ )\nAssociation of Anaesthetists\, Scottish Standing Committee\; organisers
+  Dr Craig Urquhart\, Dr Brian Lafferty\, Dr Andrew Grant and Dr Nikole Run
+ ciman\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=108
+ 5\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#aoa-core-topics-edinburgh-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1085
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

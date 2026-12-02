@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TAS Toronto 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:toronto-anesthesia-symposium-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:TAS Toronto 2027
+LOCATION:Chestnut Conference Centre\, Toronto\, Canada
+DESCRIPTION:Toronto Anesthesia Symposium 2027\nContinuing Professional Deve
+ lopment\, Temerty Faculty of Medicine\, University of Toronto\nhttps://www
+ .cpd.utoronto.ca/anesthesia/\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#toronto-anesthesia-symposium-2027
+URL:https://www.cpd.utoronto.ca/anesthesia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

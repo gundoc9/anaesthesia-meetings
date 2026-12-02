@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Mediterranean cruise Sep 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-mediterranean-updates-cruise-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270929
+SUMMARY:NWAS Mediterranean cruise Sep 2027
+LOCATION:Celebrity Cruises Celebrity Equinox (cruise ship)\, Barcelona (Spa
+ in\, Portugal and Morocco cruise\, ends in Rome)\, Spain
+DESCRIPTION:Mediterranean Updates in Anesthesia : 10-Night Spain\, Portugal
+  & Morocco Cruise (September 18 - 28\, 2027)\nNorthwest Anesthesia Seminar
+ s (NWAS\, Pasco\, Washington\; independent CME provider)\nhttps://nwas2.no
+ rthwestseminars.com/conference/view/mediterranean-updates-in-anesthesia/V0
+ tucg\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
+ sia-meetings/#nwas-mediterranean-updates-cruise-2027
+URL:https://nwas2.northwestseminars.com/conference/view/mediterranean-updat
+ es-in-anesthesia/V0tucg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

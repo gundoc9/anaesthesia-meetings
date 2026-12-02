@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Obstetric Park City 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-obstetric-park-city-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:NWAS Obstetric Park City 2027
+LOCATION:The Chateaux Deer Valley\, Park City\, United States
+DESCRIPTION:Topics in Obstetric Anesthesia - Park City\, Utah - February 22
+  - 26\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; i
+ ndependent CME provider)\nhttps://nwas2.northwestseminars.com/conference/v
+ iew/TopicsinObstetricAnesthesia/V2FIdQ\nAnaesthesia Meetings Almanac: http
+ s://ganeshsivasankara.com/anaesthesia-meetings/#nwas-obstetric-park-city-2
+ 027
+URL:https://nwas2.northwestseminars.com/conference/view/TopicsinObstetricAn
+ esthesia/V2FIdQ
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

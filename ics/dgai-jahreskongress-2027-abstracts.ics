@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DGAI Jahreskongress 2027: abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dgai-jahreskongress-2027-abstracts@anaesthesia-meetings.ganeshsivasanka
+ ra.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:DGAI Jahreskongress 2027: abstracts close
+DESCRIPTION:DGAI-Jahreskongress 2027 (DGAI 2027 - Der Jahreskongress)\nAbst
+ racts close Mon 3 May 2027.\nhttps://www.dgai-jahreskongress.de/\nAnaesthe
+ sia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#
+ dgai-jahreskongress-2027
+URL:https://www.dgai-jahreskongress.de/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DGAI Jahreskongress 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DGAI Jahreskongress 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

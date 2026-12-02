@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Trauma Monterey 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-trauma-monterey-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270327
+SUMMARY:NWAS Trauma Monterey 2027
+LOCATION:Portola Hotel & Spa at Monterey Bay\, Monterey\, United States
+DESCRIPTION:Topics in Trauma Anesthesia - Monterey\, California - March 23 
+ - 26\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; in
+ dependent CME provider)\nhttps://nwas2.northwestseminars.com/conference/vi
+ ew/TopicsinTraumaAnesthesia/V2FMaQ\nAnaesthesia Meetings Almanac: https://
+ ganeshsivasankara.com/anaesthesia-meetings/#nwas-trauma-monterey-2027
+URL:https://nwas2.northwestseminars.com/conference/view/TopicsinTraumaAnest
+ hesia/V2FMaQ
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

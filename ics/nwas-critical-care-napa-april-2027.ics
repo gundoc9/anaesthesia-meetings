@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Critical Care Napa Apr 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-critical-care-napa-april-2027@anaesthesia-meetings.ganeshsivasanka
+ ra.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:NWAS Critical Care Napa Apr 2027
+LOCATION:Napa Valley Marriott Hotel & Spa\, Napa\, United States
+DESCRIPTION:Critical Care: The Team Approach - Napa Valley\, California - A
+ pril 26 - 29\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washing
+ ton\; independent CME provider)\nhttps://online3.northwestseminars.com/con
+ ference/view/critical-care-the-team-approach/V2FUbw\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-critical
+ -care-napa-april-2027
+URL:https://online3.northwestseminars.com/conference/view/critical-care-the
+ -team-approach/V2FUbw
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

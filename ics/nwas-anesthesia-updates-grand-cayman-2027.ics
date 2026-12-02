@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Grand Cayman 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-anesthesia-updates-grand-cayman-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:NWAS Grand Cayman 2027
+LOCATION:The Westin Grand Cayman Seven Mile Beach Resort & Spa\, Seven Mile
+  Beach (Grand Cayman)\, Cayman Islands
+DESCRIPTION:Anesthesia Updates in the Caribbean - Grand Cayman\, Cayman Isl
+ ands - November 1 - 5\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\
+ , Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.
+ com/conference/view/AnesthesiaUpdatesintheCaribbean/V2FIbw\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-a
+ nesthesia-updates-grand-cayman-2027
+URL:https://nwas2.northwestseminars.com/conference/view/AnesthesiaUpdatesin
+ theCaribbean/V2FIbw
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

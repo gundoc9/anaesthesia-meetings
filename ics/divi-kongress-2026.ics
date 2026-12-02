@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DIVI 2026
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:divi-kongress-2026@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261205
+SUMMARY:DIVI 2026
+LOCATION:CCH\, Congress Center Hamburg\, Hamburg\, Germany
+DESCRIPTION:26. DIVI Kongress 2026 (26th Congress of the German Interdiscip
+ linary Association for Intensive Care and Emergency Medicine)\nDeutsche In
+ terdisziplinäre Vereinigung für Intensiv- und Notfallmedizin e.V. (DIVI)
+ \, Berlin\nhttps://kongress.divi.de/\nAnaesthesia Meetings Almanac: https:
+ //ganeshsivasankara.com/anaesthesia-meetings/#divi-kongress-2026
+URL:https://kongress.divi.de/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

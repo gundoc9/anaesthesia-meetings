@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Napa Valley 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-relevant-napa-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271203
+SUMMARY:NWAS Napa Valley 2027
+LOCATION:Napa Valley Marriott Hotel & Spa\, Napa\, United States
+DESCRIPTION:Relevant Topics in Anesthesia - Napa Valley\, California - Nove
+ mber 29 - December 2\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\,
+  Washington\; independent CME provider)\nhttps://nwas2.northwestseminars.c
+ om/conference/view/relevant-topics-in-anesthesia/V2FUdA\nAnaesthesia Meeti
+ ngs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nwas-rele
+ vant-napa-2027
+URL:https://nwas2.northwestseminars.com/conference/view/relevant-topics-in-
+ anesthesia/V2FUdA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

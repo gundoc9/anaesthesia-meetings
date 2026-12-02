@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UF Ski Summit Vail 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:uf-perioperative-medicine-summit-vail-2027@anaesthesia-meetings.ganeshs
+ ivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:UF Ski Summit Vail 2027
+LOCATION:Antlers at Vail Conference Center\, Vail\, United States
+DESCRIPTION:PeriOperative Medicine Summit 2027 (UF Spring Anesthesia Ski Su
+ mmit\, Vail)\nUniversity of Florida College of Medicine\, Department of An
+ esthesiology (UF Anesthesiology CME)\nhttps://anest.cme.ufl.edu/\nAnaesthe
+ sia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#
+ uf-perioperative-medicine-summit-vail-2027
+URL:https://anest.cme.ufl.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Core Topics Belfast 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-core-topics-belfast-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Core Topics Belfast 2027
+LOCATION:Europa Hotel Belfast\, Belfast\, United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Belfast 2027 (hybrid)\
+ nAssociation of Anaesthetists\; local organisers Leanne Laverty and Dr Chr
+ istina Yap\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateI
+ d=1086\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaest
+ hesia-meetings/#aoa-core-topics-belfast-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1086
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

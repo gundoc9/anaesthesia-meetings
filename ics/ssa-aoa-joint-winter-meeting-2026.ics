@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SSA Winter Meeting 2026
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ssa-aoa-joint-winter-meeting-2026@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261210
+SUMMARY:SSA Winter Meeting 2026
+LOCATION:The Studio Glasgow\, Glasgow\, United Kingdom
+DESCRIPTION:Joint Winter Meeting of the Scottish Society of Anaesthetists a
+ nd the Association of Anaesthetists 2026\nAssociation of Anaesthetists wit
+ h the Scottish Society of Anaesthetists (SSA)\nEarly rate ends Tue 27 Oct 
+ 2026.\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=105
+ 2\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#ssa-aoa-joint-winter-meeting-2026
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1052
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

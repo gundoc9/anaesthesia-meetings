@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCA Thoracic Symposium 2027: abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sca-thoracic-symposium-2027-abstracts@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:SCA Thoracic Symposium 2027: abstracts close
+DESCRIPTION:15th Annual Thoracic Anesthesia Symposium and Workshops 2027\nA
+ bstracts close Tue 1 Dec 2026.\nhttps://scahq.org/upcoming-event/thoracic-
+ anesthesia-symposium-and-workshops-2027/\nAnaesthesia Meetings Almanac: ht
+ tps://ganeshsivasankara.com/anaesthesia-meetings/#sca-thoracic-symposium-2
+ 027
+URL:https://scahq.org/upcoming-event/thoracic-anesthesia-symposium-and-work
+ shops-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SCA Thoracic Symposium 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SCA Thoracic Symposium 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EBPOM World Congress 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ebpom-world-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270709
+SUMMARY:EBPOM World Congress 2027
+DESCRIPTION:EBPOM World Congress 2027\nEvidence Based Perioperative Medicin
+ e (EBPOM)\nhttps://www.ebpom.org/\nAnaesthesia Meetings Almanac: https://g
+ aneshsivasankara.com/anaesthesia-meetings/#ebpom-world-congress-2027
+URL:https://www.ebpom.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

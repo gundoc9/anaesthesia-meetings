@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Anesthesia Updates Oceanside 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-anesthesia-updates-oceanside-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270828
+SUMMARY:NWAS Anesthesia Updates Oceanside 2027
+LOCATION:Mission Pacific Beach Resort\, Oceanside (San Diego County\, Calif
+ ornia)\, United States
+DESCRIPTION:Anesthesia Updates - Oceanside (San Diego)\, California - Augus
+ t 24 - 27\, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington
+ \; independent CME provider)\nhttps://nwas2.northwestseminars.com/conferen
+ ce/view/V2FudQ\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#nwas-anesthesia-updates-oceanside-2027
+URL:https://nwas2.northwestseminars.com/conference/view/V2FudQ
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

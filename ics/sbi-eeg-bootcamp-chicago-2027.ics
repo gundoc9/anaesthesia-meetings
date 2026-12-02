@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBI EEG Bootcamp Chicago
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-chicago-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SBI EEG Bootcamp Chicago
+LOCATION:Chicago\, United States
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Chicago\nSafe Brain Initiative (SBI)\;
+  local contact Prof. Vanessa Moll\nhttps://safebraininitiative.com/eeg-boo
+ tcamp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesth
+ esia-meetings/#sbi-eeg-bootcamp-chicago-2027
+URL:https://safebraininitiative.com/eeg-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

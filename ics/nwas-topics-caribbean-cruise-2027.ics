@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Topics in Anesthesia Caribbean Cruise 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-topics-caribbean-cruise-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270321
+SUMMARY:NWAS Topics in Anesthesia Caribbean Cruise 2027
+LOCATION:Celebrity Apex (Celebrity Cruises)\, sailing from Port Canaveral\,
+  Orlando (Port Canaveral\, Celebrity Apex cruise)\, United States
+DESCRIPTION:Topics in Anesthesia: 7-Night St. Thomas\, St. Kitts & Puerto P
+ lata Cruise - March 13 - 20\, 2027\nNorthwest Anesthesia Seminars (NWAS\, 
+ Pasco\, Washington\; independent CME provider)\nhttps://nwas2.northwestsem
+ inars.com/conference/view/V0tQdg\nAnaesthesia Meetings Almanac: https://ga
+ neshsivasankara.com/anaesthesia-meetings/#nwas-topics-caribbean-cruise-202
+ 7
+URL:https://nwas2.northwestseminars.com/conference/view/V0tQdg
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Singapore 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-singapore-2027@anaesthesia-meetings.ganeshsi
+ vasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:NYSORA Singapore 2027
+LOCATION:Raffles City Convention Centre\, Fairmont Singapore\, Singapore\, 
+ Singapore
+DESCRIPTION:NYSORA Regional Anesthesia Conference and Techniques Demonstrat
+ ion\, Singapore 2027\nNYSORA\, Inc. (New York School of Regional Anesthesi
+ a\; commercial education provider)\nEarly rate ends Mon 8 Mar 2027.\nhttps
+ ://nysora.com/event/conferences/regional-anesthesia-conference-singapore-2
+ 027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
+ sia-meetings/#nysora-regional-anesthesia-singapore-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-conference-sin
+ gapore-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

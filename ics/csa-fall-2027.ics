@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSA Fall 2027 (Kauai)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:csa-fall-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271106
+SUMMARY:CSA Fall 2027 (Kauai)
+LOCATION:Grand Hyatt Kauai\, Kauai (Hawaii)\, United States
+DESCRIPTION:CSA 2027 Fall Anesthesia Conference\nCalifornia Society of Anes
+ thesiologists (CSA)\nhttps://csahq.org/events/csa-2027-fall-anesthesia-con
+ ference/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#csa-fall-2027
+URL:https://csahq.org/events/csa-2027-fall-anesthesia-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -10,12 +10,12 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:aaac-dar-es-salaam-2027-early-rate@anaesthesia-meetings.ganeshsivasanka
  ra.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
 SUMMARY:AAAC 2027: early rate ends
-DESCRIPTION:10th All Africa Anaesthesia Congress 2027\nEarly rate ends Sun 
- 31 Jan 2027.\nhttps://aaac2027.com/\nAnaesthesia Meetings Almanac: https:/
+DESCRIPTION:10th All Africa Anaesthesia Congress 2027\nEarly rate ends Mon 
+ 31 May 2027.\nhttps://aaac2027.com/\nAnaesthesia Meetings Almanac: https:/
  /ganeshsivasankara.com/anaesthesia-meetings/#aaac-dar-es-salaam-2027
 URL:https://aaac2027.com/
 TRANSP:TRANSPARENT

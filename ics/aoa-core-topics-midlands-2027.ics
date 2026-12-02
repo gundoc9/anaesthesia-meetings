@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Core Topics Midlands 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-core-topics-midlands-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Core Topics Midlands 2027
+LOCATION:Trent Bridge (Nottinghamshire County Cricket Club)\, Nottingham\, 
+ United Kingdom
+DESCRIPTION:Association of Anaesthetists Core Topics Midlands 2027 (hybrid)
+ \nAssociation of Anaesthetists\; local organisers Dr Umair Ansari\, Dr Mar
+ k Barley\, Dr Rishie Sinha and Dr William Rattenberry\nhttps://anaesthetis
+ ts.org/Events/Event-Details.aspx?eventDateId=1081\nAnaesthesia Meetings Al
+ manac: https://ganeshsivasankara.com/anaesthesia-meetings/#aoa-core-topics
+ -midlands-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1081
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NWAS Maui Nov 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nwas-current-topics-maui-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:NWAS Maui Nov 2027
+LOCATION:Hyatt Regency Maui Resort & Spa\, Lahaina (Maui\, Hawaii)\, United
+  States
+DESCRIPTION:Current Topics in Anesthesia - Maui\, Hawaii - November 15 - 19
+ \, 2027\nNorthwest Anesthesia Seminars (NWAS\, Pasco\, Washington\; indepe
+ ndent CME provider)\nhttps://nwas2.northwestseminars.com/conference/view/C
+ urrentTopicsinAnesthesia/V2FIdA\nAnaesthesia Meetings Almanac: https://gan
+ eshsivasankara.com/anaesthesia-meetings/#nwas-current-topics-maui-2027
+URL:https://nwas2.northwestseminars.com/conference/view/CurrentTopicsinAnes
+ thesia/V2FIdA
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

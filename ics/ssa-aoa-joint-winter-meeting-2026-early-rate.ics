@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SSA Winter Meeting 2026: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ssa-aoa-joint-winter-meeting-2026-early-rate@anaesthesia-meetings.ganes
+ hsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:SSA Winter Meeting 2026: early rate ends
+DESCRIPTION:Joint Winter Meeting of the Scottish Society of Anaesthetists a
+ nd the Association of Anaesthetists 2026\nEarly rate ends Tue 27 Oct 2026.
+ \nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1052\nAn
+ aesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meet
+ ings/#ssa-aoa-joint-winter-meeting-2026
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1052
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SSA Winter Meeting 2026: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SSA Winter Meeting 2026: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

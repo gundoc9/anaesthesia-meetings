@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIC 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aic-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:AIC 2027
+LOCATION:Tagungszentrum Schönbrunn (Schloss Schönbrunn)\, Vienna\, Austri
+ a
+DESCRIPTION:AIC 2027 - Jahrestagung der ÖGARI (Austrian International Cong
+ ress)\nÖGARI - Österreichische Gesellschaft für Anaesthesiologie\, Rean
+ imation und Intensivmedizin\nhttps://www.oegari.at/\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aic-2027
+URL:https://www.oegari.at/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

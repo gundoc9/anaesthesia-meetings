@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACP SIAARTI 2026: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:siaarti-acp-florence-2026-early-rate@anaesthesia-meetings.ganeshsivasan
+ kara.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:ACP SIAARTI 2026: early rate ends
+DESCRIPTION:Congresso ACP SIAARTI 2026 - Area Culturale Pediatrica (with pr
+ e-congress workshops)\nEarly rate ends Sat 10 Oct 2026.\nhttps://www.siaar
+ ti.it/events/219034\nAnaesthesia Meetings Almanac: https://ganeshsivasanka
+ ra.com/anaesthesia-meetings/#siaarti-acp-florence-2026
+URL:https://www.siaarti.it/events/219034
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACP SIAARTI 2026: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACP SIAARTI 2026: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
