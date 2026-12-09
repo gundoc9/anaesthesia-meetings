@@ -11,30 +11,6 @@ X-WR-CALDESC:Abstract and early-rate deadlines for anaesthesia meetings\, w
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:aoa-wsm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:WSM 2027: early rate ends
-DESCRIPTION:Association of Anaesthetists Winter Scientific Meeting 2027\nEa
- rly rate ends Thu 3 Dec 2026.\nhttps://anaesthetists.org/Home/Education-ev
- ents/Winter-Scientific-Meeting\nAnaesthesia Meetings Almanac: https://gane
- shsivasankara.com/anaesthesia-meetings/#aoa-wsm-2027
-URL:https://anaesthetists.org/Home/Education-events/Winter-Scientific-Meeti
- ng
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:WSM 2027: early rate ends in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:WSM 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mount-sinai-clinical-update-curacao-2027-early-rate@anaesthesia-meeting
  s.ganeshsivasankara.com
 DTSTAMP:20261201T000000Z
@@ -223,30 +199,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:SCI-SEDAR 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:paf-clinical-conference-2027-abstracts@anaesthesia-meetings.ganeshsivas
- ankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:PAF Clinical Conference 2027: abstracts close
-DESCRIPTION:65th Clinical Conference in Pediatric Anesthesiology\nAbstracts
-  close Mon 7 Dec 2026.\nhttps://paf.societyhq.com/2027/guide/\nAnaesthesia
-  Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#paf
- -clinical-conference-2027
-URL:https://paf.societyhq.com/2027/guide/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:PAF Clinical Conference 2027: abstracts close in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:PAF Clinical Conference 2027: abstracts close tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -677,29 +629,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ANZCA ASM 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:iars-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:IARS 2027: abstracts close
-DESCRIPTION:2027 Annual Meeting\, presented by IARS and SOCCA (Internationa
- l Anesthesia Research Society)\nAbstracts close Sun 6 Dec 2026.\nhttps://m
- eetings.iars.org/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara
- .com/anaesthesia-meetings/#iars-2027
-URL:https://meetings.iars.org/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IARS 2027: abstracts close in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:IARS 2027: abstracts close tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
