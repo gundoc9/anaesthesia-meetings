@@ -86,6 +86,7 @@ svg{flex:none}
 .nav{display:none}
 .settings{display:inline-grid;place-items:center;width:44px;height:44px;margin-right:-8px;color:var(--ink-2);border-radius:50%}
 .settings svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:340px){.brand{font-size:15.5px}.top-inner{gap:10px}}
 .tools{padding-top:6px;padding-bottom:10px}
 .find{display:flex;gap:8px}
 .search{flex:1;min-width:0;display:flex;align-items:center;gap:7px;height:46px;border-radius:23px;background:var(--field);box-shadow:inset 0 0 0 1.5px #DFD0AE;padding:0 11px 0 14px;color:var(--ink)}
@@ -1287,7 +1288,8 @@ function stripHTML(m){
   const c = v.climate, SKY = 150, deg = n => { const r = Math.round(n); return (r < 0 ? '−' : '') + Math.abs(r) + '°'; };
   if (c){
     const part = s0.getUTCDate() <= 10 ? 'Early ' : s0.getUTCDate() <= 20 ? 'Mid-' : 'Late ', n10 = Math.round(c.wet / 10);
-    sky += `<text x="14" y="26" class="t5">${part}${MONTHS[s0.getUTCMonth()]}, typically</text><text x="${W-14}" y="26" class="t5" text-anchor="end">daylight ${esc(c.rise)} to ${esc(c.set)}</text>`;
+    const mon = MONTHS[s0.getUTCMonth()], dl = `daylight ${c.rise} to ${c.set}`, when = stripW(`${part}${mon}, typically`, 14.5, true) + stripW(dl, 14.5, true) > W - 52 ? `${part}${mon.slice(0, 3)}, typically` : `${part}${mon}, typically`;   // long months shortened when the two labels would crowd
+    sky += `<text x="14" y="26" class="t5">${when}</text><text x="${W-14}" y="26" class="t5" text-anchor="end">${esc(dl)}</text>`;
     sky += `<circle cx="36" cy="62" r="21" fill="${kit.sun}" opacity=".22"/><circle cx="36" cy="62" r="13.5" fill="${kit.sun}"/><text x="57" y="71" class="t1">${deg(c.hi)}</text>`;
     sky += `<path d="M138 49a13 13 0 1 0 10.7 20.4a10.6 10.6 0 0 1-10.7-20.4z" fill="#FFFDF4"/><text x="158" y="71" class="t1">${deg(c.lo)}</text>`;
     sky += stripCloud(240, 56, 1.4) + (c.snow ? [0, 1, 2].map(i => `<circle cx="${236+i*9}" cy="${71+(i%2)*4}" r="2" fill="#fff"/>`).join('') : [0, 1, 2].map(i => `<path d="M${238+i*9} 67l-3 7.5" stroke="#3E6EA6" stroke-width="2" stroke-linecap="round"/>`).join(''));
