@@ -11,33 +11,6 @@ X-WR-CALDESC:Abstract and early-rate deadlines for anaesthesia meetings\, w
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:mount-sinai-clinical-update-curacao-2027-early-rate@anaesthesia-meeting
- s.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Mount Sinai Clinical Update Curaçao 2027: early rate ends
-DESCRIPTION:43rd Annual International Symposium: Clinical Update in Anesthe
- siology\, Surgery and Perioperative Medicine\nEarly rate ends Mon 14 Dec 2
- 026.\nhttps://www.clinicalupdateinanesthesiology.org\nAnaesthesia Meetings
-  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#mount-sinai-
- clinical-update-curacao-2027
-URL:https://www.clinicalupdateinanesthesiology.org
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mount Sinai Clinical Update Curaçao 2027: early rate ends in a
-  week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mount Sinai Clinical Update Curaçao 2027: early rate ends tomo
- rrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:aspen-anesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
  .com
 DTSTAMP:20261201T000000Z
@@ -83,28 +56,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Jefferson Anesthesia 2027 (Big Sky): early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sca-echo-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:SCA Echo 2027: early rate ends
-DESCRIPTION:SCA Echo 2027\nEarly rate ends Thu 17 Dec 2026.\nhttps://scahq.
- org/upcoming-event/sca-echo-2027/\nAnaesthesia Meetings Almanac: https://g
- aneshsivasankara.com/anaesthesia-meetings/#sca-echo-2027
-URL:https://scahq.org/upcoming-event/sca-echo-2027/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SCA Echo 2027: early rate ends in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SCA Echo 2027: early rate ends tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -372,53 +323,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sccm-critical-care-congress-2027-early-rate@anaesthesia-meetings.ganesh
- sivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:SCCM Congress 2027: early rate ends
-DESCRIPTION:SCCM 2027 Critical Care Congress\nEarly rate ends Fri 18 Dec 20
- 26.\nhttps://www.sccm.org/congress\nAnaesthesia Meetings Almanac: https://
- ganeshsivasankara.com/anaesthesia-meetings/#sccm-critical-care-congress-20
- 27
-URL:https://www.sccm.org/congress
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SCCM Congress 2027: early rate ends in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SCCM Congress 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:aua-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:AUA 2027: abstracts close
-DESCRIPTION:AUA 2027 Annual Meeting (Association of University Anesthesiolo
- gists)\nAbstracts close Thu 17 Dec 2026.\nhttps://www.auahq.org/2027-annua
- l-meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/ana
- esthesia-meetings/#aua-2027
-URL:https://www.auahq.org/2027-annual-meeting
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AUA 2027: abstracts close in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AUA 2027: abstracts close tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sca-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -513,33 +417,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:CSA Annual 2027 (Anaheim): early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:healthcare-improvement-forum-lisbon-2027-early-rate@anaesthesia-meeting
- s.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Healthcare Improvement Forum Lisbon 2027: early rate ends
-DESCRIPTION:Healthcare Improvement Forum (formerly International Forum on Q
- uality and Safety in Healthcare)\, Lisbon 2027\nEarly rate ends Wed 16 Dec
-  2026.\nhttps://healthcareimprovementforum.bmj.com/lisbon/\nAnaesthesia Me
- etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#health
- care-improvement-forum-lisbon-2027
-URL:https://healthcareimprovementforum.bmj.com/lisbon/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Healthcare Improvement Forum Lisbon 2027: early rate ends in a 
- week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Healthcare Improvement Forum Lisbon 2027: early rate ends tomor
- row
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
