@@ -1090,6 +1090,18 @@ const ICS_WEBCAL = 'webcal://ganeshsivasankara.com/anaesthesia-meetings/';
 const EMBEDDED = window.parent !== window;
 // A phone or tablet shares through its own share sheet; elsewhere, and inside Claude, the link is copied.
 const CAN_SHARE = !EMBEDDED && !!navigator.share && window.matchMedia('(pointer:coarse)').matches;
+// The meeting's picture for a post (m/<id>/post.jpg): a phone hands it to its share sheet, a computer saves it, and inside Claude it opens in a tab of its own.
+const CAN_SHARE_PIC = CAN_SHARE && (() => { try{ return navigator.canShare({files:[new File([''], 'a.jpg', {type:'image/jpeg'})]}); }catch(e){ return false; } })();
+function pictureBtn(m){
+  if (CAN_SHARE_PIC) return `<button class="btn quiet" data-pic="${esc(m.id)}">Share picture</button>`;
+  return EMBEDDED ? `<a class="btn quiet" href="${ICS_HTTPS}m/${m.id}/post.jpg" target="_blank" rel="noopener">Open picture</a>` : `<a class="btn quiet" href="m/${m.id}/post.jpg" download="${m.id}.jpg">Save picture</a>`;
+}
+const picFiles = new Map();
+function picFile(id){   // fetched from the moment the finger lands, so that the share sheet can open on the tap itself
+  if (!picFiles.has(id)){ const p = fetch(`m/${id}/post.jpg`).then(r => { if (!r.ok) throw r; return r.blob(); }).then(b => new File([b], `${id}.jpg`, {type:'image/jpeg'})); p.catch(() => picFiles.delete(id)); picFiles.set(id, p); }
+  return picFiles.get(id);
+}
+function sharePicture(id){ picFile(id).then(f => navigator.share({files:[f]}).catch(e => { if (e.name!=='AbortError') toast(e.name==='NotAllowedError' ? 'Picture ready, tap again' : 'Sharing did not work here'); }), () => toast('The picture did not load, try again')); }
 function icsMeeting(m){ return `${ICS_HTTPS}ics/${m.id}.ics`; }
 function icsDeadline(m, key){ return `${ICS_HTTPS}ics/${m.id}-${key==='abs'?'abstracts':'early-rate'}.ics`; }
 function icsEsc(s){ return String(s==null?'':s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,'); }
@@ -1566,6 +1578,7 @@ function detailHTML(m){
         <a class="btn quiet" href="${icsMeeting(m)}" target="_blank" rel="noopener" title="Calendar file for Apple Calendar, Outlook or Google Calendar">Add to calendar</a>
         <a class="btn quiet" href="${gcalLink(m)}" target="_blank" rel="noopener">Google Calendar</a>
         <button class="btn quiet" ${CAN_SHARE ? `data-share="${esc(m.id)}"` : `data-copy="${esc(shareLink(m))}"`}>${CAN_SHARE ? 'Share' : 'Copy link'}</button>
+        ${pictureBtn(m)}
       </div>
       ${trustLine(m, `<a href="https://ganeshsivasankara.com/contact.html" target="_blank" rel="noopener">Report a correction ↗</a>` + saveBtn(m)).replace('class="trust"','class="trust d-trust"')}
     </div>`;
@@ -1736,6 +1749,7 @@ document.addEventListener('click', ev => {
   if (t.id==='icsList'){ if (!state.saved.size){ toast('Nothing saved yet'); return; } downloadText(shortlistIcs(), 'my-anaesthesia-meetings.ics', 'text/calendar;charset=utf-8'); return; }
   if (t.dataset.copy){ copyText(t.dataset.copy, null); return; }
   if (t.dataset.share){ shareMeeting(t.dataset.share); return; }
+  if (t.dataset.pic){ sharePicture(t.dataset.pic); return; }
   if (t.matches('.row') || t.matches('.dl') || t.matches('.golink')){ state.trail = []; select(t.dataset.id); return; }
   if (t.id==='back' || t.id==='trailBack'){ if (state.trail.length){ const p = state.trail.pop(); select(p.id); scrollerEl().scrollTop = p.top; } else closeDetail(); return; }
   if (t.id==='baseBtn' || t.id==='baseLink' || t.id==='changeBase'){ openPicker(); return; }
@@ -1780,6 +1794,8 @@ const HINTS = ['Try “Copenhagen”, “paediatric” or “ESRA”', 'Try “C
 function fitHint(){ const q = $('q'); if (!q || !q.clientWidth) return; const cs = getComputedStyle(q), c = document.createElement('canvas').getContext('2d'); c.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; const w = q.clientWidth - 4; q.placeholder = HINTS.find(h => c.measureText(h).width <= w) || HINTS[HINTS.length-1]; }
 window.addEventListener('resize', fitHint);
 window.matchMedia('(min-width:760px)').addEventListener('change', e => { if (e.matches){ document.body.style.overflow=''; if (!state.selected) renderDetail(); } else if (!state.selected) { $('sheet').classList.remove('open'); } });
+
+document.addEventListener('pointerdown', ev => { const b = ev.target.closest && ev.target.closest('[data-pic]'); if (b) picFile(b.dataset.pic).catch(() => {}); });
 
 // ---------- footer ----------
 $('foot').innerHTML = `<h4>About this page</h4>

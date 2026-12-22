@@ -41,7 +41,7 @@ h1{font-size:clamp(29px,8vw,40px);line-height:1.08;font-weight:800;color:var(--c
 .when{font-size:clamp(24px,6.6vw,30px);font-weight:700;line-height:1.15;margin-top:18px}
 .days{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}.days span{width:45px;padding:5px 0 6px;border-radius:9px;background:var(--coral);color:#FFF7E6;text-align:center;font-size:14px;line-height:1.15;font-weight:600}.days b{display:block;font-size:19px;font-weight:700}
 .chg{margin-top:16px;padding:11px 14px 12px;border-radius:12px;background:var(--slate-soft);font-size:16px;color:var(--ink-2)}.chg h2{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}.chg b{color:var(--ink)}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.btn{display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid #CDBE9C;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}.btn.go{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.btn{display:inline-flex;align-items:center;font-family:inherit;background:none;cursor:pointer;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid #CDBE9C;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}.btn.go{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .lead{margin-top:12px;color:var(--ink-2);font-size:15.5px}
 .sec{border-top:1.5px solid var(--rule);margin-top:26px;padding-top:20px}.sec h2{font-size:23px;line-height:1.15;font-weight:800;margin-bottom:12px}
 dt{font-weight:600;font-size:15.5px;color:var(--ink-2)}dd{font-size:17.5px}dd+dt{margin-top:14px}@media (min-width:560px){dl{display:grid;grid-template-columns:minmax(92px,26%) minmax(0,1fr);gap:12px 14px}dd+dt{margin-top:0}dd{font-size:17px}}.note{display:block;color:var(--ink-2);font-size:15.5px;margin-top:3px}
@@ -63,7 +63,7 @@ details summary{display:inline-flex;align-items:center;min-height:40px;color:var
 <p class="org">Safe Brain Initiative (SBI); local contact Prof. Vanessa Moll</p>
 <p class="when">1 May 2027</p>
 <div class="days" aria-hidden="true"><span>Sat<b>1</b></span></div>
-<div class="btns"><a class="btn go" href="../../#sbi-eeg-bootcamp-chicago-2027">Open in the Almanac</a><a class="btn" href="https://safebraininitiative.com/eeg-bootcamp" rel="noopener">Official site ↗</a><a class="btn" href="../../ics/sbi-eeg-bootcamp-chicago-2027.ics">Add to calendar</a></div>
+<div class="btns"><a class="btn go" href="../../#sbi-eeg-bootcamp-chicago-2027">Open in the Almanac</a><a class="btn" href="https://safebraininitiative.com/eeg-bootcamp" rel="noopener">Official site ↗</a><a class="btn" href="../../ics/sbi-eeg-bootcamp-chicago-2027.ics">Add to calendar</a><a class="btn" id="pic" href="post.jpg?v=a72d72066c" download="sbi-eeg-bootcamp-chicago-2027.jpg">Save picture</a></div>
 <p class="lead">The Almanac adds flights from your home airport, the leave days to ask for, hotels near the venue and where to eat.</p>
 </article>
 <div>
@@ -81,6 +81,16 @@ details summary{display:inline-flex;align-items:center;min-height:40px;color:var
 (()=>{const now=new Date(),t=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
 for(const e of document.querySelectorAll('time[data-by]')){const n=Math.round((Date.parse(e.dateTime+'T00:00:00Z')-t)/864e5),p=document.createElement('span');
 p.className='pill'+(n<0?' shut':n<=21?' soon':'');p.textContent=n<0?'closed':n===0?'today':n===1?'tomorrow':n<14?'in '+n+' days':n<60?'in '+Math.round(n/7)+' weeks':'in '+Math.round(n/30.4)+' months';e.after(' ',p)}})();
+// Sharing: a phone hands the page, or its picture, to the share sheet; elsewhere the link is copied and the picture saved
+(()=>{const box=document.querySelector('.btns'),a=document.getElementById('pic'),url=document.querySelector('link[rel=canonical]').href,phone=!!navigator.share&&matchMedia('(pointer:coarse)').matches,name=phone?'Share':'Copy link';
+const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=name;box.insertBefore(b,a);
+const say=(e,t,back)=>{e.textContent=t;setTimeout(()=>{e.textContent=back},2200)},copy=()=>navigator.clipboard.writeText(url).then(()=>say(b,'Copied',name),()=>say(b,'Copy did not work',name));
+b.addEventListener('click',()=>{phone?navigator.share({title:document.querySelector('h1').textContent,url}).catch(e=>{if(e.name!=='AbortError')copy()}):copy()});
+let can=false;try{can=phone&&navigator.canShare({files:[new File([''],'a.jpg',{type:'image/jpeg'})]})}catch(e){}
+if(!a||!can)return;a.textContent='Share picture';let f=null;
+const get=()=>f=f||fetch(a.href).then(r=>{if(!r.ok)throw r;return r.blob()}).then(x=>new File([x],a.download,{type:'image/jpeg'})).catch(e=>{f=null;throw e});
+a.addEventListener('pointerdown',()=>{get().catch(()=>{})});
+a.addEventListener('click',e=>{e.preventDefault();get().then(x=>navigator.share({files:[x]}).catch(r=>{if(r.name==='NotAllowedError')say(a,'Ready, tap again','Share picture')}),()=>{location.href=a.href})})})();
 </script>
 </body>
 </html>

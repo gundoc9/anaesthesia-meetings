@@ -4,6 +4,7 @@ From the meetings JSON embedded in index.html this writes, for each meeting:
   m/<id>/index.html   a small page with the meeting's facts, readable without scripts, with the tags that WhatsApp,
                       LinkedIn and Google read (title, picture, schema.org event)
   m/<id>/card.jpg     its link picture, 1200 x 630: the drawing of the city, the meeting's name and its dates
+  m/<id>/post.jpg     its picture for a post, 1080 x 1350: the same with the week marked, the venue and where it comes from
 and, for the whole list, all/index.html (every meeting ahead as plain links) and sitemap.xml.
 
 Usage, from the repository root:  python3 tools/make_pages.py            (pages, and any picture that has changed)
@@ -18,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = 'https://ganeshsivasankara.com/anaesthesia-meetings/'
 WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-CARD_VERSION = '2'
+CARD_VERSION, POST_VERSION = '2', '1'
 E = lambda s: html.escape(str(s if s is not None else ''), quote=True)
 D = lambda s: dt.date.fromisoformat(s)
 
@@ -111,7 +112,7 @@ h1{font-size:clamp(29px,8vw,40px);line-height:1.08;font-weight:800;color:var(--c
 .when{font-size:clamp(24px,6.6vw,30px);font-weight:700;line-height:1.15;margin-top:18px}
 .days{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}.days span{width:45px;padding:5px 0 6px;border-radius:9px;background:var(--coral);color:#FFF7E6;text-align:center;font-size:14px;line-height:1.15;font-weight:600}.days b{display:block;font-size:19px;font-weight:700}
 .chg{margin-top:16px;padding:11px 14px 12px;border-radius:12px;background:var(--slate-soft);font-size:16px;color:var(--ink-2)}.chg h2{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}.chg b{color:var(--ink)}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.btn{display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid #CDBE9C;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}.btn.go{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.btn{display:inline-flex;align-items:center;font-family:inherit;background:none;cursor:pointer;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid #CDBE9C;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}.btn.go{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .lead{margin-top:12px;color:var(--ink-2);font-size:15.5px}
 .sec{border-top:1.5px solid var(--rule);margin-top:26px;padding-top:20px}.sec h2{font-size:23px;line-height:1.15;font-weight:800;margin-bottom:12px}
 dt{font-weight:600;font-size:15.5px;color:var(--ink-2)}dd{font-size:17.5px}dd+dt{margin-top:14px}@media (min-width:560px){dl{display:grid;grid-template-columns:minmax(92px,26%) minmax(0,1fr);gap:12px 14px}dd+dt{margin-top:0}dd{font-size:17px}}.note{display:block;color:var(--ink-2);font-size:15.5px;margin-top:3px}
@@ -126,6 +127,16 @@ JS = """<script>
 (()=>{const now=new Date(),t=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
 for(const e of document.querySelectorAll('time[data-by]')){const n=Math.round((Date.parse(e.dateTime+'T00:00:00Z')-t)/864e5),p=document.createElement('span');
 p.className='pill'+(n<0?' shut':n<=21?' soon':'');p.textContent=n<0?'closed':n===0?'today':n===1?'tomorrow':n<14?'in '+n+' days':n<60?'in '+Math.round(n/7)+' weeks':'in '+Math.round(n/30.4)+' months';e.after(' ',p)}})();
+// Sharing: a phone hands the page, or its picture, to the share sheet; elsewhere the link is copied and the picture saved
+(()=>{const box=document.querySelector('.btns'),a=document.getElementById('pic'),url=document.querySelector('link[rel=canonical]').href,phone=!!navigator.share&&matchMedia('(pointer:coarse)').matches,name=phone?'Share':'Copy link';
+const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=name;box.insertBefore(b,a);
+const say=(e,t,back)=>{e.textContent=t;setTimeout(()=>{e.textContent=back},2200)},copy=()=>navigator.clipboard.writeText(url).then(()=>say(b,'Copied',name),()=>say(b,'Copy did not work',name));
+b.addEventListener('click',()=>{phone?navigator.share({title:document.querySelector('h1').textContent,url}).catch(e=>{if(e.name!=='AbortError')copy()}):copy()});
+let can=false;try{can=phone&&navigator.canShare({files:[new File([''],'a.jpg',{type:'image/jpeg'})]})}catch(e){}
+if(!a||!can)return;a.textContent='Share picture';let f=null;
+const get=()=>f=f||fetch(a.href).then(r=>{if(!r.ok)throw r;return r.blob()}).then(x=>new File([x],a.download,{type:'image/jpeg'})).catch(e=>{f=null;throw e});
+a.addEventListener('pointerdown',()=>{get().catch(()=>{})});
+a.addEventListener('click',e=>{e.preventDefault();get().then(x=>navigator.share({files:[x]}).catch(r=>{if(r.name==='NotAllowedError')say(a,'Ready, tap again','Share picture')}),()=>{location.href=a.href})})})();
 </script>"""
 
 
@@ -161,7 +172,7 @@ def top(up): return f'<header class="w top"><a class="brand" href="{up}">Anaesth
 CRED = '<p>Compiled by Dr Ganesh Sivasankara · MD · FRCA · FCARCSI · Consultant Anaesthetist. Independent, with no sponsorship or industry links. <a href="https://ganeshsivasankara.com/contact.html">Report a correction</a>.</p>'
 
 
-def meeting_page(m, prev, nxt, ctx, v):
+def meeting_page(m, prev, nxt, ctx, v, pv):
     data, pics, same, spec, cc, names = ctx
     city, sub, key = place(m, same); url = f"{PUB}m/{m['id']}/"; checked = m.get('checked') or data['checked']; code = cc.get(m.get('country'), '')
     img = f'{url}card.jpg?v={v}' if v else f'{PUB}anaesthesia-meetings-card-v3.png'
@@ -185,7 +196,7 @@ def meeting_page(m, prev, nxt, ctx, v):
     o += f'<p class="org">{E(m["organiser"])}</p>\n<p class="when">{span(m)}</p>\n<div class="days" aria-hidden="true">{tiles}</div>\n'
     if m.get('dates_status') == 'provisional': o += '<p class="lead">Dates provisional: the organiser has not yet confirmed them.</p>\n'
     if ch: o += f'<div class="chg"><h2>Changed {D(max(c["on"] for c in ch)).day} {MONTHS[D(max(c["on"] for c in ch)).month - 1]}</h2>' + ''.join('<p><b>%s</b>, %s</p>' % tuple(E(x) for x in change_words(m, c)) for c in ch) + '</div>\n'
-    o += f'<div class="btns"><a class="btn go" href="../../#{m["id"]}">Open in the Almanac</a>' + (f'<a class="btn" href="{E(m["website"])}" rel="noopener">Official site ↗</a>' if m.get('website') else '') + f'<a class="btn" href="../../ics/{m["id"]}.ics">Add to calendar</a></div>\n'
+    o += f'<div class="btns"><a class="btn go" href="../../#{m["id"]}">Open in the Almanac</a>' + (f'<a class="btn" href="{E(m["website"])}" rel="noopener">Official site ↗</a>' if m.get('website') else '') + f'<a class="btn" href="../../ics/{m["id"]}.ics">Add to calendar</a>' + (f'<a class="btn" id="pic" href="post.jpg?v={pv}" download="{m["id"]}.jpg">Save picture</a>' if pv else '') + '</div>\n'
     o += '<p class="lead">The Almanac adds flights from your home airport, the leave days to ask for, hotels near the venue and where to eat.</p>\n</article>\n<div>\n'
     ab = 'Late-breaking abstracts' if late(m) else 'Abstracts'
     o += f'<section class="sec"><h2>Deadlines and fees</h2><dl><dt>{ab}</dt><dd>{by(m["abstract_deadline"]) if m.get("abstract_deadline") else "No date published"}{note(m.get("abstract_note"), "About the abstract call")}</dd><dt>Early rate</dt><dd>{by(m["early_registration_deadline"]) if m.get("early_registration_deadline") else "No date published"}{note(m.get("registration_note"), "Fees and terms")}</dd>' + (f'<dt>Registration opens</dt><dd>{long_date(m["registration_opens"])}</dd>' if (m.get('registration_opens') or '') > checked else '') + (f'<dt>Trainee rate</dt><dd>{E(m["trainee_rate"])}</dd>' if m.get('trainee_rate') else '') + '</dl></section>\n'
@@ -245,6 +256,48 @@ SET = """async o => { const $ = i => document.getElementById(i), a = $('a'); a.s
   fit($('c'), 94, 1090); fit($('t'), 57, 1092); fit($('d'), 34, 1200 - 108 - $('b').offsetWidth - 34); return [$('c').scrollWidth, $('t').scrollWidth, $('d').scrollWidth]; }"""
 
 
+POST = """<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Jost;font-weight:100 900;src:url(file://%(root)s/tools/fonts/jost-latin-wght-normal.woff2)}
+@font-face{font-family:Jost;font-weight:100 900;src:url(file://%(root)s/tools/fonts/jost-latin-ext-wght-normal.woff2);unicode-range:U+0100-02BA,U+1E00-1E9F}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#FBF3E3;font-family:Jost,sans-serif;color:#1D3350;overflow:hidden;font-variant-numeric:lining-nums tabular-nums}
+#p{position:relative;height:462px;overflow:hidden;background:linear-gradient(#CBE2F0,#F3F1E3)}#p img{width:1080px;height:462px;display:block}#h svg{position:absolute;left:0;bottom:0;width:1080px;height:462px}
+#c{position:absolute;left:54px;top:36px;font-size:84px;line-height:1;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+#x{position:absolute;left:54px;right:54px;top:462px;bottom:0;display:flex;flex-direction:column;justify-content:space-between;padding:44px 0 40px}
+#t{font-weight:800;color:#C4381F;line-height:1.02;text-wrap:balance}#n{font-weight:500;line-height:1.24;color:#33485E;margin-top:14px;text-wrap:pretty}
+#d{font-size:60px;font-weight:800;line-height:1.05;white-space:nowrap}
+#w{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:22px}#w i{font-style:normal;font-size:30px;font-weight:600;color:#33485E;text-align:center;line-height:1}
+#w b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border-radius:18px;background:#FFFBF3;box-shadow:inset 0 0 0 3px #E6D9BD;font-size:56px;font-weight:700;line-height:.95}#w b small{font-size:31px;font-weight:600;color:#33485E;line-height:1}#w b.on{background:#C4381F;box-shadow:none;color:#fff}#w b.on small{color:#FFF0DC}
+#l{font-size:38px;font-weight:600;line-height:1.24}#l span{display:block}
+#f{border-top:3px solid #E6D9BD;padding-top:20px;color:#33485E}#f p{display:flex;justify-content:space-between;align-items:baseline;white-space:nowrap}#f strong{font-size:29.5px;font-weight:800;color:#1D3350}#f strong em{font-style:normal;color:#C4381F}#f span{font-size:24.5px;font-weight:600}#f p+p{margin-top:9px;font-size:27px;font-weight:500}</style>
+<div id="p"><img id="a"><div id="h"></div><div id="c"></div></div>
+<div id="x"><div><div id="t"></div><div id="n"></div></div><div><div id="d"></div><div id="w"></div></div><div id="l"></div>
+<div id="f"><p><strong>Anaesthesia Meetings <em>Almanac</em></strong><span>ganeshsivasankara.com/anaesthesia-meetings</span></p><p>Dr Ganesh Sivasankara · MD · FRCA · FCARCSI · Consultant Anaesthetist</p></div></div>"""
+SET_POST = """async o => { const $ = i => document.getElementById(i), a = $('a'), px = (e, s) => { e.style.fontSize = s + 'px'; }, z = e => parseFloat(getComputedStyle(e).fontSize);
+  a.style.display = o.art ? 'block' : 'none'; $('h').innerHTML = o.art ? '' : o.hills; if (o.art) { a.src = o.art; await a.decode(); }
+  $('c').textContent = o.city; $('t').textContent = o.name; $('n').textContent = o.full; $('n').style.display = o.full ? '' : 'none'; $('d').textContent = o.when;
+  const many = o.weeks.length > 1, tall = !many ? 138 : o.weeks.length > 2 ? 78 : 98;
+  $('w').innerHTML = (many ? o.wd.map(d => `<i>${d}</i>`).join('') : '') + o.weeks.map(r => r.map((d, i) => `<b class="${d[1] ? 'on' : ''}" style="height:${tall}px">${many ? '' : `<small>${o.wd[i]}</small>`}${d[0]}</b>`).join('')).join('');
+  await document.fonts.ready;
+  const fit = (e, size, min) => { let s = size; px(e, s); while (e.scrollWidth > 972 && s > min) px(e, s -= 1); return e.scrollWidth <= 972; };
+  const lines = e => Math.round(e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight));
+  fit($('c'), 84, 40); fit($('d'), 60, 40);
+  $('t').style.whiteSpace = 'nowrap'; if (!fit($('t'), 112, 78)) { $('t').style.whiteSpace = 'normal'; let s = 84; px($('t'), s); while (lines($('t')) > 2 && s > 50) px($('t'), s -= 1); }
+  let s = 37; px($('n'), s); while (o.full && lines($('n')) > 3 && s > 28) px($('n'), s -= 1);
+  // the venue and the city on one line when they fit, else a line each, else as they fall
+  const l = $('l'); l.style.textWrap = ''; l.style.whiteSpace = 'nowrap'; l.textContent = [o.venue, o.place].filter(Boolean).join(', ');
+  if (!fit(l, 38, 37)) { l.replaceChildren(...[o.venue, o.place].filter(Boolean).map(t => Object.assign(document.createElement('span'), {textContent: t}))); if (!fit(l, 38, 31)) { l.textContent = [o.venue, o.place].filter(Boolean).join(', '); l.style.whiteSpace = 'normal'; l.style.textWrap = 'balance'; s = 38; px(l, s); while (lines(l) > 2 && s > 28) px(l, s -= 1); } }
+  // the longest cruises: tighten the tiles and the type until the parts stand clear of each other
+  const x = $('x'), gap = () => { const k = [...x.children].map(e => e.getBoundingClientRect()); return x.scrollHeight > x.clientHeight ? -1 : Math.min(...k.slice(1).map((r, i) => r.top - k[i].bottom)); };
+  for (let k = 0; k < 40 && gap() < 26; k++) { for (const b of $('w').querySelectorAll('b')) b.style.height = Math.max(62, parseFloat(b.style.height) - 2) + 'px'; for (const [e, min] of [[$('t'), 58], [$('n'), 30], [l, 31], [$('d'), 52]]) if (z(e) > min) px(e, z(e) - 1); }
+  return {gap: Math.round(gap()), wide: Math.max($('c').scrollWidth, $('t').scrollWidth, $('n').scrollWidth, $('d').scrollWidth, l.scrollWidth, ...[...$('f').children].map(e => e.scrollWidth)), sizes: [z($('t')), lines($('t')), z($('n')), z($('d')), z(l), lines(l)]}; }"""
+
+
+def stamp_of(f, art, version): return hashlib.sha1((json.dumps(f, sort_keys=True) + version + (hashlib.sha1(open(os.path.join(ROOT, art), 'rb').read()).hexdigest() if art else '')).encode()).hexdigest()[:10]
+def post_facts(m, ctx):
+    city, sub, key = place(m, ctx[2]); art = f'places/{key}.svg' if key in ctx[1] else ''; a, b = D(m['start']), D(m['end']); w0 = a - dt.timedelta(a.weekday()); day = lambda r, i: w0 + dt.timedelta(7 * r + i)
+    f = {'city': city, 'hills': '' if art else hills(m, city), 'name': m['short'], 'full': m['name'] if m['name'].strip() != m['short'].strip() else '', 'when': span(m) + ('' if m.get('dates_status') != 'provisional' else ', provisional'), 'art': art,
+         'venue': m.get('venue') or '', 'place': where(m), 'weeks': [[[day(r, i).day, a <= day(r, i) <= b] for i in range(7)] for r in range((b - w0).days // 7 + 1)], 'wd': WD}
+    return f, stamp_of(f, art, 'post' + POST_VERSION)
 def card_facts(m, ctx):
     city, sub, key = place(m, ctx[2]); art = f'places/{key}.svg' if key in ctx[1] else ''
     f = {'city': city, 'hills': '' if art else hills(m, city), 'name': m['short'], 'when': span(m, True) + ('' if m.get('dates_status') != 'provisional' else ', provisional'), 'art': art}
@@ -252,21 +305,22 @@ def card_facts(m, ctx):
     return f, hashlib.sha1(raw.encode()).hexdigest()[:10]
 
 
-def draw_cards(todo):
-    """Draw the pictures that are missing or out of date. Returns the ids drawn."""
+def draw(kind, todo):
+    """Draw the pictures of one kind ("card" or "post") that are missing or out of date. Returns the ids drawn."""
     from playwright.sync_api import sync_playwright
-    done = []
+    done = []; page, fill, size, q = (CARD, SET, (1200, 630), 80) if kind == 'card' else (POST, SET_POST, (1080, 1350), 84)
     with sync_playwright() as p:
         try: b = p.chromium.launch(channel='chrome')
         except Exception: b = p.chromium.launch()
-        pg = b.new_page(viewport={'width': 1200, 'height': 630}); tmp = os.path.join(ROOT, 'tools', '.card.html')
-        open(tmp, 'w', encoding='utf-8').write(CARD % {'root': ROOT})
+        pg = b.new_page(viewport={'width': size[0], 'height': size[1]}); tmp = os.path.join(ROOT, 'tools', '.card.html')
+        open(tmp, 'w', encoding='utf-8').write(page.replace('%(root)s', ROOT))
         try:
             pg.goto('file://' + tmp)
             for m, f in todo:
-                pg.evaluate(SET, {**f, 'art': 'file://' + os.path.join(ROOT, f['art']) if f['art'] else ''})
+                r = pg.evaluate(fill, {**f, 'art': 'file://' + os.path.join(ROOT, f['art']) if f['art'] else ''})
                 os.makedirs(os.path.join(ROOT, 'm', m['id']), exist_ok=True)
-                pg.screenshot(path=os.path.join(ROOT, 'm', m['id'], 'card.jpg'), type='jpeg', quality=80); done.append(m['id'])
+                if kind == 'post' and (r['gap'] < 20 or r['wide'] > 973): print('check the picture of', m['id'], r, file=sys.stderr)
+                pg.screenshot(path=os.path.join(ROOT, 'm', m['id'], kind + '.jpg'), type='jpeg', quality=q); done.append(m['id'])
         finally: b.close(); os.remove(tmp)
     return done
 
@@ -279,23 +333,25 @@ def write(rel, text):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--no-cards', action='store_true'); args = ap.parse_args()
-    ctx = load(); data = ctx[0]; ms = sorted(data['meetings'], key=lambda m: (m['start'], m['short'].lower())); facts = {m['id']: card_facts(m, ctx) for m in ms}
-    def held(m):   # the picture that is there now, and its stamp
-        pg = os.path.join(ROOT, 'm', m['id'], 'index.html'); img = os.path.join(ROOT, 'm', m['id'], 'card.jpg')
-        v = re.search(r'card\.jpg\?v=([0-9a-f]+)', open(pg, encoding='utf-8').read()) if os.path.exists(pg) else None
+    ctx = load(); data = ctx[0]; ms = sorted(data['meetings'], key=lambda m: (m['start'], m['short'].lower())); stamp, left, drawn = {}, 0, 0
+    def held(m, kind):   # the picture that is there now, and its stamp
+        pg = os.path.join(ROOT, 'm', m['id'], 'index.html'); img = os.path.join(ROOT, 'm', m['id'], kind + '.jpg')
+        v = re.search(kind + r'\.jpg\?v=([0-9a-f]+)', open(pg, encoding='utf-8').read()) if os.path.exists(pg) else None
         return v.group(1) if v and os.path.exists(img) else None
-    stamp = {m['id']: held(m) for m in ms}; todo = [(m, facts[m['id']][0]) for m in ms if stamp[m['id']] != facts[m['id']][1]]; drawn = []
-    if todo and not args.no_cards:
-        try: drawn = draw_cards(todo)
-        except Exception as e: print('pictures not drawn:', str(e)[:300], file=sys.stderr)
-    for i in drawn: stamp[i] = facts[i][1]
-    n = sum(write(f"m/{m['id']}/index.html", meeting_page(m, ms[i - 1] if i else None, ms[i + 1] if i + 1 < len(ms) else None, ctx, stamp[m['id']])) for i, m in enumerate(ms))
+    for kind, facts in (('card', card_facts), ('post', post_facts)):
+        want = {m['id']: facts(m, ctx) for m in ms}; have = {m['id']: held(m, kind) for m in ms}; todo = [(m, want[m['id']][0]) for m in ms if have[m['id']] != want[m['id']][1]]; done = []
+        if todo and not args.no_cards:
+            try: done = draw(kind, todo)
+            except Exception as e: print('pictures not drawn:', str(e)[:300], file=sys.stderr)
+        for i in done: have[i] = want[i][1]
+        stamp[kind] = have; left += len(todo) - len(done); drawn += len(done)
+    n = sum(write(f"m/{m['id']}/index.html", meeting_page(m, ms[i - 1] if i else None, ms[i + 1] if i + 1 < len(ms) else None, ctx, stamp['card'][m['id']], stamp['post'][m['id']])) for i, m in enumerate(ms))
     ahead = [m for m in ms if m['end'] >= max(data['checked'], data.get('deadlines_checked') or '')]
     n += write('all/index.html', all_page(ahead, ctx))
     day = lambda m: m.get('checked') or data['checked']
     urls = [(PUB, data['checked']), (PUB + 'all/', max(data['checked'], data.get('deadlines_checked') or ''))] + [(f"{PUB}m/{m['id']}/", day(m)) for m in ahead]
     n += write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
-    print(f'{len(ms)} meeting pages, {n} files written, {len(drawn)} pictures drawn, {len(todo) - len(drawn)} still to draw')
+    print(f'{len(ms)} meeting pages, {n} files written, {drawn} pictures drawn, {left} still to draw')
 
 
 if __name__ == '__main__': main()
