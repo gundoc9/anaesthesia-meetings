@@ -90,9 +90,9 @@ DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:SCI-SEDAR 2027: abstracts close
 DESCRIPTION:XI Reunión Nacional de la Sección de Cuidados Intensivos de l
- a SEDAR (SCI-SEDAR 2027)\nAbstracts close Fri 15 Jan 2027.\nhttps://scised
- ar2027.com/presentacion\nAnaesthesia Meetings Almanac: https://ganeshsivas
- ankara.com/anaesthesia-meetings/#sci-sedar-2027
+ a SEDAR (SCI-SEDAR 2027)\nAbstracts close Fri 15 Jan 2027. It was Mon 18 J
+ an 2027.\nhttps://scisedar2027.com/presentacion\nAnaesthesia Meetings Alma
+ nac: https://ganeshsivasankara.com/anaesthesia-meetings/#sci-sedar-2027
 URL:https://scisedar2027.com/presentacion
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -137,9 +137,9 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:PAF Clinical Conference 2027: early rate ends
 DESCRIPTION:65th Clinical Conference in Pediatric Anesthesiology\nEarly rat
- e ends Sun 17 Jan 2027.\nhttps://paf.societyhq.com/2027/guide/\nAnaesthesi
- a Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#pa
- f-clinical-conference-2027
+ e ends Sun 17 Jan 2027. It was Sat 9 Jan 2027.\nhttps://paf.societyhq.com/
+ 2027/guide/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/a
+ naesthesia-meetings/#paf-clinical-conference-2027
 URL:https://paf.societyhq.com/2027/guide/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -329,9 +329,9 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:AUA 2027: abstracts close
 DESCRIPTION:AUA 2027 Annual Meeting (Association of University Anesthesiolo
- gists)\nAbstracts close Mon 4 Jan 2027.\nhttps://www.auahq.org/2027-annual
- -meeting\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
- sthesia-meetings/#aua-2027
+ gists)\nAbstracts close Mon 4 Jan 2027. It was Thu 17 Dec 2026.\nhttps://w
+ ww.auahq.org/2027-annual-meeting\nAnaesthesia Meetings Almanac: https://ga
+ neshsivasankara.com/anaesthesia-meetings/#aua-2027
 URL:https://www.auahq.org/2027-annual-meeting
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -504,9 +504,9 @@ DTEND;VALUE=DATE:20270225
 SUMMARY:Healthcare Improvement Forum Lisbon 2027: early rate ends
 DESCRIPTION:Healthcare Improvement Forum (formerly International Forum on Q
  uality and Safety in Healthcare)\, Lisbon 2027\nEarly rate ends Wed 24 Feb
-  2027.\nhttps://healthcareimprovementforum.bmj.com/lisbon/\nAnaesthesia Me
- etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#health
- care-improvement-forum-lisbon-2027
+  2027. It was Wed 16 Dec 2026.\nhttps://healthcareimprovementforum.bmj.com
+ /lisbon/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#healthcare-improvement-forum-lisbon-2027
 URL:https://healthcareimprovementforum.bmj.com/lisbon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1251,8 +1251,9 @@ DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:AAAC 2027: early rate ends
 DESCRIPTION:10th All Africa Anaesthesia Congress 2027\nEarly rate ends Wed 
- 31 Mar 2027.\nhttps://aaac2027.com/\nAnaesthesia Meetings Almanac: https:/
- /ganeshsivasankara.com/anaesthesia-meetings/#aaac-dar-es-salaam-2027
+ 31 Mar 2027. It was Mon 31 May 2027.\nhttps://aaac2027.com/\nAnaesthesia M
+ eetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aaac-
+ dar-es-salaam-2027
 URL:https://aaac2027.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
