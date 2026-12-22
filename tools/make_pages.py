@@ -68,12 +68,14 @@ def where(m): return ', '.join(x for x in (m.get('city'), m.get('country')) if x
 
 # ---------- what changed, in the app's words ----------
 ORDER = ['city', 'dates', 'venue', 'abstract_deadline', 'early_registration_deadline', 'last_day_to_register', 'dates_status']
-def changes(m, checked):
-    """The latest change to each detail, for 31 days before the last check. Fixed text, so it goes by the check and not by today."""
+def changes(m, asof):
+    """The latest change to each detail, for 31 days before the list was last checked, leaving out a deadline that has since passed.
+    Fixed text, so it goes by the last check and not by today."""
     last = {}
     for c in m.get('changes') or []:
         if c.get('what') in ORDER and (c['what'] not in last or c['on'] >= last[c['what']]['on']): last[c['what']] = c
-    return [last[k] for k in ORDER if k in last and (D(checked) - D(last[k]['on'])).days <= 31]
+    gone = lambda c: c['what'] in ('abstract_deadline', 'early_registration_deadline', 'last_day_to_register') and c.get('to') and c['to'] < asof
+    return [last[k] for k in ORDER if k in last and (D(asof) - D(last[k]['on'])).days <= 31 and not gone(last[k])]
 def change_words(m, c):
     day = lambda s: f'{WD[D(s).weekday()]} {D(s).day} {MONTHS[D(s).month - 1][:3]}'
     rng = lambda v: span(dict(zip(('start', 'end'), v.split('/')))).rsplit(' ', 1)[0]
@@ -172,7 +174,7 @@ def meeting_page(m, prev, nxt, ctx, v):
     tiles = ''.join(f'<span>{WD[d.weekday()]}<b>{d.day}</b></span>' for d in (a + dt.timedelta(i) for i in range((b - a).days + 1)))
     n = len(city); size = ' class="long"' if n > 13 else ' class="mid"' if n > 10 else ''
     art = f'<img src="../../places/{key}.svg" alt="Drawing of {E(city)}" width="402" height="172">' if key in pics else hills(m, city)
-    ch = changes(m, checked); by = lambda s: f'<time datetime="{s}" data-by>{long_date(s)}</time>'
+    ch = changes(m, max(checked, data['checked'], data.get('deadlines_checked') or '')); by = lambda s: f'<time datetime="{s}" data-by>{long_date(s)}</time>'
     note = lambda t, more='': '' if not t else f'<details><summary>{more}</summary><span class="note">{E(t)}</span></details>' if more and len(t) > 230 else f'<span class="note">{E(t)}</span>'
     link = lambda u, t: f'<a href="{E(u)}" rel="noopener">{E(t)}</a>'
     prog = {'published': 'Programme published', 'preliminary': 'Preliminary programme'}.get(m.get('programme_status'), 'Not yet published')
