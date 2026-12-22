@@ -17,6 +17,12 @@ KINDS = {'abstract_deadline': ('abstracts', 'abstracts close'), 'early_registrat
 WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
+def words_for(m, key):
+    """The deadline's wording: a note that starts with "Late-breaking" means the main call has closed."""
+    slug, words = KINDS[key]
+    if key == 'abstract_deadline' and re.match('late-breaking', m.get('abstract_note') or '', re.I): words = 'late-breaking abstracts close'
+    return slug, words
+
 def load(args):
     if args.from_json:
         return json.load(open(args.from_json, encoding='utf-8'))
@@ -68,14 +74,16 @@ def meeting_event(stamp, m):
     loc = ', '.join(x for x in [m.get('venue'), m.get('city'), m.get('country')] if x)
     bits = [m['name'], m['organiser']]
     if m.get('dates_status') == 'provisional': bits.append('Dates provisional: the organiser has not yet confirmed them.')
-    if m.get('abstract_deadline'): bits.append(f"Abstracts close {nice(m['abstract_deadline'])}.")
+    if m.get('abstract_deadline'):
+        words = words_for(m, 'abstract_deadline')[1]
+        bits.append(f"{words[0].upper()}{words[1:]} {nice(m['abstract_deadline'])}.")
     if m.get('early_registration_deadline'): bits.append(f"Early rate ends {nice(m['early_registration_deadline'])}.")
     if m.get('website'): bits.append(m['website'])
     bits.append(f"Anaesthesia Meetings Almanac: {PUB_URL}#{m['id']}")
     return vevent(stamp, m['id'], m['start'], plus(m['end'], 1), m['short'], '\n'.join(bits), loc, m.get('website'))
 
 def deadline_event(stamp, m, key):
-    slug, words = KINDS[key]
+    slug, words = words_for(m, key)
     day = m[key]
     desc = '\n'.join(x for x in [m['name'], f"{words[0].upper()}{words[1:]} {nice(day)}.", m.get('website'), f"Anaesthesia Meetings Almanac: {PUB_URL}#{m['id']}"] if x)
     alarms = [('-P7DT15H', f"{m['short']}: {words} in a week"), ('-PT15H', f"{m['short']}: {words} tomorrow")]
@@ -101,7 +109,8 @@ def main():
     for m in meetings:
         ev = meeting_event(stamp, m); all_meetings.append(ev)
         write(os.path.join(out, f"{m['id']}.ics"), vcalendar(m['short'], [ev])); n_files += 1
-        for key, (slug, words) in KINDS.items():
+        for key in KINDS:
+            slug, words = words_for(m, key)
             if m.get(key):
                 ev = deadline_event(stamp, m, key)
                 if date(m[key]) >= today: all_deadlines.append(ev)
