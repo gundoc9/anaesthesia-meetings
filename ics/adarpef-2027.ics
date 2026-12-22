@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ADARPEF 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:adarpef-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270606
+SUMMARY:ADARPEF 2027
+LOCATION:Strasbourg\, France
+DESCRIPTION:44ème Congrès Annuel de l'ADARPEF\nAssociation des Anesthési
+ stes Réanimateurs Pédiatriques d'Expression Française (ADARPEF)\nhttps:
+ //www.adarpef.com/agenda/44eme-congres-annuel-de-ladarpef/\nAnaesthesia Me
+ etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#adarpe
+ f-2027
+URL:https://www.adarpef.com/agenda/44eme-congres-annuel-de-ladarpef/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

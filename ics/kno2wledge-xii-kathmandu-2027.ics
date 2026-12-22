@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KnO2wledge XII Nepal
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:kno2wledge-xii-kathmandu-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:KnO2wledge XII Nepal
+LOCATION:Chhetrapati Party Palace\, Kathmandu\, Nepal
+DESCRIPTION:KnO2wledge XII with the 1st Nepal Mountain Medicine Conference 
+ (Xtreme Everest at 20)\nXtreme Everest\, Case Medicine and Dr Santosh Bani
+ ya\, with support from EBPOM\nhttps://ebpom.org/product/knowledge-xii/\nAn
+ aesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meet
+ ings/#kno2wledge-xii-kathmandu-2027
+URL:https://ebpom.org/product/knowledge-xii/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

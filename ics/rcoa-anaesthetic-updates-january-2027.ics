@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RCoA Anaesthetic Updates Jan 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rcoa-anaesthetic-updates-january-2027@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270129
+SUMMARY:RCoA Anaesthetic Updates Jan 2027
+LOCATION:Royal College of Anaesthetists\, Jubilee House\, London\, United K
+ ingdom
+DESCRIPTION:Anaesthetic Updates January 2027 (Royal College of Anaesthetist
+ s)\nRoyal College of Anaesthetists (RCoA)\nhttps://rcoa.ac.uk/events/anaes
+ thetic-updates-january-2027\nAnaesthesia Meetings Almanac: https://ganeshs
+ ivasankara.com/anaesthesia-meetings/#rcoa-anaesthetic-updates-january-2027
+URL:https://rcoa.ac.uk/events/anaesthetic-updates-january-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

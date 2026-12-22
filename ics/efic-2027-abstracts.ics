@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EFIC 2027: late-breaking abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:efic-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:EFIC 2027: late-breaking abstracts close
+DESCRIPTION:EFIC 2027: Pain in Europe XV\, 15th Congress of the European Pa
+ in Federation\nLate-breaking abstracts close Wed 20 Jan 2027.\nhttps://eur
+ opeanpainfederation.eu/efic2027/\nAnaesthesia Meetings Almanac: https://ga
+ neshsivasankara.com/anaesthesia-meetings/#efic-2027
+URL:https://europeanpainfederation.eu/efic2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFIC 2027: late-breaking abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EFIC 2027: late-breaking abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

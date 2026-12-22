@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBI EEG Bootcamp Erfurt
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-erfurt-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:SBI EEG Bootcamp Erfurt
+LOCATION:Erfurt\, Germany
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Erfurt\nSafe Brain Initiative (SBI)\; 
+ local contact Dr. Jano Martin\nhttps://safebraininitiative.com/eeg-bootcam
+ p\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#sbi-eeg-bootcamp-erfurt-2027
+URL:https://safebraininitiative.com/eeg-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

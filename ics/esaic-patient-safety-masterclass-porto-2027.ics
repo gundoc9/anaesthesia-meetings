@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:esaic-patient-safety-masterclass-porto-2027@anaesthesia-meetings.ganesh
  sivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 SUMMARY:ESAIC Patient Safety Masterclass 2027

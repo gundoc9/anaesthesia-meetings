@@ -9,15 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:samba-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270509
 SUMMARY:SAMBA 2027
 LOCATION:Hyatt Regency Savannah\, Savannah\, United States
 DESCRIPTION:SAMBA 2027 Annual Meeting\nSociety for Ambulatory Anesthesia (S
- AMBA)\nhttps://www.sambahq.org/events/samba-2027-annual-meeting\nAnaesthes
- ia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#s
- amba-2027
+ AMBA)\nAbstracts close Wed 17 Feb 2027.\nhttps://www.sambahq.org/events/sa
+ mba-2027-annual-meeting\nAnaesthesia Meetings Almanac: https://ganeshsivas
+ ankara.com/anaesthesia-meetings/#samba-2027
 URL:https://www.sambahq.org/events/samba-2027-annual-meeting
 TRANSP:TRANSPARENT
 END:VEVENT

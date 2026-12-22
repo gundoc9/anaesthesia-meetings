@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBI EEG Bootcamp Minneapolis
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-minneapolis-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:SBI EEG Bootcamp Minneapolis
+LOCATION:Minneapolis\, United States
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Minneapolis\nSafe Brain Initiative (SB
+ I)\; local contact Prof. Vanessa Moll\nhttps://safebraininitiative.com/eeg
+ -bootcamp\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/ana
+ esthesia-meetings/#sbi-eeg-bootcamp-minneapolis-2027
+URL:https://safebraininitiative.com/eeg-bootcamp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AORA Global Summit 2027: abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aora-global-summit-2027-abstracts@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:AORA Global Summit 2027: abstracts close
+DESCRIPTION:AORA Global Summit 2027 (17th National Conference of the Academ
+ y of Regional Anaesthesia of India)\nAbstracts close Sun 28 Feb 2027.\nhtt
+ ps://aoraglobal2027mumbai.com/\nAnaesthesia Meetings Almanac: https://gane
+ shsivasankara.com/anaesthesia-meetings/#aora-global-summit-2027
+URL:https://aoraglobal2027mumbai.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AORA Global Summit 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AORA Global Summit 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

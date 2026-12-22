@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:nwas-topics-caribbean-cruise-2027@anaesthesia-meetings.ganeshsivasankar
  a.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270321
 SUMMARY:NWAS Topics in Anesthesia Caribbean Cruise 2027

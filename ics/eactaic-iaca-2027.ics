@@ -9,18 +9,18 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:eactaic-iaca-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:EACTAIC 2027
-LOCATION:Palazzo dei Congressi\, Rome\, Italy
+LOCATION:Milan\, Italy
 DESCRIPTION:42nd EACTAIC Annual Congress & 2nd IACA Congress (joint meeting
- )\, Rome 2027\nEuropean Association of Cardiothoracic Anaesthesiology and 
- Intensive Care (EACTAIC)\, jointly with IACA (2nd IACA Congress)\nDates pr
- ovisional: the organiser has not yet confirmed them.\nhttps://www.eactaic.
- org/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthe
- sia-meetings/#eactaic-iaca-2027
-URL:https://www.eactaic.org/
+ )\, Milan 2027\nEuropean Association of Cardiothoracic Anaesthesiology and
+  Intensive Care (EACTAIC)\, jointly with IACA (2nd IACA Congress)\nEarly r
+ ate ends Wed 31 Mar 2027.\nhttps://eactaic.org/annual-congress-2027/\nAnae
+ sthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetin
+ gs/#eactaic-iaca-2027
+URL:https://eactaic.org/annual-congress-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

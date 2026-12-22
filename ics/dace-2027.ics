@@ -9,16 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dace-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:DACE 2027
 LOCATION:Dubai\, United Arab Emirates
 DESCRIPTION:Dubai Anesthesia Conference & Exhibition (DACE) 2027\nINDEX Con
  ferences & Exhibitions Org. LLC (commercial organiser\; the 2026 edition r
- an with PAFSA support)\nDates provisional: the organiser has not yet confi
- rmed them.\nhttps://dubaianaesthesia.com/\nAnaesthesia Meetings Almanac: h
- ttps://ganeshsivasankara.com/anaesthesia-meetings/#dace-2027
+ an with PAFSA support)\nhttps://dubaianaesthesia.com/\nAnaesthesia Meeting
+ s Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#dace-2027
 URL:https://dubaianaesthesia.com/
 TRANSP:TRANSPARENT
 END:VEVENT

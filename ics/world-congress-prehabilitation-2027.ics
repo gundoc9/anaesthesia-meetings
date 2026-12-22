@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:World Prehabilitation Congress 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-congress-prehabilitation-2027@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY:World Prehabilitation Congress 2027
+LOCATION:Grand Hotel Mediterraneo\, Florence\, Italy
+DESCRIPTION:2027 World Congress of Prehabilitation and Perioperative Medici
+ ne\nWorld Congress of Prehabilitation and Perioperative Medicine\; organis
+ ing secretariat Start Promotion Srl\, Milan\nAbstracts close Thu 21 Jan 20
+ 27.\nEarly rate ends Mon 30 Nov 2026.\nhttps://worldprehabcongress2027.com
+ /home/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaest
+ hesia-meetings/#world-congress-prehabilitation-2027
+URL:https://worldprehabcongress2027.com/home/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

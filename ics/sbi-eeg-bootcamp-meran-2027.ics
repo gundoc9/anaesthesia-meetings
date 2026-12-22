@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBI EEG Bootcamp Meran
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sbi-eeg-bootcamp-meran-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:SBI EEG Bootcamp Meran
+LOCATION:Meran\, Italy
+DESCRIPTION:SBI EEG Bootcamp BASIC\, Meran\nSafe Brain Initiative (SBI)\; l
+ ocal contact PD Matthias Bock\nhttps://www.organizing.it/event/sbi-eeg-boo
+ tcamp-basic/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/
+ anaesthesia-meetings/#sbi-eeg-bootcamp-meran-2027
+URL:https://www.organizing.it/event/sbi-eeg-bootcamp-basic/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

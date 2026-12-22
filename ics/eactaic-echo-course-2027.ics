@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EACTAIC ECHO Course 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eactaic-echo-course-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270623
+SUMMARY:EACTAIC ECHO Course 2027
+LOCATION:Charité\, University Medical Center Berlin\, Berlin\, Germany
+DESCRIPTION:EACTAIC ECHO Course 2027\nEuropean Association of Cardiothoraci
+ c Anaesthesiology and Intensive Care (EACTAIC)\; local organising chair Sa
+ scha Treskatsch\nEarly rate ends Thu 15 Apr 2027.\nhttps://eactaic.org/ech
+ o-course-2027/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.co
+ m/anaesthesia-meetings/#eactaic-echo-course-2027
+URL:https://eactaic.org/echo-course-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

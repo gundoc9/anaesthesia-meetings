@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SIVA ASM 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:siva-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:SIVA ASM 2027
+LOCATION:Europa Hotel Belfast\, Belfast\, United Kingdom
+DESCRIPTION:SIVA Annual Scientific Meeting 2027 (Society for Intravenous An
+ aesthesia)\nSociety for Intravenous Anaesthesia (SIVA)\nhttps://www.siva.a
+ c.uk/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesth
+ esia-meetings/#siva-asm-2027
+URL:https://www.siva.ac.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

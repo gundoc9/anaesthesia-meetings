@@ -9,12 +9,12 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sci-sedar-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:SCI-SEDAR 2027: abstracts close
 DESCRIPTION:XI Reunión Nacional de la Sección de Cuidados Intensivos de l
- a SEDAR (SCI-SEDAR 2027)\nAbstracts close Mon 18 Jan 2027.\nhttps://scised
+ a SEDAR (SCI-SEDAR 2027)\nAbstracts close Fri 15 Jan 2027.\nhttps://scised
  ar2027.com/presentacion\nAnaesthesia Meetings Almanac: https://ganeshsivas
  ankara.com/anaesthesia-meetings/#sci-sedar-2027
 URL:https://scisedar2027.com/presentacion

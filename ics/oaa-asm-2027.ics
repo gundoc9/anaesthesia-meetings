@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OAA ASM 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:oaa-asm-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:OAA ASM 2027
+LOCATION:Edinburgh International Conference Centre (EICC)\, Edinburgh\, Uni
+ ted Kingdom
+DESCRIPTION:Obstetric Anaesthesia Annual Scientific Meeting 2027 (OAA)\nObs
+ tetric Anaesthetists' Association (OAA)\nhttps://www.oaa-anaes.ac.uk/\nAna
+ esthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeti
+ ngs/#oaa-asm-2027
+URL:https://www.oaa-anaes.ac.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RCoA Cardiac Disease Symposium 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:rcoa-cardiac-disease-anaesthesia-symposium-2027@anaesthesia-meetings.ga
+ neshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:RCoA Cardiac Disease Symposium 2027
+LOCATION:Royal College of Anaesthetists\, Jubilee House\, London\, United K
+ ingdom
+DESCRIPTION:Cardiac Disease and Anaesthesia Symposium 2027 (Royal College o
+ f Anaesthetists)\nRoyal College of Anaesthetists (RCoA)\nhttps://rcoa.ac.u
+ k/events/cardiac-disease-anaesthesia-symposium-2027\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#rcoa-cardiac-
+ disease-anaesthesia-symposium-2027
+URL:https://rcoa.ac.uk/events/cardiac-disease-anaesthesia-symposium-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

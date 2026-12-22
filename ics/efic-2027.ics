@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EFIC 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:efic-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:EFIC 2027
+LOCATION:Scottish Event Campus (SEC)\, Glasgow\, United Kingdom
+DESCRIPTION:EFIC 2027: Pain in Europe XV\, 15th Congress of the European Pa
+ in Federation\nEuropean Pain Federation EFIC\nLate-breaking abstracts clos
+ e Wed 20 Jan 2027.\nEarly rate ends Mon 14 Dec 2026.\nhttps://europeanpain
+ federation.eu/efic2027/\nAnaesthesia Meetings Almanac: https://ganeshsivas
+ ankara.com/anaesthesia-meetings/#efic-2027
+URL:https://europeanpainfederation.eu/efic2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

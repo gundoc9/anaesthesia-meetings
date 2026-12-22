@@ -4,30 +4,30 @@ PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
  ara.com//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SCA 2027: abstracts close
+X-WR-CALNAME:SCA 2027: late-breaking abstracts close
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sca-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:SCA 2027: abstracts close
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:SCA 2027: late-breaking abstracts close
 DESCRIPTION:Society of Cardiovascular Anesthesiologists 49th Annual Meeting
-  and Workshops (SCA 2027)\nAbstracts close Tue 1 Dec 2026.\nhttps://scahq.
- org/upcoming-event/sca-annual-meeting-and-workshops-2027/\nAnaesthesia Mee
- tings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#sca-202
- 7
+  and Workshops (SCA 2027)\nLate-breaking abstracts close Fri 29 Jan 2027.\
+ nhttps://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/\n
+ Anaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-me
+ etings/#sca-2027
 URL:https://scahq.org/upcoming-event/sca-annual-meeting-and-workshops-2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:SCA 2027: abstracts close in a week
+DESCRIPTION:SCA 2027: late-breaking abstracts close in a week
 TRIGGER:-P7DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:SCA 2027: abstracts close tomorrow
+DESCRIPTION:SCA 2027: late-breaking abstracts close tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

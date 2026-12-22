@@ -9,14 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cas-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 SUMMARY:CAS 2027
 LOCATION:RBC Convention Centre Winnipeg\, Winnipeg\, Canada
 DESCRIPTION:2027 CAS Annual Meeting\nCanadian Anesthesiologists' Society (C
- AS)\nhttps://www.cas.ca/annual-meeting\nAnaesthesia Meetings Almanac: http
- s://ganeshsivasankara.com/anaesthesia-meetings/#cas-2027
+ AS)\nAbstracts close Mon 18 Jan 2027.\nhttps://www.cas.ca/annual-meeting\n
+ Anaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-me
+ etings/#cas-2027
 URL:https://www.cas.ca/annual-meeting
 TRANSP:TRANSPARENT
 END:VEVENT

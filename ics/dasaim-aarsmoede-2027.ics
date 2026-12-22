@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DASAIM Årsmøde 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dasaim-aarsmoede-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271121
+SUMMARY:DASAIM Årsmøde 2027
+LOCATION:Scandic Copenhagen\, Copenhagen\, Denmark
+DESCRIPTION:DASAIM Årsmøde 2027 (Danish Society of Anaesthesiology and In
+ tensive Care Medicine annual meeting)\nDansk Selskab for Anæstesiologi og
+  Intensiv Medicin (DASAIM)\nhttps://dasaim.dk/aarsmoeder/\nAnaesthesia Mee
+ tings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#dasaim-
+ aarsmoede-2027
+URL:https://dasaim.dk/aarsmoeder/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

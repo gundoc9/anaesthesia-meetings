@@ -9,14 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ebpom-world-congress-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270706
-DTEND;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270708
 SUMMARY:EBPOM World Congress 2027
+LOCATION:The British Library\, Knowledge Centre\, London\, United Kingdom
 DESCRIPTION:EBPOM World Congress 2027\nEvidence Based Perioperative Medicin
- e (EBPOM)\nhttps://www.ebpom.org/\nAnaesthesia Meetings Almanac: https://g
- aneshsivasankara.com/anaesthesia-meetings/#ebpom-world-congress-2027
-URL:https://www.ebpom.org/
+ e (EBPOM)\nEarly rate ends Sun 31 Jan 2027.\nhttps://ebpom.org/product/ebp
+ om-world-congress-2027/\nAnaesthesia Meetings Almanac: https://ganeshsivas
+ ankara.com/anaesthesia-meetings/#ebpom-world-congress-2027
+URL:https://ebpom.org/product/ebpom-world-congress-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

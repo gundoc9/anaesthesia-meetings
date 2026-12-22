@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:World Prehabilitation Congress 2027: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:world-congress-prehabilitation-2027-early-rate@anaesthesia-meetings.gan
+ eshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:World Prehabilitation Congress 2027: early rate ends
+DESCRIPTION:2027 World Congress of Prehabilitation and Perioperative Medici
+ ne\nEarly rate ends Mon 30 Nov 2026.\nhttps://worldprehabcongress2027.com/
+ home/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesth
+ esia-meetings/#world-congress-prehabilitation-2027
+URL:https://worldprehabcongress2027.com/home/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:World Prehabilitation Congress 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:World Prehabilitation Congress 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

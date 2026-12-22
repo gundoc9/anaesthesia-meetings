@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Healthcare Improvement Forum Sydney 2027: abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:healthcare-improvement-forum-sydney-2027-abstracts@anaesthesia-meetings
+ .ganeshsivasankara.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Healthcare Improvement Forum Sydney 2027: abstracts close
+DESCRIPTION:Healthcare Improvement Forum Sydney 2027 (formerly the Internat
+ ional Forum on Quality and Safety in Healthcare\, Asia-Pacific edition)\nA
+ bstracts close Mon 15 Feb 2027.\nhttps://healthcareimprovementforum.bmj.co
+ m/sydney/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/ana
+ esthesia-meetings/#healthcare-improvement-forum-sydney-2027
+URL:https://healthcareimprovementforum.bmj.com/sydney/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Healthcare Improvement Forum Sydney 2027: abstracts close in a 
+ week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Healthcare Improvement Forum Sydney 2027: abstracts close tomor
+ row
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

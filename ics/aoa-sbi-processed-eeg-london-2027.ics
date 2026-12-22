@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBI EEG Bootcamp London
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-sbi-processed-eeg-london-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:SBI EEG Bootcamp London
+LOCATION:Association of Anaesthetists\, 21 Portland Place\, London\, United
+  Kingdom
+DESCRIPTION:Processed EEG (pEEG) for anaesthetists 2027 (SBI EEG Bootcamp B
+ ASIC\, London)\nAssociation of Anaesthetists\, with the Safe Brain Initiat
+ ive (SBI)\nhttps://anaesthetists.org/Home/Education-events/Events/Event-De
+ tails/eventDateId/1097\nAnaesthesia Meetings Almanac: https://ganeshsivasa
+ nkara.com/anaesthesia-meetings/#aoa-sbi-processed-eeg-london-2027
+URL:https://anaesthetists.org/Home/Education-events/Events/Event-Details/ev
+ entDateId/1097
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

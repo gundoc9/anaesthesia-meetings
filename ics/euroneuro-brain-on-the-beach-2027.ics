@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EuroNeuro 2027 (Brain on the Beach)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:euroneuro-brain-on-the-beach-2027@anaesthesia-meetings.ganeshsivasankar
+ a.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:EuroNeuro 2027 (Brain on the Beach)
+LOCATION:Ibiza\, Spain
+DESCRIPTION:Brain on the Beach 2027: neurocritical care and neuroanaesthesi
+ a\, with EuroNeuro\nISICEM asbl\, Brussels\, with EuroNeuro\; chairman Fab
+ io Silvio Taccone\nDates provisional: the organiser has not yet confirmed 
+ them.\nhttps://www.euroneuro.eu/Homepage.asp\nAnaesthesia Meetings Almanac
+ : https://ganeshsivasankara.com/anaesthesia-meetings/#euroneuro-brain-on-t
+ he-beach-2027
+URL:https://www.euroneuro.eu/Homepage.asp
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
