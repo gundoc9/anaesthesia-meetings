@@ -98,7 +98,7 @@ def main():
     args = ap.parse_args()
     d = load(args)
     meetings = d['meetings']
-    stamp = ymd(d['checked']) + 'T000000Z'
+    stamp = ymd(max(d['checked'], d.get('deadlines_checked') or '')) + 'T000000Z'
     today = date(args.today)
     out = os.path.join(args.docs, 'ics')
     os.makedirs(out, exist_ok=True)
