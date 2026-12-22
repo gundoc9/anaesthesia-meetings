@@ -473,7 +473,7 @@ details[open] summary::before{transform:rotate(45deg)}
     </section>
   </div>
 
-  <footer class="foot gutter" id="foot"></footer>
+  <footer class="foot gutter" id="foot"><p><a href="https://ganeshsivasankara.com/anaesthesia-meetings/all/">All meetings as a plain list</a>, each with a page of its own.</p></footer>
 </div>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="pickerTitle">
@@ -756,7 +756,7 @@ function gcalDeadline(m, dateStr, kind){
   const d = pd(dateStr); const dates = `${iso(d).replace(/-/g,'')}/${iso(addDays(d,1)).replace(/-/g,'')}`;
   return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`${m.short}: ${kind}`)}&dates=${dates}&details=${encodeURIComponent((m.website||'')+'\n'+(m.name||''))}`;
 }
-function shareLink(m){ return `${PAGE_URL}#${m.id}`; }
+function shareLink(m){ return `${ICS_HTTPS}m/${m.id}/`; }
 // Official entry-requirement pages by destination country (checked by the monthly review)
 const ENTRY = {
   'United Kingdom':[['Check if you need a UK visa (gov.uk)','https://www.gov.uk/check-uk-visa'],['UK Electronic Travel Authorisation (ETA)','https://www.gov.uk/eta']],
@@ -1088,6 +1088,8 @@ function yearHTML(){
 const ICS_HTTPS = 'https://ganeshsivasankara.com/anaesthesia-meetings/';
 const ICS_WEBCAL = 'webcal://ganeshsivasankara.com/anaesthesia-meetings/';
 const EMBEDDED = window.parent !== window;
+// A phone or tablet shares through its own share sheet; elsewhere, and inside Claude, the link is copied.
+const CAN_SHARE = !EMBEDDED && !!navigator.share && window.matchMedia('(pointer:coarse)').matches;
 function icsMeeting(m){ return `${ICS_HTTPS}ics/${m.id}.ics`; }
 function icsDeadline(m, key){ return `${ICS_HTTPS}ics/${m.id}-${key==='abs'?'abstracts':'early-rate'}.ics`; }
 function icsEsc(s){ return String(s==null?'':s).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,'); }
@@ -1563,7 +1565,7 @@ function detailHTML(m){
         ${m.website?`<a class="btn primary" href="${esc(m.website)}" target="_blank" rel="noopener">Official site <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>`:''}
         <a class="btn quiet" href="${icsMeeting(m)}" target="_blank" rel="noopener" title="Calendar file for Apple Calendar, Outlook or Google Calendar">Add to calendar</a>
         <a class="btn quiet" href="${gcalLink(m)}" target="_blank" rel="noopener">Google Calendar</a>
-        <button class="btn quiet" data-copy="${esc(shareLink(m))}">Copy link</button>
+        <button class="btn quiet" ${CAN_SHARE ? `data-share="${esc(m.id)}"` : `data-copy="${esc(shareLink(m))}"`}>${CAN_SHARE ? 'Share' : 'Copy link'}</button>
       </div>
       ${trustLine(m, `<a href="https://ganeshsivasankara.com/contact.html" target="_blank" rel="noopener">Report a correction ↗</a>` + saveBtn(m)).replace('class="trust"','class="trust d-trust"')}
     </div>`;
@@ -1682,6 +1684,7 @@ function copyText(text, fallbackBoxId){
   const fail = () => { if (fallbackBoxId && $(fallbackBoxId)){ $(fallbackBoxId).focus(); $(fallbackBoxId).select(); toast('Select the text and copy it'); } else toast('Copy did not work here'); };
   try{ navigator.clipboard.writeText(text).then(done, fail); }catch(e){ fail(); }
 }
+function shareMeeting(id){ const m = MEETINGS.find(x => x.id===id), url = shareLink(m); navigator.share({title: m.short, url}).catch(e => { if (e.name!=='AbortError') copyText(url, null); }); }
 
 // ---------- picker ----------
 const HUBS = new Set(['LHR','JFK','EWR','CDG','FRA','AMS','DXB','RUH','JED','SIN','HKG','HND','NRT','ICN','SYD','MEL','YYZ','YVR','LAX','ORD','MAD','BCN','FCO','MXP','MUC','ZRH','IST','DOH','AUH','DEL','BOM','JNB','CPT','GRU','MEX','EZE','SCL','BOG','LIM','CAI','ATL','DFW','MIA','SFO','BOS','SEA','IAD','DEN','PEK','PVG','CAN','BKK','KUL','MNL','CGK','TPE','AKL','DUB','BHD','MAN','EDI','BRU','VIE','CPH','ARN','OSL','HEL','LIS','ATH','WAW','PRG','BUD','TLV','AMM','KWI','BAH','MCT','DMM']);
@@ -1732,6 +1735,7 @@ document.addEventListener('click', ev => {
   if (t.id==='copyList'){ state.copyOpen = true; renderList(); copyText(shortlistText(), 'copyBox'); return; }
   if (t.id==='icsList'){ if (!state.saved.size){ toast('Nothing saved yet'); return; } downloadText(shortlistIcs(), 'my-anaesthesia-meetings.ics', 'text/calendar;charset=utf-8'); return; }
   if (t.dataset.copy){ copyText(t.dataset.copy, null); return; }
+  if (t.dataset.share){ shareMeeting(t.dataset.share); return; }
   if (t.matches('.row') || t.matches('.dl') || t.matches('.golink')){ state.trail = []; select(t.dataset.id); return; }
   if (t.id==='back' || t.id==='trailBack'){ if (state.trail.length){ const p = state.trail.pop(); select(p.id); scrollerEl().scrollTop = p.top; } else closeDetail(); return; }
   if (t.id==='baseBtn' || t.id==='baseLink' || t.id==='changeBase'){ openPicker(); return; }
@@ -1782,7 +1786,7 @@ $('foot').innerHTML = `<h4>About this page</h4>
   <p><b>${MEETINGS.length} meetings</b> from ${MON[pd(DATA.window[0]).getUTCMonth()]} ${pd(DATA.window[0]).getUTCFullYear()} to ${MON[pd(DATA.window[1]).getUTCMonth()]} ${pd(DATA.window[1]).getUTCFullYear()}, each read from its own official pages and last checked on ${fmtD(pd(DATA.checked))} ${pd(DATA.checked).getUTCFullYear()}; it is reviewed in full at the start of every month, and the deadlines coming up are checked again every Sunday. Anything that has moved in the last month is marked Changed, with what it was before. Deadlines move and dates get confirmed late, so open the source before you book. On a meeting's page, a green check means the organiser's page states the dates; amber means they are provisional.</p>
   <p><b>Congress or course:</b> the organiser's own name for the event decides. Anything called a course, workshop, bootcamp, masterclass, seminar or update is listed as a course; congresses, conferences, scientific meetings and symposia as congresses. Trainee rates are quoted as published, in the organiser's words.</p>
   <p><b>Calendar:</b> "Add to calendar" and "Add a reminder" open a small calendar file that Apple Calendar, Outlook and Google Calendar accept; reminders fire a week before and the day before a deadline. The two subscriptions below update themselves as the list is reviewed.</p>
-  <div class="btns"><a class="btn quiet" href="${ICS_WEBCAL}anaesthesia-meetings.ics">Subscribe: all meetings</a><a class="btn quiet" href="${ICS_WEBCAL}anaesthesia-meetings-deadlines.ics">Subscribe: all deadlines</a><a class="btn quiet" href="${ICS_HTTPS}anaesthesia-meetings.ics">Meetings .ics</a></div>
+  <div class="btns"><a class="btn quiet" href="${ICS_WEBCAL}anaesthesia-meetings.ics">Subscribe: all meetings</a><a class="btn quiet" href="${ICS_WEBCAL}anaesthesia-meetings-deadlines.ics">Subscribe: all deadlines</a><a class="btn quiet" href="${ICS_HTTPS}anaesthesia-meetings.ics">Meetings .ics</a><a class="btn quiet" href="${ICS_HTTPS}all/">All meetings as a plain list</a></div>
   <p>Flight times are great-circle estimates for a nonstop flight. From ${esc(listWords(Object.keys(NONSTOP).map(c => AIR.has(c) ? AIR.get(c).city : c)))}, "nonstop" and "+ a stop" follow the airline and airport route lists read in October 2026, and schedules change; from other bases the time alone is shown. Fares, hotels and restaurants open live on the linked sites. Ramadan and Eid dates depend on moon sighting. Your settings and saved meetings stay in this browser and go nowhere else.</p>
   <p id="offline"></p>
   <p>Compiled by Dr Ganesh Sivasankara · MD · FRCA · FCARCSI · Consultant Anaesthetist, King Faisal Specialist Hospital and Research Centre, Riyadh. Independent, with no sponsorship or industry links. Corrections and additions: <a href="https://ganeshsivasankara.com/contact.html" target="_blank" rel="noopener">write to me</a>.</p>`;

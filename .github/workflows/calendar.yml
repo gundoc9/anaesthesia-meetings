@@ -1,11 +1,15 @@
-# Regenerates the calendar files and the offline cache stamp whenever the page changes.
-# Upload a new index.html and this workflow writes ics/*.ics, the two subscription files and sw.js.
+# Regenerates everything that follows from the page whenever the page changes.
+# Upload a new index.html and this workflow writes the calendar files (ics/*.ics and the two subscriptions), the offline stamp in sw.js,
+# a page and a link picture for every meeting (m/<id>/), the plain list (all/) and sitemap.xml.
 name: Calendar files
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'tools/make_ics.py']
+    paths: ['index.html', 'places/**', 'tools/make_ics.py', 'tools/make_pages.py']
   workflow_dispatch:
+concurrency:
+  group: almanac
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -17,10 +21,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 tools/make_ics.py --from-html index.html --docs .
-      - name: Commit the calendar files
+      - name: Playwright, which draws the link pictures with the Chrome already on the runner
+        run: pip install playwright || true
+      - run: python3 tools/make_pages.py
+      - name: Commit the calendar files and the meeting pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ics anaesthesia-meetings.ics anaesthesia-meetings-deadlines.ics sw.js
-          git diff --cached --quiet || git commit -m "Calendar files and offline cache stamp"
+          git add ics anaesthesia-meetings.ics anaesthesia-meetings-deadlines.ics sw.js m all sitemap.xml
+          git diff --cached --quiet || git commit -m "Calendar files, meeting pages and offline cache stamp"
           git push
