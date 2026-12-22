@@ -85,7 +85,8 @@ def meeting_event(stamp, m):
 def deadline_event(stamp, m, key):
     slug, words = words_for(m, key)
     day = m[key]
-    desc = '\n'.join(x for x in [m['name'], f"{words[0].upper()}{words[1:]} {nice(day)}.", m.get('website'), f"Anaesthesia Meetings Almanac: {PUB_URL}#{m['id']}"] if x)
+    was = [c['from'] for c in m.get('changes') or [] if c.get('what') == key and c.get('to') == day and c.get('from') and not words.startswith('late')]
+    desc = '\n'.join(x for x in [m['name'], f"{words[0].upper()}{words[1:]} {nice(day)}." + (f" It was {nice(was[-1])}." if was else ''), m.get('website'), f"Anaesthesia Meetings Almanac: {PUB_URL}#{m['id']}"] if x)
     alarms = [('-P7DT15H', f"{m['short']}: {words} in a week"), ('-PT15H', f"{m['short']}: {words} tomorrow")]
     return vevent(stamp, f"{m['id']}-{slug}", day, plus(day, 1), f"{m['short']}: {words}", desc, None, m.get('website'), alarms)
 
