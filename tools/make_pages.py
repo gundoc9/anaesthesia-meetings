@@ -103,7 +103,7 @@ MEET_CSS = """
 .pic{position:relative;margin:0 calc(-1*max(18px,env(safe-area-inset-right,0px))) 0 calc(-1*max(18px,env(safe-area-inset-left,0px)));aspect-ratio:402/172;overflow:hidden;background:linear-gradient(#CBE2F0,#F3F1E3)}
 .pic img,.pic svg{display:block;width:100%;height:100%;object-fit:cover}
 .pic span{position:absolute;left:max(18px,env(safe-area-inset-left,0px));top:12px;font-size:31px;line-height:1;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}.pic .mid{font-size:26px;top:14px}.pic .long{font-size:21px;top:16px;letter-spacing:.04em}
-.kick{font-size:15px;font-weight:500;color:var(--ink-2);margin:16px 0 6px}
+.kick{font-size:15px;font-weight:500;color:var(--ink-2);margin:16px 0 6px}.nb{white-space:nowrap}
 h1{font-size:clamp(29px,8vw,40px);line-height:1.08;font-weight:800;color:var(--coral);text-wrap:balance}
 .full{font-size:18px;line-height:1.35;margin-top:8px}.org{color:var(--ink-2);font-size:15.5px;margin-top:4px}
 .when{font-size:clamp(24px,6.6vw,30px);font-weight:700;line-height:1.15;margin-top:18px}
@@ -178,7 +178,7 @@ def meeting_page(m, prev, nxt, ctx, v):
     prog = {'published': 'Programme published', 'preliminary': 'Preliminary programme'}.get(m.get('programme_status'), 'Not yet published')
     o = head(title, desc, url, img, f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<" + chr(92) + "/")}</script>\n<style>{CSS % {"up": "../../"}}{MEET_CSS}</style>\n</head>\n<body>\n', 'article')
     o += top('../../') + f'\n<main class="w"><div class="two">\n<article class="one">\n<div class="pic">{art}<span{size}>{E(city)}</span></div>\n'
-    o += f'<p class="kick">{E(" · ".join(spec[s] for s in m["specialty"] if s in spec))} · {"Course" if m.get("kind") == "course" else "Congress"} · {flag(code)} {E(m.get("country") or m["region"])}</p>\n<h1>{E(m["short"])}</h1>\n'
+    o += f'<p class="kick">{E(" · ".join(spec[s] for s in m["specialty"] if s in spec))} · {"Course" if m.get("kind") == "course" else "Congress"} · <span class="nb">{flag(code)} {E(m.get("country") or m["region"])}</span></p>\n<h1>{E(m["short"])}</h1>\n'
     if m['name'] != m['short']: o += f'<p class="full">{E(m["name"])}</p>\n'
     o += f'<p class="org">{E(m["organiser"])}</p>\n<p class="when">{span(m)}</p>\n<div class="days" aria-hidden="true">{tiles}</div>\n'
     if m.get('dates_status') == 'provisional': o += '<p class="lead">Dates provisional: the organiser has not yet confirmed them.</p>\n'
