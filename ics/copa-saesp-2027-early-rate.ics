@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:copa-saesp-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
 SUMMARY:COPA 2027: early rate ends
 DESCRIPTION:COPA SAESP 2027 - Congresso Paulista de Anestesiologia 2027\nEa
- rly rate ends Sun 29 Nov 2026.\nhttps://saesp.org.br/copa/\nAnaesthesia Me
- etings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#copa-s
- aesp-2027
+ rly rate ends Fri 12 Feb 2027. It was Sun 29 Nov 2026.\nhttps://saesp.org.
+ br/copa/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anae
+ sthesia-meetings/#copa-saesp-2027
 URL:https://saesp.org.br/copa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

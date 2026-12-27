@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:rcoa-anaesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
  .com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Anaesthesia 2027 (RCoA): early rate ends

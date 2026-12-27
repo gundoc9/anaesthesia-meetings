@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:isqua-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270923
 SUMMARY:ISQua 2027
 LOCATION:Vancouver Convention Centre\, Vancouver\, Canada
 DESCRIPTION:ISQua's 43rd International Conference 2027\nInternational Socie
  ty for Quality in Health Care (ISQua)\, with Health Quality BC\nAbstracts 
- close Mon 25 Jan 2027.\nhttps://isqua.org/conference/vancouver-2027/\nAnae
- sthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetin
- gs/#isqua-2027
+ close Mon 25 Jan 2027.\nEarly rate ends Tue 27 Apr 2027.\nhttps://isqua.or
+ g/conference/vancouver-2027/\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#isqua-2027
 URL:https://isqua.org/conference/vancouver-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
