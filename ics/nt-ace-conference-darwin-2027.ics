@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NT ACE Conference 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nt-ace-conference-darwin-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270627
+SUMMARY:NT ACE Conference 2027
+LOCATION:Oaks Darwin Elan Hotel\, Darwin\, Australia
+DESCRIPTION:2027 NT ACE Conference (Northern Territory Anaesthesia Continui
+ ng Education Conference)\nAnaesthesia Continuing Education (ACE\; ANZCA\, 
+ ASA and NZSA) with the Darwin Department of Anaesthesia\nhttps://www.anzca
+ .edu.au/events-and-courses/nt-ace-conference\nAnaesthesia Meetings Almanac
+ : https://ganeshsivasankara.com/anaesthesia-meetings/#nt-ace-conference-da
+ rwin-2027
+URL:https://www.anzca.edu.au/events-and-courses/nt-ace-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

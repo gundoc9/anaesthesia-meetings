@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OAA ASM 2027: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:oaa-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:OAA ASM 2027: early rate ends
+DESCRIPTION:Obstetric Anaesthesia Annual Scientific Meeting 2027 (OAA)\nEar
+ ly rate ends Thu 1 Apr 2027.\nhttps://www.oaa-anaes.ac.uk/events/obstetric
+ -anaesthesia-annual-scientific-meeting-2027-1\nAnaesthesia Meetings Almana
+ c: https://ganeshsivasankara.com/anaesthesia-meetings/#oaa-asm-2027
+URL:https://www.oaa-anaes.ac.uk/events/obstetric-anaesthesia-annual-scienti
+ fic-meeting-2027-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APA 2027 (Oxford): abstracts close
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:apa-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:APA 2027 (Oxford): abstracts close
+DESCRIPTION:Joint APAGBI and CPAS Meeting 2027 (APAGBI Annual Scientific Me
+ eting 2027\, Oxford)\nAbstracts close Sun 7 Mar 2027.\nhttps://www.apagbi.
+ org.uk/apagbi-annual-scientific-meeting/overview\nAnaesthesia Meetings Alm
+ anac: https://ganeshsivasankara.com/anaesthesia-meetings/#apa-asm-2027
+URL:https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APA 2027 (Oxford): abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APA 2027 (Oxford): abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Auckland 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-conference-auckland-2027@anaesthesia-meeting
+ s.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:NYSORA Auckland 2027
+LOCATION:Auckland\, New Zealand
+DESCRIPTION:Regional Anesthesia Conference Auckland 2027 (NYSORA)\nNew York
+  School of Regional Anesthesia (NYSORA)\nhttps://nysora.com/event/conferen
+ ces/regional-anesthesia-conference-auckland-new-zealand-2027/\nAnaesthesia
+  Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nys
+ ora-regional-anesthesia-conference-auckland-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-conference-auc
+ kland-new-zealand-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

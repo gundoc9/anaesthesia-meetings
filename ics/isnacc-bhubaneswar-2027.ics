@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ISNACC 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:isnacc-bhubaneswar-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:ISNACC 2027
+LOCATION:Bhubaneswar\, India
+DESCRIPTION:ISNACC 2027: The 28th Annual Conference of the Indian Society o
+ f Neuroanaesthesiology and Critical Care\nIndian Society of Neuroanaesthes
+ iology and Critical Care (ISNACC)\nhttps://www.isnacc2027.com\nAnaesthesia
+  Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#isn
+ acc-bhubaneswar-2027
+URL:https://www.isnacc2027.com
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

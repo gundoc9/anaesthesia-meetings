@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SEA Workshop on Teaching 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sea-workshop-on-teaching-2027@anaesthesia-meetings.ganeshsivasankara.co
+ m
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270203
+SUMMARY:SEA Workshop on Teaching 2027
+LOCATION:The Alfond Inn\, Winter Park\, Florida\, United States
+DESCRIPTION:Society for Education in Anesthesia 2027 Workshop on Teaching\n
+ Society for Education in Anesthesia (SEA)\nhttps://sea.memberclicks.net/in
+ dex.php?option=com_jevents&task=icalrepeat.detail&evid=64&Itemid=115&year=
+ 2027&month=01&day=30&title=2027-workshop-on-teaching&uid=a6e2256ec0a2fff25
+ cdab170e0731f9b\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#sea-workshop-on-teaching-2027
+URL:https://sea.memberclicks.net/index.php?option=com_jevents&task=icalrepe
+ at.detail&evid=64&Itemid=115&year=2027&month=01&day=30&title=2027-workshop
+ -on-teaching&uid=a6e2256ec0a2fff25cdab170e0731f9b
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

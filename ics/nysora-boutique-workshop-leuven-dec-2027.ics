@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Boutique Workshop Leuven Dec 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-boutique-workshop-leuven-dec-2027@anaesthesia-meetings.ganeshsiv
+ asankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271206
+SUMMARY:NYSORA Boutique Workshop Leuven Dec 2027
+LOCATION:The Arch\, NYSORA Academy\, Leuven\, Belgium
+DESCRIPTION:Ultrasound-Guided Regional Anesthesia Boutique Workshop\, Leuve
+ n\, December 4-5\, 2027 (NYSORA)\nNew York School of Regional Anesthesia (
+ NYSORA)\nhttps://nysora.com/event/workshops/ultrasound-guided-regional-ane
+ sthesia-boutique-workshop-december-2027/\nAnaesthesia Meetings Almanac: ht
+ tps://ganeshsivasankara.com/anaesthesia-meetings/#nysora-boutique-workshop
+ -leuven-dec-2027
+URL:https://nysora.com/event/workshops/ultrasound-guided-regional-anesthesi
+ a-boutique-workshop-december-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

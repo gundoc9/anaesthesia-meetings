@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Sydney 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-conference-sydney-2027@anaesthesia-meetings.
+ ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:NYSORA Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Regional Anesthesia Conference Sydney 2027 (NYSORA)\nNew York S
+ chool of Regional Anesthesia (NYSORA)\nhttps://nysora.com/event/conference
+ s/regional-anesthesia-conference-sydney2027/\nAnaesthesia Meetings Almanac
+ : https://ganeshsivasankara.com/anaesthesia-meetings/#nysora-regional-anes
+ thesia-conference-sydney-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-conference-syd
+ ney2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

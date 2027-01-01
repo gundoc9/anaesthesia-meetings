@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA RA Boot Camp Genk Dec 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-boot-camp-genk-dec-2027@anaesthesia-meetings
+ .ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271218
+SUMMARY:NYSORA RA Boot Camp Genk Dec 2027
+LOCATION:Ziekenhuis Oost-Limburg (ZOL)\, Genk\, Belgium
+DESCRIPTION:Regional Anesthesia Boot Camp\, Genk\, 16-17 December 2027 (NYS
+ ORA)\nNew York School of Regional Anesthesia (NYSORA)\nhttps://nysora.com/
+ events/workshops/boot-camps/\nAnaesthesia Meetings Almanac: https://ganesh
+ sivasankara.com/anaesthesia-meetings/#nysora-regional-anesthesia-boot-camp
+ -genk-dec-2027
+URL:https://nysora.com/events/workshops/boot-camps/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

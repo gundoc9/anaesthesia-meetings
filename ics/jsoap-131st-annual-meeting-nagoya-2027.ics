@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JSOAP 131st Annual Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jsoap-131st-annual-meeting-nagoya-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:JSOAP 131st Annual Meeting 2027
+LOCATION:Aichi Industry and Labor Center\, Winc Aichi (愛知県産業労
+ 働センター ウインクあいち)\, Nagoya\, Japan
+DESCRIPTION:The 131st Annual Meeting of the Japanese Society of Obstetric A
+ nesthesia and Perinatology (JSOAP) (日本産科麻酔学会第131回学
+ 術集会)\nJapanese Society of Obstetric Anesthesia and Perinatology (JSO
+ AP)\nhttps://www.jsoap.com/about/annual_meeting\nAnaesthesia Meetings Alma
+ nac: https://ganeshsivasankara.com/anaesthesia-meetings/#jsoap-131st-annua
+ l-meeting-nagoya-2027
+URL:https://www.jsoap.com/about/annual_meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Interventional Pain Ultrasound Leuven Dec 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-interventional-pain-ultrasound-leuven-dec-2027@anaesthesia-meeti
+ ngs.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:NYSORA Interventional Pain Ultrasound Leuven Dec 2027
+LOCATION:The Arch\, NYSORA Academy\, Leuven\, Belgium
+DESCRIPTION:Ultrasound in Interventional Pain Medicine Comprehensive Worksh
+ op (Plus CIPS Exam Preparation Instructions)\, Leuven\, December 11-12\, 2
+ 027 (NYSORA)\nNew York School of Regional Anesthesia (NYSORA)\nhttps://nys
+ ora.com/event/workshops/ultrasound-in-interventional-pain-medicine-compreh
+ ensive-workshop-plus-cips-exam-preparation-instructions-december-2026/\nAn
+ aesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meet
+ ings/#nysora-interventional-pain-ultrasound-leuven-dec-2027
+URL:https://nysora.com/event/workshops/ultrasound-in-interventional-pain-me
+ dicine-comprehensive-workshop-plus-cips-exam-preparation-instructions-dece
+ mber-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

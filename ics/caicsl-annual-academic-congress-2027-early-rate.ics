@@ -10,14 +10,15 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:caicsl-annual-academic-congress-2027-early-rate@anaesthesia-meetings.ga
  neshsivasankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:CAICSL Congress 2027: early rate ends
 DESCRIPTION:43rd Annual Academic Congress of the College of Anaesthesiologi
- sts and Intensivists of Sri Lanka\nEarly rate ends Thu 31 Dec 2026.\nhttps
- ://congress.anaesthesia.lk/\nAnaesthesia Meetings Almanac: https://ganeshs
- ivasankara.com/anaesthesia-meetings/#caicsl-annual-academic-congress-2027
+ sts and Intensivists of Sri Lanka\nEarly rate ends Sun 10 Jan 2027. It was
+  Thu 31 Dec 2026.\nhttps://congress.anaesthesia.lk/\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#caicsl-annual
+ -academic-congress-2027
 URL:https://congress.anaesthesia.lk/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

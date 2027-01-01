@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JACEN 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jacen-jornada-centro-norte-belem-2027@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270516
+SUMMARY:JACEN 2027
+LOCATION:Belém\, Brazil
+DESCRIPTION:IV Jornada de Anestesiologia do Centro-Norte (JACEN) 2027\nSoci
+ edade Brasileira de Anestesiologia (SBA)\nhttps://www.sbahq.org/?post_type
+ =agenda&p=37665\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.c
+ om/anaesthesia-meetings/#jacen-jornada-centro-norte-belem-2027
+URL:https://www.sbahq.org/?post_type=agenda&p=37665
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

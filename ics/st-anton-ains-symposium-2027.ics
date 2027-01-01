@@ -9,11 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:st-anton-ains-symposium-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270130
 SUMMARY:St. Anton AINS 2027
-LOCATION:St. Anton am Arlberg\, Austria
+LOCATION:ARLBERG-well.com-Halle\, St. Anton am Arlberg\, Austria
 DESCRIPTION:46. Internationales AINS Symposium St. Anton am Arlberg 2027\nU
  niCom AINS gGmbH\, Rostock (scientific leadership Prof. Thea Koch\, Prof. 
  Kai Zacharowski\, Dr. Karin Becke-Jakob\, Prof. Jan Roesner)\; endorsed by

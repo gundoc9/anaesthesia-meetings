@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IRCAD Respiration Course 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ircad-respiration-anesthesia-intensive-care-2027@anaesthesia-meetings.g
+ aneshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271126
+SUMMARY:IRCAD Respiration Course 2027
+LOCATION:IRCAD\, Strasbourg\, France
+DESCRIPTION:Respiration in anesthesia and in intensive care: from airway ma
+ nagement to cellular respiration (IRCAD)\nIRCAD France\nhttps://www.ircad.
+ fr/course/2027-respiration-in-anesthesia-and-in-intensive-care-from-airway
+ -management-to-cellular-respiration/\nAnaesthesia Meetings Almanac: https:
+ //ganeshsivasankara.com/anaesthesia-meetings/#ircad-respiration-anesthesia
+ -intensive-care-2027
+URL:https://www.ircad.fr/course/2027-respiration-in-anesthesia-and-in-inten
+ sive-care-from-airway-management-to-cellular-respiration/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

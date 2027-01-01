@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JSICM 54th Annual Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jsicm-54th-annual-meeting-kyoto-2027@anaesthesia-meetings.ganeshsivasan
+ kara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:JSICM 54th Annual Meeting 2027
+LOCATION:Kyoto International Conference Center and The Prince Kyoto Takarag
+ aike\, Kyoto\, Japan
+DESCRIPTION:The 54th Annual Meeting of the Japanese Society of Intensive Ca
+ re Medicine (JSICM)\nJapanese Society of Intensive Care Medicine (JSICM)\n
+ https://www.jsicm.org/meeting/jsicm54/en/index.html\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#jsicm-54th-an
+ nual-meeting-kyoto-2027
+URL:https://www.jsicm.org/meeting/jsicm54/en/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

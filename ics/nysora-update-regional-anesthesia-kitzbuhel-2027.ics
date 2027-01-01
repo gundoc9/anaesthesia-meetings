@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Kitzbühel 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-update-regional-anesthesia-kitzbuhel-2027@anaesthesia-meetings.g
+ aneshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270117
+SUMMARY:NYSORA Kitzbühel 2027
+LOCATION:Kitzbühel\, Austria
+DESCRIPTION:Update on Regional Anesthesia and Pain Management\, including h
+ ands-on scanning practice (NYSORA)\, Kitzbühel\nNew York School of Region
+ al Anesthesia (NYSORA)\nhttps://nysora.com/event/conferences/update-on-reg
+ ional-anesthesia-and-pain-management-including-hands-on-scanning-practice/
+ \nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-
+ meetings/#nysora-update-regional-anesthesia-kitzbuhel-2027
+URL:https://nysora.com/event/conferences/update-on-regional-anesthesia-and-
+ pain-management-including-hands-on-scanning-practice/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

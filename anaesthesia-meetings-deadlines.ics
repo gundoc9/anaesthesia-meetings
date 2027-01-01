@@ -11,34 +11,9 @@ X-WR-CALDESC:Abstract and early-rate deadlines for anaesthesia meetings\, w
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:aspen-anesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
- .com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Aspen Anesthesia 2027: early rate ends
-DESCRIPTION:Aspen Anesthesia Seminar 2027 (Holiday Seminars)\nEarly rate en
- ds Thu 31 Dec 2026.\nhttps://www.holidayseminars.com/anesthesia_seminars/a
- spen_anesthesia_conference\nAnaesthesia Meetings Almanac: https://ganeshsi
- vasankara.com/anaesthesia-meetings/#aspen-anesthesia-2027
-URL:https://www.holidayseminars.com/anesthesia_seminars/aspen_anesthesia_co
- nference
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Aspen Anesthesia 2027: early rate ends in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Aspen Anesthesia 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jefferson-anesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasan
  kara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Jefferson Anesthesia 2027 (Big Sky): early rate ends
@@ -62,14 +37,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:caicsl-annual-academic-congress-2027-early-rate@anaesthesia-meetings.ga
  neshsivasankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:CAICSL Congress 2027: early rate ends
 DESCRIPTION:43rd Annual Academic Congress of the College of Anaesthesiologi
- sts and Intensivists of Sri Lanka\nEarly rate ends Thu 31 Dec 2026.\nhttps
- ://congress.anaesthesia.lk/\nAnaesthesia Meetings Almanac: https://ganeshs
- ivasankara.com/anaesthesia-meetings/#caicsl-annual-academic-congress-2027
+ sts and Intensivists of Sri Lanka\nEarly rate ends Sun 10 Jan 2027. It was
+  Thu 31 Dec 2026.\nhttps://congress.anaesthesia.lk/\nAnaesthesia Meetings 
+ Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#caicsl-annual
+ -academic-congress-2027
 URL:https://congress.anaesthesia.lk/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -85,7 +61,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sci-sedar-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:SCI-SEDAR 2027: abstracts close
@@ -108,7 +84,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sci-sedar-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:SCI-SEDAR 2027: early rate ends
@@ -130,16 +106,62 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:iactacon-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IACTACON 2027: abstracts close
+DESCRIPTION:30th National Conference of the Indian Association of Cardiovas
+ cular Thoracic Anaesthesiologists (IACTACON 2027)\nAbstracts close Fri 15 
+ Jan 2027.\nhttps://iactacon2027.com/\nAnaesthesia Meetings Almanac: https:
+ //ganeshsivasankara.com/anaesthesia-meetings/#iactacon-2027
+URL:https://iactacon2027.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IACTACON 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IACTACON 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iactacon-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:IACTACON 2027: early rate ends
+DESCRIPTION:30th National Conference of the Indian Association of Cardiovas
+ cular Thoracic Anaesthesiologists (IACTACON 2027)\nEarly rate ends Fri 15 
+ Jan 2027.\nhttps://iactacon2027.com/\nAnaesthesia Meetings Almanac: https:
+ //ganeshsivasankara.com/anaesthesia-meetings/#iactacon-2027
+URL:https://iactacon2027.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IACTACON 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IACTACON 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:paf-clinical-conference-2027-early-rate@anaesthesia-meetings.ganeshsiva
  sankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:PAF Clinical Conference 2027: early rate ends
 DESCRIPTION:65th Clinical Conference in Pediatric Anesthesiology\nEarly rat
- e ends Sun 17 Jan 2027. It was Sat 9 Jan 2027.\nhttps://paf.societyhq.com/
- 2027/guide/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/a
- naesthesia-meetings/#paf-clinical-conference-2027
+ e ends Mon 18 Jan 2027. It was Sun 17 Jan 2027.\nhttps://paf.societyhq.com
+ /2027/guide/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/
+ anaesthesia-meetings/#paf-clinical-conference-2027
 URL:https://paf.societyhq.com/2027/guide/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -156,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spaqi-perioperative-medicine-summit-2027-early-rate@anaesthesia-meeting
  s.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SPAQI Perioperative Medicine Summit 2027: early rate ends
@@ -182,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:maui-anesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Maui Anesthesia 2027: early rate ends
@@ -207,7 +229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esaic-patient-safety-masterclass-porto-2027-early-rate@anaesthesia-meet
  ings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:ESAIC Patient Safety Masterclass 2027: early rate ends
@@ -231,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccas-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:CCAS 2027: early rate ends
@@ -252,9 +274,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sppm-annual-meeting-2027-early-rate@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SPPM 2027: early rate ends
+DESCRIPTION:SPPM 14th Annual Meeting 2027 (Society for Pediatric Pain Medic
+ ine)\nEarly rate ends Fri 15 Jan 2027.\nhttps://www2.pedspainmedicine.org/
+ meetings/2027annual/guide\nAnaesthesia Meetings Almanac: https://ganeshsiv
+ asankara.com/anaesthesia-meetings/#sppm-annual-meeting-2027
+URL:https://www2.pedspainmedicine.org/meetings/2027annual/guide
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPPM 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPPM 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:spa-aap-pediatric-anesthesiology-2027-early-rate@anaesthesia-meetings.g
  aneshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Pediatric Anesthesiology 2027: early rate ends
@@ -277,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wcrapm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:WCRAPM 2027: abstracts close
@@ -301,7 +347,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:world-congress-prehabilitation-2027-abstracts@anaesthesia-meetings.gane
  shsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:World Prehabilitation Congress 2027: abstracts close
@@ -324,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aua-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:AUA 2027: abstracts close
@@ -346,8 +392,54 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:dace-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:DACE 2027: abstracts close
+DESCRIPTION:Dubai Anesthesia Conference & Exhibition (DACE) 2027\nAbstracts
+  close Sun 28 Feb 2027.\nhttps://dubaianaesthesia.com/\nAnaesthesia Meetin
+ gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#dace-2027
+URL:https://dubaianaesthesia.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DACE 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DACE 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:toronto-anesthesia-symposium-2027-early-rate@anaesthesia-meetings.ganes
+ hsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TAS Toronto 2027: early rate ends
+DESCRIPTION:Toronto Anesthesia Symposium 2027\nEarly rate ends Sat 27 Feb 2
+ 027.\nhttps://www.cpd.utoronto.ca/anesthesia/\nAnaesthesia Meetings Almana
+ c: https://ganeshsivasankara.com/anaesthesia-meetings/#toronto-anesthesia-
+ symposium-2027
+URL:https://www.cpd.utoronto.ca/anesthesia/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TAS Toronto 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TAS Toronto 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sca-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:SCA 2027: late-breaking abstracts close
@@ -371,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sca-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:SCA 2027: early rate ends
@@ -396,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sca-thoracic-symposium-2027-abstracts@anaesthesia-meetings.ganeshsivasa
  nkara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:SCA Thoracic Symposium 2027: late-breaking abstracts close
@@ -424,7 +516,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sca-thoracic-symposium-2027-early-rate@anaesthesia-meetings.ganeshsivas
  ankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:SCA Thoracic Symposium 2027: early rate ends
@@ -449,7 +541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csa-annual-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:CSA Annual 2027 (Anaheim): abstracts close
@@ -473,7 +565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csa-annual-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:CSA Annual 2027 (Anaheim): early rate ends
@@ -498,7 +590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:healthcare-improvement-forum-lisbon-2027-early-rate@anaesthesia-meeting
  s.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Healthcare Improvement Forum Lisbon 2027: early rate ends
@@ -524,7 +616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efic-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:EFIC 2027: late-breaking abstracts close
@@ -547,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nata27-prague-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:NATA27 Prague: abstracts close
@@ -571,7 +663,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nata27-prague-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:NATA27 Prague: early rate ends
@@ -594,7 +686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:copa-saesp-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:COPA 2027: abstracts close
@@ -617,7 +709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:copa-saesp-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:COPA 2027: early rate ends
@@ -640,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ra-uk-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:RA-UK 2027: abstracts close
@@ -662,7 +754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ra-uk-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:RA-UK 2027: early rate ends
@@ -683,8 +775,31 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:aaq-congres-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:AAQ 2027: abstracts close
+DESCRIPTION:Congrès 2027 de l'Association des anesthésiologistes du Québ
+ ec\nAbstracts close Fri 15 Jan 2027.\nhttps://www.anesthesie-quebec.org/fr
+ /congres-2027\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com
+ /anaesthesia-meetings/#aaq-congres-2027
+URL:https://www.anesthesie-quebec.org/fr/congres-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AAQ 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AAQ 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:anzca-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ANZCA ASM 2027: abstracts close
@@ -706,7 +821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:anzca-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:ANZCA ASM 2027: early rate ends
@@ -728,7 +843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iars-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:IARS 2027: late-breaking abstracts close
@@ -751,7 +866,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iars-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:IARS 2027: early rate ends
@@ -775,7 +890,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hms-anesthesiology-update-boston-2027-early-rate@anaesthesia-meetings.g
  aneshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:HMS Anesthesiology Update 2027: early rate ends
@@ -797,31 +912,8 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:clasa-lima-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:CLASA Lima 2027: early rate ends
-DESCRIPTION:XXXIX Congreso Latinoamericano de Anestesiología (CLASA Lima 2
- 027)\nEarly rate ends Thu 31 Dec 2026.\nhttps://fclasalima2027.com/\nAnaes
- thesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meeting
- s/#clasa-lima-2027
-URL:https://fclasalima2027.com/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CLASA Lima 2027: early rate ends in a week
-TRIGGER:-P7DT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:CLASA Lima 2027: early rate ends tomorrow
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:asnacc-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:ASNACC 2027: early rate ends
@@ -844,7 +936,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:samba-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:SAMBA 2027: abstracts close
@@ -867,7 +959,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sedar-hemostasia-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SEDAR Hemostasia 2027: abstracts close
@@ -891,7 +983,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:sedar-hemostasia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
  .com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:SEDAR Hemostasia 2027: early rate ends
@@ -915,7 +1007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nysora-regional-anesthesia-singapore-2027-early-rate@anaesthesia-meetin
  gs.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:NYSORA Singapore 2027: early rate ends
@@ -941,7 +1033,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rcoa-anaesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
  .com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Anaesthesia 2027 (RCoA): early rate ends
@@ -964,7 +1056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asra-ra-acute-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:ASRA Spring 2027: abstracts close
@@ -988,7 +1080,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:asra-ra-acute-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:ASRA Spring 2027: early rate ends
@@ -1010,9 +1102,57 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:oaa-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:OAA ASM 2027: abstracts close
+DESCRIPTION:Obstetric Anaesthesia Annual Scientific Meeting 2027 (OAA)\nAbs
+ tracts close Fri 29 Jan 2027.\nhttps://www.oaa-anaes.ac.uk/events/obstetri
+ c-anaesthesia-annual-scientific-meeting-2027-1\nAnaesthesia Meetings Alman
+ ac: https://ganeshsivasankara.com/anaesthesia-meetings/#oaa-asm-2027
+URL:https://www.oaa-anaes.ac.uk/events/obstetric-anaesthesia-annual-scienti
+ fic-meeting-2027-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oaa-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:OAA ASM 2027: early rate ends
+DESCRIPTION:Obstetric Anaesthesia Annual Scientific Meeting 2027 (OAA)\nEar
+ ly rate ends Thu 1 Apr 2027.\nhttps://www.oaa-anaes.ac.uk/events/obstetric
+ -anaesthesia-annual-scientific-meeting-2027-1\nAnaesthesia Meetings Almana
+ c: https://ganeshsivasankara.com/anaesthesia-meetings/#oaa-asm-2027
+URL:https://www.oaa-anaes.ac.uk/events/obstetric-anaesthesia-annual-scienti
+ fic-meeting-2027-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OAA ASM 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:euroanaesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.
  com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Euroanaesthesia 2027: early rate ends
@@ -1035,7 +1175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aora-global-summit-2027-abstracts@anaesthesia-meetings.ganeshsivasankar
  a.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:AORA Global Summit 2027: abstracts close
@@ -1058,7 +1198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cas-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:CAS 2027: abstracts close
@@ -1081,7 +1221,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eactaic-echo-course-2027-early-rate@anaesthesia-meetings.ganeshsivasank
  ara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:EACTAIC ECHO Course 2027: early rate ends
@@ -1102,17 +1242,40 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:apa-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:APA 2027 (Oxford): abstracts close
+DESCRIPTION:Joint APAGBI and CPAS Meeting 2027 (APAGBI Annual Scientific Me
+ eting 2027\, Oxford)\nAbstracts close Sun 7 Mar 2027.\nhttps://www.apagbi.
+ org.uk/apagbi-annual-scientific-meeting/overview\nAnaesthesia Meetings Alm
+ anac: https://ganeshsivasankara.com/anaesthesia-meetings/#apa-asm-2027
+URL:https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APA 2027 (Oxford): abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:APA 2027 (Oxford): abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:apa-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
 SUMMARY:APA 2027 (Oxford): early rate ends
 DESCRIPTION:Joint APAGBI and CPAS Meeting 2027 (APAGBI Annual Scientific Me
- eting 2027\, Oxford)\nEarly rate ends Sat 17 Apr 2027.\nhttps://www.apagbi
- .org.uk/joint-apagbi-and-cpas-meeting-2027/overview-1\nAnaesthesia Meeting
- s Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#apa-asm-202
- 7
-URL:https://www.apagbi.org.uk/joint-apagbi-and-cpas-meeting-2027/overview-1
+ eting 2027\, Oxford)\nEarly rate ends Fri 16 Apr 2027. It was Sat 17 Apr 2
+ 027.\nhttps://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview\
+ nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-m
+ eetings/#apa-asm-2027
+URL:https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1127,7 +1290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics-soa-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:ICS SOA 2027: abstracts close
@@ -1150,7 +1313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ics-soa-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:ICS SOA 2027: early rate ends
@@ -1172,9 +1335,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:actacc-asm-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:ACTACC ASM 2027: abstracts close
+DESCRIPTION:ACTACC Annual Scientific Meeting 2027 (ACTACC ASM)\nAbstracts c
+ lose Sun 25 Apr 2027.\nhttps://actacc.org/asm/overview\nAnaesthesia Meetin
+ gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#actacc-asm
+ -2027
+URL:https://actacc.org/asm/overview
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTACC ASM 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ACTACC ASM 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ebpom-world-congress-2027-early-rate@anaesthesia-meetings.ganeshsivasan
  kara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:EBPOM World Congress 2027: early rate ends
@@ -1197,7 +1383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:csa-summer-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:CSA Summer 2027 (Oahu): early rate ends
@@ -1221,7 +1407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scandinavian-intensivist-meeting-2027-abstracts@anaesthesia-meetings.ga
  neshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SIM Copenhagen 2027: abstracts close
@@ -1245,7 +1431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scare-congreso-colombiano-2027-abstracts@anaesthesia-meetings.ganeshsiv
  asankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Congreso S.C.A.R.E. 2027: abstracts close
@@ -1269,7 +1455,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scare-congreso-colombiano-2027-early-rate@anaesthesia-meetings.ganeshsi
  vasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Congreso S.C.A.R.E. 2027: early rate ends
@@ -1291,9 +1477,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:anzaag-symposium-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.
+ com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:ANZAAG Symposium 2027: abstracts close
+DESCRIPTION:2027 ANZAAG Symposium (Australian and New Zealand Anaesthetic A
+ llergy Group)\nAbstracts close Sun 11 Apr 2027.\nhttps://www.anzca.edu.au/
+ events-and-courses/2027-anzaag-symposium\nAnaesthesia Meetings Almanac: ht
+ tps://ganeshsivasankara.com/anaesthesia-meetings/#anzaag-symposium-2027
+URL:https://www.anzca.edu.au/events-and-courses/2027-anzaag-symposium
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANZAAG Symposium 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANZAAG Symposium 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aaac-dar-es-salaam-2027-early-rate@anaesthesia-meetings.ganeshsivasanka
  ra.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:AAAC 2027: early rate ends
@@ -1316,7 +1526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eactaic-iaca-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:EACTAIC 2027: early rate ends
@@ -1339,7 +1549,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isqua-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:ISQua 2027: abstracts close
@@ -1362,7 +1572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isqua-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:ISQua 2027: early rate ends
@@ -1385,7 +1595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asa-nsc-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:ASA NSC 2027: abstracts close
@@ -1408,7 +1618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asa-nsc-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:ASA NSC 2027: early rate ends
@@ -1432,7 +1642,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dgai-jahreskongress-2027-abstracts@anaesthesia-meetings.ganeshsivasanka
  ra.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:DGAI Jahreskongress 2027: abstracts close
@@ -1454,8 +1664,32 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:dgai-jahreskongress-2027-early-rate@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:DGAI Jahreskongress 2027: early rate ends
+DESCRIPTION:DGAI-Jahreskongress 2027 (DGAI 2027 - Der Jahreskongress)\nEarl
+ y rate ends Mon 16 Aug 2027.\nhttps://www.dgai-jahreskongress.de/\nAnaesth
+ esia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/
+ #dgai-jahreskongress-2027
+URL:https://www.dgai-jahreskongress.de/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DGAI Jahreskongress 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DGAI Jahreskongress 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ptaiit-zjazd-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:XXII Zjazd PTAiIT 2027: early rate ends
@@ -1479,7 +1713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:espa-congress-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:ESPA 2027: abstracts close
@@ -1503,7 +1737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:espa-congress-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.co
  m
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:ESPA 2027: early rate ends
@@ -1525,9 +1759,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:anzics-acccn-intensive-care-asm-2027-abstracts@anaesthesia-meetings.gan
+ eshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:ANZICS/ACCCN ASM 2027: abstracts close
+DESCRIPTION:ANZICS/ACCCN Intensive Care Annual Scientific Meeting 2027\nAbs
+ tracts close Mon 19 Apr 2027.\nhttps://intensivecareasm.com.au/\nAnaesthes
+ ia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#a
+ nzics-acccn-intensive-care-asm-2027
+URL:https://intensivecareasm.com.au/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANZICS/ACCCN ASM 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ANZICS/ACCCN ASM 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:asa-anesthesiology-2027-abstracts@anaesthesia-meetings.ganeshsivasankar
  a.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:ANESTHESIOLOGY 2027: abstracts close
@@ -1551,7 +1809,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:healthcare-improvement-forum-sydney-2027-abstracts@anaesthesia-meetings
  .ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Healthcare Improvement Forum Sydney 2027: abstracts close
@@ -1576,9 +1834,33 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:swissanaesthesia-2027-abstracts@anaesthesia-meetings.ganeshsivasankara.
+ com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:SwissAnaesthesia 2027: abstracts close
+DESCRIPTION:SwissAnaesthesia 2027 - From evidence to excellence\nAbstracts 
+ close Sun 25 Jul 2027.\nhttps://bbscongress.ch/en/swissanaesthesia\nAnaest
+ hesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings
+ /#swissanaesthesia-2027
+URL:https://bbscongress.ch/en/swissanaesthesia
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SwissAnaesthesia 2027: abstracts close in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SwissAnaesthesia 2027: abstracts close tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:swissanaesthesia-2027-early-rate@anaesthesia-meetings.ganeshsivasankara
  .com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY:SwissAnaesthesia 2027: early rate ends

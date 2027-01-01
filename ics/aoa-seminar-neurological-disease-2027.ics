@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AAGBI Neurological Disease Seminar 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-seminar-neurological-disease-2027@anaesthesia-meetings.ganeshsivasa
+ nkara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:AAGBI Neurological Disease Seminar 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Seminar: Neurological disease and anaesthesia 2027 (Association
+  of Anaesthetists)\nAssociation of Anaesthetists (AAGBI)\nhttps://anaesthe
+ tists.org/Events/Event-Details.aspx?eventDateId=1065\nAnaesthesia Meetings
+  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#aoa-seminar-
+ neurological-disease-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1065
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

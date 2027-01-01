@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SEA Fall Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sea-fall-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:SEA Fall Meeting 2027
+LOCATION:Swissôtel Chicago\, Chicago\, United States
+DESCRIPTION:Society for Education in Anesthesia 2027 Fall Meeting\nSociety 
+ for Education in Anesthesia (SEA)\nhttps://www.seahq.org/upcoming-meetings
+ \nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-
+ meetings/#sea-fall-meeting-2027
+URL:https://www.seahq.org/upcoming-meetings
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

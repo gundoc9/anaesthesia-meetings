@@ -9,16 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sppm-annual-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:SPPM 2027
 LOCATION:Atlantis Paradise Island\, Nassau\, Bahamas
 DESCRIPTION:SPPM 14th Annual Meeting 2027 (Society for Pediatric Pain Medic
  ine)\nSociety for Pediatric Pain Medicine (SPPM)\, a subspecialty section 
- of the Society for Pediatric Anesthesia\nhttps://www2.pedspainmedicine.org
- /meetings/2027annual/guide\nAnaesthesia Meetings Almanac: https://ganeshsi
- vasankara.com/anaesthesia-meetings/#sppm-annual-meeting-2027
+ of the Society for Pediatric Anesthesia\nEarly rate ends Fri 15 Jan 2027.\
+ nhttps://www2.pedspainmedicine.org/meetings/2027annual/guide\nAnaesthesia 
+ Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#sppm
+ -annual-meeting-2027
 URL:https://www2.pedspainmedicine.org/meetings/2027annual/guide
 TRANSP:TRANSPARENT
 END:VEVENT

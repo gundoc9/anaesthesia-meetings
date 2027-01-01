@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IACTACON 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:iactacon-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:IACTACON 2027
+LOCATION:Ozone Convention Centre\, Fairfield by Marriott\, Kolkata\, Kolkat
+ a\, India
+DESCRIPTION:30th National Conference of the Indian Association of Cardiovas
+ cular Thoracic Anaesthesiologists (IACTACON 2027)\nIndian Association of C
+ ardiovascular Thoracic Anaesthesiologists (IACTA)\, hosted by the West Ben
+ gal Association of Cardiothoracic and Vascular Anaesthesiologists (WBACTVA
+ )\nAbstracts close Fri 15 Jan 2027.\nEarly rate ends Fri 15 Jan 2027.\nhtt
+ ps://iactacon2027.com/\nAnaesthesia Meetings Almanac: https://ganeshsivasa
+ nkara.com/anaesthesia-meetings/#iactacon-2027
+URL:https://iactacon2027.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

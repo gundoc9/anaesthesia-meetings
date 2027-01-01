@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SPPM 2027: early rate ends
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sppm-annual-meeting-2027-early-rate@anaesthesia-meetings.ganeshsivasank
+ ara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:SPPM 2027: early rate ends
+DESCRIPTION:SPPM 14th Annual Meeting 2027 (Society for Pediatric Pain Medic
+ ine)\nEarly rate ends Fri 15 Jan 2027.\nhttps://www2.pedspainmedicine.org/
+ meetings/2027annual/guide\nAnaesthesia Meetings Almanac: https://ganeshsiv
+ asankara.com/anaesthesia-meetings/#sppm-annual-meeting-2027
+URL:https://www2.pedspainmedicine.org/meetings/2027annual/guide
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPPM 2027: early rate ends in a week
+TRIGGER:-P7DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SPPM 2027: early rate ends tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

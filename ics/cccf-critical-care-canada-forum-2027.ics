@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CCCF 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cccf-critical-care-canada-forum-2027@anaesthesia-meetings.ganeshsivasan
+ kara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271204
+SUMMARY:CCCF 2027
+LOCATION:Sheraton Centre Toronto\, Toronto\, Canada
+DESCRIPTION:Critical Care Canada Forum 2027 (CCCF 2027)\nCritical Care Cana
+ da Forum (CCCF)\nhttps://criticalcarecanada.com/\nAnaesthesia Meetings Alm
+ anac: https://ganeshsivasankara.com/anaesthesia-meetings/#cccf-critical-ca
+ re-canada-forum-2027
+URL:https://criticalcarecanada.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

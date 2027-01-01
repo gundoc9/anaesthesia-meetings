@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AAGBI Obstetric Seminar 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-seminar-obstetric-anaesthesia-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:AAGBI Obstetric Seminar 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Seminar: Obstetric anaesthesia: From acute crisis to long term 
+ outcomes (Association of Anaesthetists)\nAssociation of Anaesthetists (AAG
+ BI)\nhttps://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1108\
+ nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-m
+ eetings/#aoa-seminar-obstetric-anaesthesia-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1108
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

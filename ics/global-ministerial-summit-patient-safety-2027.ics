@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Ministerial Summit on Patient Safety 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:global-ministerial-summit-patient-safety-2027@anaesthesia-meetings.gane
+ shsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270903
+SUMMARY:Global Ministerial Summit on Patient Safety 2027
+LOCATION:Shangri-La Singapore\, Singapore\, Singapore
+DESCRIPTION:Eighth Global Ministerial Summit on Patient Safety 2027\nMinist
+ ry of Health\, Singapore\, with the World Health Organization (WHO)\nhttps
+ ://www.gmsps2027.gov.sg/\nAnaesthesia Meetings Almanac: https://ganeshsiva
+ sankara.com/anaesthesia-meetings/#global-ministerial-summit-patient-safety
+ -2027
+URL:https://www.gmsps2027.gov.sg/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

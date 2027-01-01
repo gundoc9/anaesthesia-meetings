@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA RA Summit 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-regional-anesthesia-summit-leuven-2027@anaesthesia-meetings.gane
+ shsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:NYSORA RA Summit 2027
+LOCATION:Leuven\, Belgium
+DESCRIPTION:Regional Anesthesia Summit 2027 (NYSORA)\, Leuven\nNew York Sch
+ ool of Regional Anesthesia (NYSORA)\nhttps://nysora.com/event/conferences/
+ regional-anesthesia-summit-2027/\nAnaesthesia Meetings Almanac: https://ga
+ neshsivasankara.com/anaesthesia-meetings/#nysora-regional-anesthesia-summi
+ t-leuven-2027
+URL:https://nysora.com/event/conferences/regional-anesthesia-summit-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

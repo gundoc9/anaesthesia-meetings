@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JSCA 47th Annual Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jsca-47th-annual-meeting-nagasaki-2027@anaesthesia-meetings.ganeshsivas
+ ankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271107
+SUMMARY:JSCA 47th Annual Meeting 2027
+LOCATION:Dejima Messe Nagasaki (出島メッセ長崎)\, Nagasaki\, Japan
+DESCRIPTION:The 47th Annual Meeting of the Japan Society for Clinical Anest
+ hesia (日本臨床麻酔学会第47回大会)\nJapan Society for Clinical
+  Anesthesia (JSCA)\nhttps://www.congre.co.jp/jsca2027/\nAnaesthesia Meetin
+ gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#jsca-47th-
+ annual-meeting-nagasaki-2027
+URL:https://www.congre.co.jp/jsca2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

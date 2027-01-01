@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AAGBI Cancer Surgery Seminar 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aoa-seminar-anaesthesia-cancer-surgery-2027@anaesthesia-meetings.ganesh
+ sivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:AAGBI Cancer Surgery Seminar 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Seminar: Anaesthesia for cancer surgery 2027 (Association of An
+ aesthetists)\nAssociation of Anaesthetists (AAGBI)\nhttps://anaesthetists.
+ org/Events/Event-Details.aspx?eventDateId=1098\nAnaesthesia Meetings Alman
+ ac: https://ganeshsivasankara.com/anaesthesia-meetings/#aoa-seminar-anaest
+ hesia-cancer-surgery-2027
+URL:https://anaesthetists.org/Events/Event-Details.aspx?eventDateId=1098
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mayo Anesthesiology Vail 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mayo-anesthesiology-care-surgical-patients-vail-2027@anaesthesia-meetin
+ gs.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270130
+SUMMARY:Mayo Anesthesiology Vail 2027
+LOCATION:Vail\, Colorado\, United States
+DESCRIPTION:Anesthesiology and Care of Surgical Patients 2027 (Mayo Clinic)
+ \nMayo Clinic School of Continuous Professional Development\nhttps://ce.ma
+ yo.edu/anesthesiology/content/anesthesiology-and-care-surgical-patients-20
+ 27\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesi
+ a-meetings/#mayo-anesthesiology-care-surgical-patients-vail-2027
+URL:https://ce.mayo.edu/anesthesiology/content/anesthesiology-and-care-surg
+ ical-patients-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANZICS CTG Noosa 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:anzics-ctg-noosa-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270508
+SUMMARY:ANZICS CTG Noosa 2027
+LOCATION:Peppers Noosa Resort\, Noosa Heads\, Queensland\, Australia
+DESCRIPTION:NOOSA 2027: ANZICS CTG 29th Annual Meeting on Clinical Trials i
+ n Intensive Care (with IRCIG Meeting and PSG Day)\nAustralian and New Zeal
+ and Intensive Care Society Clinical Trials Group (ANZICS CTG)\nhttps://www
+ .anzics.org/eventdetails/39576/noosa-2027-anzics-ctg-29th-annual-conferenc
+ e\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia
+ -meetings/#anzics-ctg-noosa-2027
+URL:https://www.anzics.org/eventdetails/39576/noosa-2027-anzics-ctg-29th-an
+ nual-conference
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

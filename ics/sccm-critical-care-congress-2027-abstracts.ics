@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sccm-critical-care-congress-2027-abstracts@anaesthesia-meetings.ganeshs
  ivasankara.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:SCCM Congress 2027: abstracts close

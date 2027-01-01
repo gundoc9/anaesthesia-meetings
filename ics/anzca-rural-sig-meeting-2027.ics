@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANZCA Rural SIG 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:anzca-rural-sig-meeting-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:ANZCA Rural SIG 2027
+LOCATION:Mantra on Salt Beach\, Kingscliff\, New South Wales\, Australia
+DESCRIPTION:2027 Rural SIG Meeting (ANZCA Rural Special Interest Group\, An
+ aesthesia Continuing Education)\nAnaesthesia Continuing Education (ACE\; A
+ NZCA\, ASA and NZSA) and the ANZCA Rural Special Interest Group\nhttps://w
+ ww.anzca.edu.au/events-and-courses/2027-rural-sig-meeting\nAnaesthesia Mee
+ tings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#anzca-r
+ ural-sig-meeting-2027
+URL:https://www.anzca.edu.au/events-and-courses/2027-rural-sig-meeting
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Val d'Isère 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-anesthesia-review-conference-val-disere-2027@anaesthesia-meeting
+ s.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:NYSORA Val d'Isère 2027
+LOCATION:Val d'Isère\, France
+DESCRIPTION:Anesthesia Review Conference\, Val d'Isère 2027 (NYSORA)\nNew 
+ York School of Regional Anesthesia (NYSORA)\nhttps://nysora.com/event/conf
+ erences/anesthesia-review-conference-valdisere-2027/\nAnaesthesia Meetings
+  Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#nysora-anest
+ hesia-review-conference-val-disere-2027
+URL:https://nysora.com/event/conferences/anesthesia-review-conference-valdi
+ sere-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:apa-asm-2027-early-rate@anaesthesia-meetings.ganeshsivasankara.com
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
 SUMMARY:APA 2027 (Oxford): early rate ends
 DESCRIPTION:Joint APAGBI and CPAS Meeting 2027 (APAGBI Annual Scientific Me
- eting 2027\, Oxford)\nEarly rate ends Sat 17 Apr 2027.\nhttps://www.apagbi
- .org.uk/joint-apagbi-and-cpas-meeting-2027/overview-1\nAnaesthesia Meeting
- s Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#apa-asm-202
- 7
-URL:https://www.apagbi.org.uk/joint-apagbi-and-cpas-meeting-2027/overview-1
+ eting 2027\, Oxford)\nEarly rate ends Fri 16 Apr 2027. It was Sat 17 Apr 2
+ 027.\nhttps://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview\
+ nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-m
+ eetings/#apa-asm-2027
+URL:https://www.apagbi.org.uk/apagbi-annual-scientific-meeting/overview
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

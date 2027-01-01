@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mayo Pain Medicine Update 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mayo-clinical-updates-pain-medicine-dana-point-2027@anaesthesia-meeting
+ s.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Mayo Pain Medicine Update 2027
+LOCATION:Laguna Cliffs Marriott Resort & Spa\, Dana Point\, California\, Un
+ ited States
+DESCRIPTION:Clinical Updates in Pain Medicine 2027 (Mayo Clinic)\nMayo Clin
+ ic School of Continuous Professional Development\nhttps://ce.mayo.edu/anes
+ thesiology/content/clinical-updates-pain-medicine-2027\nAnaesthesia Meetin
+ gs Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#mayo-clini
+ cal-updates-pain-medicine-dana-point-2027
+URL:https://ce.mayo.edu/anesthesiology/content/clinical-updates-pain-medici
+ ne-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mayo Mackinac Island Update 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mayo-anesthesiology-perioperative-update-mackinac-2027@anaesthesia-meet
+ ings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:Mayo Mackinac Island Update 2027
+LOCATION:Grand Hotel\, Mackinac Island\, Michigan\, United States
+DESCRIPTION:10th Annual Anesthesiology & Perioperative Medicine Update 2027
+  (Mayo Clinic)\nMayo Clinic School of Continuous Professional Development\
+ nhttps://ce.mayo.edu/anesthesiology/content/10th-annual-anesthesiology-per
+ ioperative-medicine-update-2027\nAnaesthesia Meetings Almanac: https://gan
+ eshsivasankara.com/anaesthesia-meetings/#mayo-anesthesiology-perioperative
+ -update-mackinac-2027
+URL:https://ce.mayo.edu/anesthesiology/content/10th-annual-anesthesiology-p
+ erioperative-medicine-update-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

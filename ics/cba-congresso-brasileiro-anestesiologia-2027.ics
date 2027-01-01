@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CBA 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cba-congresso-brasileiro-anestesiologia-2027@anaesthesia-meetings.ganes
+ hsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271128
+SUMMARY:CBA 2027
+LOCATION:CentroSul\, Centro de Convenções de Florianópolis\, Florianópo
+ lis\, Brazil
+DESCRIPTION:72º Congresso Brasileiro de Anestesiologia (CBA 2027)\nSocieda
+ de Brasileira de Anestesiologia (SBA)\nhttps://www.cba2027.com.br/\nAnaest
+ hesia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings
+ /#cba-congresso-brasileiro-anestesiologia-2027
+URL:https://www.cba2027.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTVP SIG Meeting 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:anzca-ctvp-sig-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271122
+SUMMARY:CTVP SIG Meeting 2027
+LOCATION:Queenstown\, New Zealand
+DESCRIPTION:ANZCA Cardiac Thoracic Vascular and Perfusion (CTVP) SIG Meetin
+ g 2027\nAustralian and New Zealand College of Anaesthetists (ANZCA)\nhttps
+ ://www.anzca.edu.au/fellowship/special-interest-groups/cardiac-thoracic-va
+ scular-and-perfusion-(ctvp)-sig\nAnaesthesia Meetings Almanac: https://gan
+ eshsivasankara.com/anaesthesia-meetings/#anzca-ctvp-sig-2027
+URL:https://www.anzca.edu.au/fellowship/special-interest-groups/cardiac-tho
+ racic-vascular-and-perfusion-(ctvp)-sig
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

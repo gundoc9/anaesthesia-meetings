@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIU Nerve Block Ultrasound Course Dec 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aiu-nerve-block-ultrasound-course-gold-coast-dec-2027@anaesthesia-meeti
+ ngs.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271204
+SUMMARY:AIU Nerve Block Ultrasound Course Dec 2027
+LOCATION:Australian Institute of Ultrasound\, Gold Coast (Broadbeach Waters
+ )\, Australia
+DESCRIPTION:Nerve Block Ultrasound Course (Anaesthetics)\, 2 December 2027 
+ (Australian Institute of Ultrasound)\nAustralian Institute of Ultrasound (
+ AIU)\nhttps://www.aiu.edu.au/ultrasound-courses/anaesthetics/guided-nerve-
+ blocks-2day/\nAnaesthesia Meetings Almanac: https://ganeshsivasankara.com/
+ anaesthesia-meetings/#aiu-nerve-block-ultrasound-course-gold-coast-dec-202
+ 7
+URL:https://www.aiu.edu.au/ultrasound-courses/anaesthetics/guided-nerve-blo
+ cks-2day/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

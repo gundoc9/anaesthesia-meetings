@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYSORA Boutique Workshop New York Dec 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nysora-boutique-workshop-weehawken-dec-2027@anaesthesia-meetings.ganesh
+ sivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:NYSORA Boutique Workshop New York Dec 2027
+LOCATION:NYSORA USA Academy\, Weehawken\, New Jersey\, United States
+DESCRIPTION:Ultrasound-Guided Regional Anesthesia Boutique Workshop\, New Y
+ ork\, December 11-12\, 2027 (NYSORA)\nNew York School of Regional Anesthes
+ ia (NYSORA)\nhttps://nysora.com/event/workshops/ultrasound-guided-regional
+ -anesthesia-boutique-workshop-december-2027-2/\nAnaesthesia Meetings Alman
+ ac: https://ganeshsivasankara.com/anaesthesia-meetings/#nysora-boutique-wo
+ rkshop-weehawken-dec-2027
+URL:https://nysora.com/event/workshops/ultrasound-guided-regional-anesthesi
+ a-boutique-workshop-december-2027-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

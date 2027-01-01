@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANZAAG Symposium 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:anzaag-symposium-2027@anaesthesia-meetings.ganeshsivasankara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:ANZAAG Symposium 2027
+LOCATION:QT Hotel Canberra\, Canberra\, Australia
+DESCRIPTION:2027 ANZAAG Symposium (Australian and New Zealand Anaesthetic A
+ llergy Group)\nAustralian and New Zealand Anaesthetic Allergy Group (ANZAA
+ G)\, hosted on the ANZCA events site\nAbstracts close Sun 11 Apr 2027.\nht
+ tps://www.anzca.edu.au/events-and-courses/2027-anzaag-symposium\nAnaesthes
+ ia Meetings Almanac: https://ganeshsivasankara.com/anaesthesia-meetings/#a
+ nzaag-symposium-2027
+URL:https://www.anzca.edu.au/events-and-courses/2027-anzaag-symposium
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

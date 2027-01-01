@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anaesthesia Meetings Almanac//anaesthesia-meetings.ganeshsivasank
+ ara.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANZICS/ACCCN ASM 2027
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:anzics-acccn-intensive-care-asm-2027@anaesthesia-meetings.ganeshsivasan
+ kara.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271009
+SUMMARY:ANZICS/ACCCN ASM 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:ANZICS/ACCCN Intensive Care Annual Scientific Meeting 2027\nAus
+ tralian and New Zealand Intensive Care Society (ANZICS) and Australian Col
+ lege of Critical Care Nurses (ACCCN)\nAbstracts close Mon 19 Apr 2027.\nht
+ tps://intensivecareasm.com.au/\nAnaesthesia Meetings Almanac: https://gane
+ shsivasankara.com/anaesthesia-meetings/#anzics-acccn-intensive-care-asm-20
+ 27
+URL:https://intensivecareasm.com.au/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
